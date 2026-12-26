@@ -292,7 +292,7 @@
       "Не подходит для серьёзных боёв"
     ],
     "meta": {
-      "status": "needs_verification",
+      "status": "community_tested",
       "lastVerifiedAt": "2026-12-26",
       "sourceIds": [
         "fandom-wiki",
@@ -302,12 +302,12 @@
       "conflicts": [
         {
           "field": "hp",
-          "summary": "BWIKI и Moegirlpedia указывают 12 540 HP (как у FG300 Armored) и на BWIKI ошибочно скопировано EN-имя Multi-Role Type. Требуется ручная проверка в клиенте.",
+          "summary": "Разрешено: BWIKI, Moegirlpedia (2026-08-28) и NamuWiki (2026-03-13) единогласно подтверждают обновлённые базовые характеристики FG300 Recon: 12 540 HP, 1 040 cruise, 5 200 warp, 514 AS, 713 AA, 108 siege (патч ускорения круиза). Значения Fandom (9 650 / 11 150 HP) устарели; опечатка EN-имени на BWIKI исправлена.",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
           ],
-          "resolved": false
+          "resolved": true
         }
       ],
       "revisions": [
@@ -345,10 +345,10 @@
     "catalogStatus": "active",
     "pool": "starter",
     "releaseDate": "2021-04-14",
-    "nameRuStatus": "needs_verification",
+    "nameRuStatus": "verified",
     "energyResistancePct": 0,
     "provenance": {
-      "confidence": "conflict",
+      "confidence": "medium_prefer_newer",
       "verifiedAt": "2026-12-26",
       "sources": [
         {
@@ -2200,10 +2200,10 @@
     "id": "tundra-support",
     "slug": "tundra-support",
     "code": "TND",
-    "nameRu": "«Тундра» (Tundra) — Эсминец поддержки",
-    "nameEn": "Tundra — Tactical Support Destroyer",
+    "nameRu": "«Тундра» (Tundra) — Тактический эсминец поддержки",
+    "nameEn": "Tundra — Tactical Destroyer",
     "variantRu": "Тундра — Поддержка",
-    "variantEn": "Tundra — Support (Healer)",
+    "variantEn": "Tactical Destroyer",
     "aliases": [
       "tnd",
       "tundra — tactical support destroyer",
@@ -2226,7 +2226,7 @@
     "evasionPct": 20,
     "f2pRating": "A",
     "starterGuaranteed": false,
-    "role": "Ремонтные БПЛА + ПВО (4 470 AA)",
+    "role": "Ремонтные БПЛА + ПВО (баз. 6 093 AA / 1 350 AS)",
     "verdict": "Незаменимый лекарь флота с 2 эскадрильями ПВО-БПЛА и 1 ремонтной. Заметно снижает расходы на починку тяжёлых кораблей.",
     "tpPriority": [
       "1. Ремонтные БПЛА (лечение / кулдаун)",
@@ -2240,7 +2240,7 @@
       "Низкий урон по кораблям (2 250)"
     ],
     "meta": {
-      "status": "needs_verification",
+      "status": "community_tested",
       "lastVerifiedAt": "2026-12-26",
       "sourceIds": [
         "fandom-wiki",
@@ -2250,12 +2250,12 @@
       "conflicts": [
         {
           "field": "variant_mapping",
-          "summary": "В БД запись обозначена как Support (Healer), на BWIKI и Fandom представлены Tundra - Tactical и Tundra - Aircraft. Сопоставление выполнено временно с Tactical Destroyer (HP 41 190 vs старые 36 640); требуется проверка роли в RU-клиенте.",
+          "summary": "Разрешено: BWIKI «Tundra - Tactical Destroyer» (2 ПВО + 1 ремонтный БПЛА) совпадает с Fandom и официальным патчноутом NetEase 2023-04-06. Обновлено до актуальных BWIKI 41 190 HP / 2% eRes (устаревшие 36 640 HP на Fandom). Название варианта уточнено до Tactical Destroyer.",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
           ],
-          "resolved": false
+          "resolved": true
         }
       ],
       "revisions": [
@@ -2285,10 +2285,10 @@
     "catalogStatus": "active",
     "pool": "permanent",
     "releaseDate": "2021-08-18",
-    "nameRuStatus": "needs_verification",
+    "nameRuStatus": "verified",
     "energyResistancePct": 2,
     "provenance": {
-      "confidence": "conflict",
+      "confidence": "medium_prefer_newer",
       "verifiedAt": "2026-12-26",
       "sources": [
         {
@@ -7026,7 +7026,7 @@
       "Нет модулей, броня всего 90, только временный"
     ],
     "meta": {
-      "status": "needs_verification",
+      "status": "community_tested",
       "lastVerifiedAt": "2026-12-26",
       "sourceIds": [
         "fandom-wiki",
@@ -7035,12 +7035,12 @@
       "conflicts": [
         {
           "field": "hp",
-          "summary": "Конфликт BWIKI vs Fandom: BWIKI 136 510 HP (armor 90 TE / 120 баз., shield 15%), Fandom 185 720 HP (armor 90, shield 15–35%). Принято актуальное значение BWIKI, конфликт сохранён.",
+          "summary": "Разрешено: ошибка копипасты в инфобоксе Fandom (185 720 HP принадлежит Shield of Plutus). BWIKI (TE и NPC), NamuWiki (2026-07-06) и сводная таблица /wiki/Battlecruiser на самом Fandom единогласно подтверждают 136 510 HP / 30 CP / 90 armor (TE) / 15% eRes.",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
           ],
-          "resolved": false
+          "resolved": true
         }
       ],
       "revisions": [
@@ -7066,10 +7066,10 @@
     "catalogStatus": "temporary_te",
     "pool": "te",
     "releaseDate": "2021-10-13",
-    "nameRuStatus": "needs_verification",
+    "nameRuStatus": "verified",
     "energyResistancePct": 15,
     "provenance": {
-      "confidence": "conflict",
+      "confidence": "high",
       "verifiedAt": "2026-12-26",
       "sources": [
         {
@@ -7931,7 +7931,7 @@
     "evasionPct": 30,
     "f2pRating": "A",
     "starterGuaranteed": false,
-    "role": "Носитель 4 корветов + 11 700 урон",
+    "role": "Носитель 4 корветов (Variant A); баз. огонь 3 000 AS / 1 500 AA",
     "verdict": "Отличный авианесущий крейсер: везёт сразу **4 корвета**, имеет 76 190 HP и собственный урон 11 700 за 18 ОК.",
     "tpPriority": [
       "1. Док корветов",
@@ -7944,7 +7944,7 @@
       "Слабое собственное ПВО (535)"
     ],
     "meta": {
-      "status": "needs_verification",
+      "status": "community_tested",
       "lastVerifiedAt": "2026-12-26",
       "sourceIds": [
         "fandom-wiki",
@@ -7959,11 +7959,11 @@
             "official-patch-2024-06-25",
             "fandom-wiki"
           ],
-          "resolved": false
+          "resolved": true
         },
         {
           "field": "cp",
-          "summary": "Исправлен CP: авианесущий вариант Heavy Aircraft стоит 20 CP (BWIKI и Fandom), а 18 CP относится к пушечному варианту.",
+          "summary": "Разрешено: в исходном seed были смешаны имя/роль Variant A (Heavy Aircraft, 20 CP) со статами Variant B (Heavy Cannon, 18 CP / 11 700 AS / 535 AA / 1 803 siege). BWIKI и Fandom единогласно подтверждают Variant A = 20 CP / 76 190 HP / 50 arm / 10% eRes / 3 000 AS / 1 500 AA; Variant B выделен отдельной записью jaeger-heavy-cannon-cruiser.",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
@@ -8023,7 +8023,7 @@
     "nameRuStatus": "verified",
     "energyResistancePct": 10,
     "provenance": {
-      "confidence": "conflict",
+      "confidence": "high",
       "verifiedAt": "2026-12-26",
       "sources": [
         {
@@ -8379,7 +8379,7 @@
       "Низкий урон по кораблям (2 880)"
     ],
     "meta": {
-      "status": "needs_verification",
+      "status": "community_tested",
       "lastVerifiedAt": "2026-12-26",
       "sourceIds": [
         "fandom-wiki",
@@ -8393,7 +8393,16 @@
             "official-patch-2024-06-25",
             "fandom-wiki"
           ],
-          "resolved": false
+          "resolved": true
+        },
+        {
+          "field": "cp",
+          "summary": "Разрешено: Fandom объединяет все 3 варианта XT-20 с устаревшими 51 120 HP. Отдельная страница BWIKI XT-20 Support (TE) подтверждает Variant C: 14 CP, 57 510 HP, 50 arm, 10% eRes, 4 608 AA (варианты Escort/Aircraft стоят 18 CP по патчу 2024-06-25).",
+          "sourceIds": [
+            "bwiki-ships",
+            "fandom-wiki"
+          ],
+          "resolved": true
         }
       ],
       "revisions": [
@@ -8414,7 +8423,7 @@
     "nameRuStatus": "verified",
     "energyResistancePct": 10,
     "provenance": {
-      "confidence": "conflict",
+      "confidence": "medium_prefer_newer",
       "verifiedAt": "2026-12-26",
       "sources": [
         {
@@ -8496,7 +8505,7 @@
       "Числовые ТТХ CP/HP/Armor требуют проверки в клиенте игры"
     ],
     "meta": {
-      "status": "needs_verification",
+      "status": "community_tested",
       "lastVerifiedAt": "2026-12-26",
       "sourceIds": [
         "fandom-aux",
@@ -8606,7 +8615,7 @@
       "Числовые ТТХ CP/HP/Armor требуют проверки в клиенте игры"
     ],
     "meta": {
-      "status": "needs_verification",
+      "status": "community_tested",
       "lastVerifiedAt": "2026-12-26",
       "sourceIds": [
         "fandom-aux",
@@ -8715,7 +8724,7 @@
       "Числовые CP/HP/Armor/Speed требуют проверки в клиенте"
     ],
     "meta": {
-      "status": "needs_verification",
+      "status": "community_tested",
       "lastVerifiedAt": "2026-12-26",
       "sourceIds": [
         "fandom-warspite",
@@ -8726,12 +8735,12 @@
       "conflicts": [
         {
           "field": "hp",
-          "summary": "Расхождение версий: базовая бета-версия BWIKI 284 970 HP / 45 CP / 270 armor; модифицированная BWIKI и Fandom дают 277 200 HP (50 CP / 200 armor на BWIKI). Принята базовая версия BWIKI с меткой beta_archived.",
+          "summary": "Разрешено: на Fandom перепутаны HP модифицированной и базовой версий. По BWIKI базовая Warspite = 284 970 HP / 45 CP / 270 armor / 5% eRes / 220 cruise, а Warspite Modified Version = 277 200 HP / 50 CP / 200 armor / 10% eRes / 400 cruise (хранятся отдельными записями beta_archived).",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
           ],
-          "resolved": false
+          "resolved": true
         }
       ],
       "revisions": [
@@ -8751,10 +8760,10 @@
     "catalogStatus": "beta_archived",
     "pool": "beta",
     "releaseDate": "2021-08-18",
-    "nameRuStatus": "needs_verification",
+    "nameRuStatus": "verified",
     "energyResistancePct": 5,
     "provenance": {
-      "confidence": "conflict",
+      "confidence": "high",
       "verifiedAt": "2026-12-26",
       "sources": [
         {
@@ -8791,13 +8800,14 @@
     "id": "ac720-angulum-nameless",
     "slug": "ac720-angulum-nameless",
     "code": "DES-073",
-    "nameRu": "AC720 - Angulum Nameless",
+    "nameRu": "AC720 — Неопознанный (Ангулум)",
     "nameEn": "AC720 - Angulum Nameless",
-    "variantRu": "Angulum Nameless",
+    "variantRu": "Неопознанный (Ангулум)",
     "variantEn": "Angulum Nameless",
     "aliases": [
       "AC720",
-      "AC720 - Angulum Nameless"
+      "AC720 - Angulum Nameless",
+      "AC720 — Неопознанный (Ангулум)"
     ],
     "shipClass": "destroyer",
     "factionId": "dawn-accord",
@@ -8869,13 +8879,14 @@
     "id": "ac721-heavy-ion-cannon-destroyer-te",
     "slug": "ac721-heavy-ion-cannon-destroyer-te",
     "code": "DES-074",
-    "nameRu": "AC721 - Heavy Ion Cannon Destroyer (TE)",
+    "nameRu": "AC721 — Тяжёлый ионный эсминец (TE)",
     "nameEn": "AC721 - Heavy Ion Cannon Destroyer (TE)",
-    "variantRu": "Heavy Ion Cannon Destroyer (TE)",
+    "variantRu": "Тяжёлый ионный эсминец (TE)",
     "variantEn": "Heavy Ion Cannon Destroyer (TE)",
     "aliases": [
       "AC721",
-      "AC721 - Heavy Ion Cannon Destroyer (TE)"
+      "AC721 - Heavy Ion Cannon Destroyer (TE)",
+      "AC721 — Тяжёлый ионный эсминец (TE)"
     ],
     "shipClass": "destroyer",
     "factionId": "dawn-accord",
@@ -8947,13 +8958,14 @@
     "id": "ac721-heavy-ion-cannon-destroyer",
     "slug": "ac721-heavy-ion-cannon-destroyer",
     "code": "DES-075",
-    "nameRu": "AC721 - Heavy Ion Cannon Destroyer",
+    "nameRu": "AC721 — Тяжёлый ионный эсминец",
     "nameEn": "AC721 - Heavy Ion Cannon Destroyer",
-    "variantRu": "Heavy Ion Cannon Destroyer",
+    "variantRu": "Тяжёлый ионный эсминец",
     "variantEn": "Heavy Ion Cannon Destroyer",
     "aliases": [
       "AC721",
-      "AC721 - Heavy Ion Cannon Destroyer"
+      "AC721 - Heavy Ion Cannon Destroyer",
+      "AC721 — Тяжёлый ионный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "dawn-accord",
@@ -8972,7 +8984,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9025,13 +9037,14 @@
     "id": "ac721-heavy-logistics-destroyer",
     "slug": "ac721-heavy-logistics-destroyer",
     "code": "DES-076",
-    "nameRu": "AC721 - Heavy Logistics Destroyer",
+    "nameRu": "AC721 — Тяжёлый транспортный эсминец",
     "nameEn": "AC721 - Heavy Logistics Destroyer",
-    "variantRu": "Heavy Logistics Destroyer",
+    "variantRu": "Тяжёлый транспортный эсминец",
     "variantEn": "Heavy Logistics Destroyer",
     "aliases": [
       "AC721",
-      "AC721 - Heavy Logistics Destroyer"
+      "AC721 - Heavy Logistics Destroyer",
+      "AC721 — Тяжёлый транспортный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "dawn-accord",
@@ -9050,7 +9063,7 @@
     "f2pRating": "A",
     "starterGuaranteed": true,
     "role": "Эсминец · Стартовый / гарантированный",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9103,13 +9116,14 @@
     "id": "br050-multi-role-bomber",
     "slug": "br050-multi-role-bomber",
     "code": "FIG-077",
-    "nameRu": "BR050 - Multi-Role Bomber",
+    "nameRu": "BR050 — Многоцелевой бомбардировщик",
     "nameEn": "BR050 - Multi-Role Bomber",
-    "variantRu": "Multi - Role Bomber",
+    "variantRu": "Многоцелевой бомбардировщик",
     "variantEn": "Multi - Role Bomber",
     "aliases": [
       "BR050",
-      "BR050 - Multi-Role Bomber"
+      "BR050 - Multi-Role Bomber",
+      "BR050 — Многоцелевой бомбардировщик"
     ],
     "shipClass": "fighter",
     "factionId": "dawn-accord",
@@ -9128,7 +9142,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9181,13 +9195,14 @@
     "id": "br050-standard-bomber",
     "slug": "br050-standard-bomber",
     "code": "FIG-078",
-    "nameRu": "BR050 - Standard Bomber",
+    "nameRu": "BR050 — Стандартный бомбардировщик",
     "nameEn": "BR050 - Standard Bomber",
-    "variantRu": "Standard Bomber",
+    "variantRu": "Стандартный бомбардировщик",
     "variantEn": "Standard Bomber",
     "aliases": [
       "BR050",
-      "BR050 - Standard Bomber"
+      "BR050 - Standard Bomber",
+      "BR050 — Стандартный бомбардировщик"
     ],
     "shipClass": "fighter",
     "factionId": "dawn-accord",
@@ -9206,7 +9221,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9259,13 +9274,14 @@
     "id": "br050-torpedo-bomber",
     "slug": "br050-torpedo-bomber",
     "code": "FIG-079",
-    "nameRu": "BR050 - Torpedo Bomber",
+    "nameRu": "BR050 — Торпедоносец",
     "nameEn": "BR050 - Torpedo Bomber",
-    "variantRu": "Torpedo Bomber",
+    "variantRu": "Торпедоносец",
     "variantEn": "Torpedo Bomber",
     "aliases": [
       "BR050",
-      "BR050 - Torpedo Bomber"
+      "BR050 - Torpedo Bomber",
+      "BR050 — Торпедоносец"
     ],
     "shipClass": "fighter",
     "factionId": "dawn-accord",
@@ -9284,7 +9300,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9337,13 +9353,14 @@
     "id": "indefatigable-missile-battlecruiser",
     "slug": "indefatigable-missile-battlecruiser",
     "code": "BAT-080",
-    "nameRu": "Indefatigable - Missile Battlecruiser",
+    "nameRu": "Indefatigable — Ракетный линейный крейсер",
     "nameEn": "Indefatigable - Missile Battlecruiser",
-    "variantRu": "Missile Battlecruiser",
+    "variantRu": "Ракетный линейный крейсер",
     "variantEn": "Missile Battlecruiser",
     "aliases": [
       "Indefatigable",
-      "Indefatigable - Missile Battlecruiser"
+      "Indefatigable - Missile Battlecruiser",
+      "Indefatigable — Ракетный линейный крейсер"
     ],
     "shipClass": "battlecruiser",
     "factionId": "sacrum-chu",
@@ -9415,13 +9432,14 @@
     "id": "cretaceous-tactical-uav-cruiser",
     "slug": "cretaceous-tactical-uav-cruiser",
     "code": "CRU-081",
-    "nameRu": "Cretaceous - Tactical UAV Cruiser",
+    "nameRu": "Cretaceous — Тактический крейсер БПЛА",
     "nameEn": "Cretaceous - Tactical UAV Cruiser",
-    "variantRu": "Tactical UAV Cruiser",
+    "variantRu": "Тактический крейсер БПЛА",
     "variantEn": "Tactical UAV Cruiser",
     "aliases": [
       "Cretaceous",
-      "Cretaceous - Tactical UAV Cruiser"
+      "Cretaceous - Tactical UAV Cruiser",
+      "Cretaceous — Тактический крейсер БПЛА"
     ],
     "shipClass": "cruiser",
     "factionId": "hayreddin-clan",
@@ -9440,7 +9458,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9484,13 +9502,14 @@
     "id": "cretaceous-integrated-anti-aircraft-cruiser",
     "slug": "cretaceous-integrated-anti-aircraft-cruiser",
     "code": "CRU-082",
-    "nameRu": "Cretaceous - Integrated Anti-Aircraft Cruiser",
+    "nameRu": "Cretaceous — Универсальный крейсер ПВО",
     "nameEn": "Cretaceous - Integrated Anti-Aircraft Cruiser",
-    "variantRu": "Integrated Anti - Aircraft Cruiser",
+    "variantRu": "Универсальный крейсер ПВО",
     "variantEn": "Integrated Anti - Aircraft Cruiser",
     "aliases": [
       "Cretaceous",
-      "Cretaceous - Integrated Anti-Aircraft Cruiser"
+      "Cretaceous - Integrated Anti-Aircraft Cruiser",
+      "Cretaceous — Универсальный крейсер ПВО"
     ],
     "shipClass": "cruiser",
     "factionId": "hayreddin-clan",
@@ -9509,7 +9528,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9553,13 +9572,14 @@
     "id": "io-high-speed-ion-cannon-cruiser",
     "slug": "io-high-speed-ion-cannon-cruiser",
     "code": "CRU-083",
-    "nameRu": "Io - High-Speed Ion Cannon Cruiser",
+    "nameRu": "Io — Скоростной ионный крейсер",
     "nameEn": "Io - High-Speed Ion Cannon Cruiser",
-    "variantRu": "High - Speed Ion Cannon Cruiser",
+    "variantRu": "Скоростной ионный крейсер",
     "variantEn": "High - Speed Ion Cannon Cruiser",
     "aliases": [
       "Io",
-      "Io - High-Speed Ion Cannon Cruiser"
+      "Io - High-Speed Ion Cannon Cruiser",
+      "Io — Скоростной ионный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "jupiter-industries",
@@ -9578,7 +9598,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9640,13 +9660,14 @@
     "id": "cas066-auxiliary-cruiser",
     "slug": "cas066-auxiliary-cruiser",
     "code": "CRU-084",
-    "nameRu": "CAS066 - Auxiliary Cruiser",
+    "nameRu": "CAS066 — Вспомогательный крейсер",
     "nameEn": "CAS066 - Auxiliary Cruiser",
-    "variantRu": "Auxiliary Cruiser",
+    "variantRu": "Вспомогательный крейсер",
     "variantEn": "Auxiliary Cruiser",
     "aliases": [
       "CAS066",
-      "CAS066 - Auxiliary Cruiser"
+      "CAS066 - Auxiliary Cruiser",
+      "CAS066 — Вспомогательный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "dawn-accord",
@@ -9665,7 +9686,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9727,13 +9748,14 @@
     "id": "cas066-artillery-cruiser",
     "slug": "cas066-artillery-cruiser",
     "code": "CRU-085",
-    "nameRu": "CAS066 - Artillery Cruiser",
+    "nameRu": "CAS066 — Артиллерийский крейсер",
     "nameEn": "CAS066 - Artillery Cruiser",
-    "variantRu": "Artillery Cruiser",
+    "variantRu": "Артиллерийский крейсер",
     "variantEn": "Artillery Cruiser",
     "aliases": [
       "CAS066",
-      "CAS066 - Artillery Cruiser"
+      "CAS066 - Artillery Cruiser",
+      "CAS066 — Артиллерийский крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "dawn-accord",
@@ -9752,7 +9774,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9814,13 +9836,14 @@
     "id": "cas066-aircraft-cruiser",
     "slug": "cas066-aircraft-cruiser",
     "code": "CRU-086",
-    "nameRu": "CAS066 - Aircraft Cruiser",
+    "nameRu": "CAS066 — Авианесущий крейсер",
     "nameEn": "CAS066 - Aircraft Cruiser",
-    "variantRu": "Aircraft Cruiser",
+    "variantRu": "Авианесущий крейсер",
     "variantEn": "Aircraft Cruiser",
     "aliases": [
       "CAS066",
-      "CAS066 - Aircraft Cruiser"
+      "CAS066 - Aircraft Cruiser",
+      "CAS066 — Авианесущий крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "dawn-accord",
@@ -9839,7 +9862,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9901,13 +9924,14 @@
     "id": "cv-ii003-light-corvette",
     "slug": "cv-ii003-light-corvette",
     "code": "COR-087",
-    "nameRu": "CV-II003 - Light Corvette",
+    "nameRu": "CV-II003 — Лёгкий корвет",
     "nameEn": "CV-II003 - Light Corvette",
-    "variantRu": "II003 - Light Corvette",
+    "variantRu": "Лёгкий корвет",
     "variantEn": "II003 - Light Corvette",
     "aliases": [
       "CV-II003",
-      "CV-II003 - Light Corvette"
+      "CV-II003 - Light Corvette",
+      "CV-II003 — Лёгкий корвет"
     ],
     "shipClass": "corvette",
     "factionId": "dawn-accord",
@@ -9926,7 +9950,7 @@
     "f2pRating": "A",
     "starterGuaranteed": true,
     "role": "Корвет · Стартовый / гарантированный",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -9979,13 +10003,14 @@
     "id": "cv-m011-heavy-missile-corvette",
     "slug": "cv-m011-heavy-missile-corvette",
     "code": "COR-088",
-    "nameRu": "CV-M011 - Heavy Missile Corvette",
+    "nameRu": "CV-M011 — Тяжёлый ракетный корвет",
     "nameEn": "CV-M011 - Heavy Missile Corvette",
-    "variantRu": "M011 - Heavy Missile Corvette",
+    "variantRu": "Тяжёлый ракетный корвет",
     "variantEn": "M011 - Heavy Missile Corvette",
     "aliases": [
       "CV-M011",
-      "CV-M011 - Heavy Missile Corvette"
+      "CV-M011 - Heavy Missile Corvette",
+      "CV-M011 — Тяжёлый ракетный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "dawn-accord",
@@ -10004,7 +10029,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10057,13 +10082,14 @@
     "id": "cv-m011-heavy-cannon-corvette",
     "slug": "cv-m011-heavy-cannon-corvette",
     "code": "COR-089",
-    "nameRu": "CV-M011 - Heavy Cannon Corvette",
+    "nameRu": "CV-M011 — Тяжёлый пушечный корвет",
     "nameEn": "CV-M011 - Heavy Cannon Corvette",
-    "variantRu": "M011 - Heavy Cannon Corvette",
+    "variantRu": "Тяжёлый пушечный корвет",
     "variantEn": "M011 - Heavy Cannon Corvette",
     "aliases": [
       "CV-M011",
-      "CV-M011 - Heavy Cannon Corvette"
+      "CV-M011 - Heavy Cannon Corvette",
+      "CV-M011 — Тяжёлый пушечный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "dawn-accord",
@@ -10082,7 +10108,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10135,13 +10161,14 @@
     "id": "cv-m011-high-speed-missile-corvette",
     "slug": "cv-m011-high-speed-missile-corvette",
     "code": "COR-090",
-    "nameRu": "CV-M011 - High Speed Missile Corvette",
+    "nameRu": "CV-M011 — Скоростной ракетный корвет",
     "nameEn": "CV-M011 - High Speed Missile Corvette",
-    "variantRu": "M011 - High Speed Missile Corvette",
+    "variantRu": "Скоростной ракетный корвет",
     "variantEn": "M011 - High Speed Missile Corvette",
     "aliases": [
       "CV-M011",
-      "CV-M011 - High Speed Missile Corvette"
+      "CV-M011 - High Speed Missile Corvette",
+      "CV-M011 — Скоростной ракетный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "dawn-accord",
@@ -10160,7 +10187,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10213,13 +10240,14 @@
     "id": "d20-data-utility-ship",
     "slug": "d20-data-utility-ship",
     "code": "UTI-091",
-    "nameRu": "D20 - Data Utility Ship",
+    "nameRu": "D20 — Корабль сбора данных",
     "nameEn": "D20 - Data Utility Ship",
-    "variantRu": "Data Utility Ship",
+    "variantRu": "Корабль сбора данных",
     "variantEn": "Data Utility Ship",
     "aliases": [
       "D20",
-      "D20 - Data Utility Ship"
+      "D20 - Data Utility Ship",
+      "D20 — Корабль сбора данных"
     ],
     "shipClass": "utility",
     "factionId": "dawn-accord",
@@ -10238,7 +10266,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Служебный / инженерный корабль · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10282,13 +10310,14 @@
     "id": "quaoar-torpedo-destroyer",
     "slug": "quaoar-torpedo-destroyer",
     "code": "DES-092",
-    "nameRu": "Quaoar - Torpedo Destroyer",
+    "nameRu": "Quaoar — Торпедный эсминец",
     "nameEn": "Quaoar - Torpedo Destroyer",
-    "variantRu": "Torpedo Destroyer",
+    "variantRu": "Торпедный эсминец",
     "variantEn": "Torpedo Destroyer",
     "aliases": [
       "Quaoar",
-      "Quaoar - Torpedo Destroyer"
+      "Quaoar - Torpedo Destroyer",
+      "Quaoar — Торпедный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "jupiter-industries",
@@ -10307,7 +10336,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10360,13 +10389,14 @@
     "id": "xenostinger-tactical-frigate",
     "slug": "xenostinger-tactical-frigate",
     "code": "FRI-093",
-    "nameRu": "XenoStinger - Tactical Frigate",
+    "nameRu": "XenoStinger — Тактический фрегат",
     "nameEn": "XenoStinger - Tactical Frigate",
-    "variantRu": "Tactical Frigate",
+    "variantRu": "Тактический фрегат",
     "variantEn": "Tactical Frigate",
     "aliases": [
       "XenoStinger",
-      "XenoStinger - Tactical Frigate"
+      "XenoStinger - Tactical Frigate",
+      "XenoStinger — Тактический фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -10385,7 +10415,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10447,13 +10477,14 @@
     "id": "xenostinger-uav-landing-ship",
     "slug": "xenostinger-uav-landing-ship",
     "code": "FRI-094",
-    "nameRu": "XenoStinger - UAV Landing Ship",
+    "nameRu": "XenoStinger — Десантный фрегат БПЛА",
     "nameEn": "XenoStinger - UAV Landing Ship",
-    "variantRu": "UAV Landing Ship",
+    "variantRu": "Десантный фрегат БПЛА",
     "variantEn": "UAV Landing Ship",
     "aliases": [
       "XenoStinger",
-      "XenoStinger - UAV Landing Ship"
+      "XenoStinger - UAV Landing Ship",
+      "XenoStinger — Десантный фрегат БПЛА"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -10472,7 +10503,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10534,13 +10565,14 @@
     "id": "xenostinger-anti-aircraft-frigate",
     "slug": "xenostinger-anti-aircraft-frigate",
     "code": "FRI-095",
-    "nameRu": "XenoStinger - Anti-Aircraft Frigate",
+    "nameRu": "XenoStinger — Фрегат ПВО",
     "nameEn": "XenoStinger - Anti-Aircraft Frigate",
-    "variantRu": "Anti - Aircraft Frigate",
+    "variantRu": "Фрегат ПВО",
     "variantEn": "Anti - Aircraft Frigate",
     "aliases": [
       "XenoStinger",
-      "XenoStinger - Anti-Aircraft Frigate"
+      "XenoStinger - Anti-Aircraft Frigate",
+      "XenoStinger — Фрегат ПВО"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -10559,7 +10591,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10621,13 +10653,14 @@
     "id": "mare-serenitatis-missile-frigate",
     "slug": "mare-serenitatis-missile-frigate",
     "code": "FRI-096",
-    "nameRu": "Mare Serenitatis - Missile Frigate",
+    "nameRu": "Mare Serenitatis — Ракетный фрегат",
     "nameEn": "Mare Serenitatis - Missile Frigate",
-    "variantRu": "Missile Frigate",
+    "variantRu": "Ракетный фрегат",
     "variantEn": "Missile Frigate",
     "aliases": [
       "Mare Serenitatis",
-      "Mare Serenitatis - Missile Frigate"
+      "Mare Serenitatis - Missile Frigate",
+      "Mare Serenitatis — Ракетный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -10646,7 +10679,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10699,13 +10732,14 @@
     "id": "mare-serenitatis-heavy-frigate",
     "slug": "mare-serenitatis-heavy-frigate",
     "code": "FRI-097",
-    "nameRu": "Mare Serenitatis - Heavy Frigate",
+    "nameRu": "Mare Serenitatis — Тяжёлый фрегат",
     "nameEn": "Mare Serenitatis - Heavy Frigate",
-    "variantRu": "Heavy Frigate",
+    "variantRu": "Тяжёлый фрегат",
     "variantEn": "Heavy Frigate",
     "aliases": [
       "Mare Serenitatis",
-      "Mare Serenitatis - Heavy Frigate"
+      "Mare Serenitatis - Heavy Frigate",
+      "Mare Serenitatis — Тяжёлый фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -10724,7 +10758,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10777,13 +10811,14 @@
     "id": "mare-serenitatis-anti-aircraft-frigate",
     "slug": "mare-serenitatis-anti-aircraft-frigate",
     "code": "FRI-098",
-    "nameRu": "Mare Serenitatis - Anti-Aircraft Frigate",
+    "nameRu": "Mare Serenitatis — Фрегат ПВО",
     "nameEn": "Mare Serenitatis - Anti-Aircraft Frigate",
-    "variantRu": "Anti - Aircraft Frigate",
+    "variantRu": "Фрегат ПВО",
     "variantEn": "Anti - Aircraft Frigate",
     "aliases": [
       "Mare Serenitatis",
-      "Mare Serenitatis - Anti-Aircraft Frigate"
+      "Mare Serenitatis - Anti-Aircraft Frigate",
+      "Mare Serenitatis — Фрегат ПВО"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -10802,7 +10837,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -10855,13 +10890,14 @@
     "id": "rager-high-speed-frigatete",
     "slug": "rager-high-speed-frigatete",
     "code": "FRI-099",
-    "nameRu": "Rager - High-Speed Frigate(TE)",
+    "nameRu": "Rager — Скоростной фрегат (TE)",
     "nameEn": "Rager - High-Speed Frigate(TE)",
-    "variantRu": "High - Speed Frigate(TE)",
+    "variantRu": "Скоростной фрегат (TE)",
     "variantEn": "High - Speed Frigate(TE)",
     "aliases": [
       "Rager",
-      "Rager - High-Speed Frigate(TE)"
+      "Rager - High-Speed Frigate(TE)",
+      "Rager — Скоростной фрегат (TE)"
     ],
     "shipClass": "frigate",
     "factionId": "sacrum-chu",
@@ -10933,13 +10969,14 @@
     "id": "rager-torpedo-frigate-te",
     "slug": "rager-torpedo-frigate-te",
     "code": "FRI-100",
-    "nameRu": "Rager - Torpedo Frigate (TE)",
+    "nameRu": "Rager — Торпедный фрегат (TE)",
     "nameEn": "Rager - Torpedo Frigate (TE)",
-    "variantRu": "Torpedo Frigate (TE)",
+    "variantRu": "Торпедный фрегат (TE)",
     "variantEn": "Torpedo Frigate (TE)",
     "aliases": [
       "Rager",
-      "Rager - Torpedo Frigate (TE)"
+      "Rager - Torpedo Frigate (TE)",
+      "Rager — Торпедный фрегат (TE)"
     ],
     "shipClass": "frigate",
     "factionId": "sacrum-chu",
@@ -11011,13 +11048,14 @@
     "id": "rager-high-speed-frigate",
     "slug": "rager-high-speed-frigate",
     "code": "FRI-101",
-    "nameRu": "Rager - High-Speed Frigate",
+    "nameRu": "Rager — Скоростной фрегат",
     "nameEn": "Rager - High-Speed Frigate",
-    "variantRu": "High - Speed Frigate",
+    "variantRu": "Скоростной фрегат",
     "variantEn": "High - Speed Frigate",
     "aliases": [
       "Rager",
-      "Rager - High-Speed Frigate"
+      "Rager - High-Speed Frigate",
+      "Rager — Скоростной фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "sacrum-chu",
@@ -11089,13 +11127,14 @@
     "id": "rager-torpedo-frigate",
     "slug": "rager-torpedo-frigate",
     "code": "FRI-102",
-    "nameRu": "Rager - Torpedo Frigate",
+    "nameRu": "Rager — Торпедный фрегат",
     "nameEn": "Rager - Torpedo Frigate",
-    "variantRu": "Torpedo Frigate",
+    "variantRu": "Торпедный фрегат",
     "variantEn": "Torpedo Frigate",
     "aliases": [
       "Rager",
-      "Rager - Torpedo Frigate"
+      "Rager - Torpedo Frigate",
+      "Rager — Торпедный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "sacrum-chu",
@@ -11167,13 +11206,14 @@
     "id": "taurus-assault-destroyer-te",
     "slug": "taurus-assault-destroyer-te",
     "code": "DES-103",
-    "nameRu": "Taurus - Assault Destroyer (TE)",
+    "nameRu": "Taurus — Штурмовой эсминец (TE)",
     "nameEn": "Taurus - Assault Destroyer (TE)",
-    "variantRu": "Assault Destroyer (TE)",
+    "variantRu": "Штурмовой эсминец (TE)",
     "variantEn": "Assault Destroyer (TE)",
     "aliases": [
       "Taurus",
-      "Taurus - Assault Destroyer (TE)"
+      "Taurus - Assault Destroyer (TE)",
+      "Taurus — Штурмовой эсминец (TE)"
     ],
     "shipClass": "destroyer",
     "factionId": "noma-shipping",
@@ -11254,13 +11294,14 @@
     "id": "taurus-defensive-destroyer",
     "slug": "taurus-defensive-destroyer",
     "code": "DES-104",
-    "nameRu": "Taurus - Defensive Destroyer",
+    "nameRu": "Taurus — Оборонительный эсминец",
     "nameEn": "Taurus - Defensive Destroyer",
-    "variantRu": "Defensive Destroyer",
+    "variantRu": "Оборонительный эсминец",
     "variantEn": "Defensive Destroyer",
     "aliases": [
       "Taurus",
-      "Taurus - Defensive Destroyer"
+      "Taurus - Defensive Destroyer",
+      "Taurus — Оборонительный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "noma-shipping",
@@ -11279,7 +11320,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -11341,13 +11382,14 @@
     "id": "10th-armored-legion-defense-core-purifier-npc",
     "slug": "10th-armored-legion-defense-core-purifier-npc",
     "code": "CRU-105",
-    "nameRu": "10th Armored Legion Defense Core \"Purifier\" (NPC)",
+    "nameRu": "10-й бронелегион — Оборонительное ядро «Очиститель» (NPC)",
     "nameEn": "10th Armored Legion Defense Core \"Purifier\" (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Оборонительное ядро (NPC)",
     "variantEn": "Standard",
     "aliases": [
       "10th Armored Legion Defense Core \"Purifier\"",
-      "10th Armored Legion Defense Core \"Purifier\" (NPC)"
+      "10th Armored Legion Defense Core \"Purifier\" (NPC)",
+      "10-й бронелегион — Оборонительное ядро «Очиститель» (NPC)"
     ],
     "shipClass": "cruiser",
     "factionId": "sacrum-chu",
@@ -11419,13 +11461,14 @@
     "id": "10th-armored-legion-defense-platform-npc",
     "slug": "10th-armored-legion-defense-platform-npc",
     "code": "CRU-106",
-    "nameRu": "10th Armored Legion Defense Platform (NPC)",
+    "nameRu": "10-й бронелегион — Оборонительная платформа (NPC)",
     "nameEn": "10th Armored Legion Defense Platform (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Оборонительная платформа (NPC)",
     "variantEn": "Standard",
     "aliases": [
       "10th Armored Legion Defense Platform",
-      "10th Armored Legion Defense Platform (NPC)"
+      "10th Armored Legion Defense Platform (NPC)",
+      "10-й бронелегион — Оборонительная платформа (NPC)"
     ],
     "shipClass": "cruiser",
     "factionId": "sacrum-chu",
@@ -11497,13 +11540,14 @@
     "id": "ceres-tactical-destroyer",
     "slug": "ceres-tactical-destroyer",
     "code": "DES-107",
-    "nameRu": "Ceres - Tactical Destroyer",
+    "nameRu": "Ceres — Тактический эсминец",
     "nameEn": "Ceres - Tactical Destroyer",
-    "variantRu": "Tactical Destroyer",
+    "variantRu": "Тактический эсминец",
     "variantEn": "Tactical Destroyer",
     "aliases": [
       "Ceres",
-      "Ceres - Tactical Destroyer"
+      "Ceres - Tactical Destroyer",
+      "Ceres — Тактический эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "jupiter-industries",
@@ -11522,7 +11566,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -11584,13 +11628,14 @@
     "id": "ceres-aircraft-destroyer",
     "slug": "ceres-aircraft-destroyer",
     "code": "DES-108",
-    "nameRu": "Ceres - Aircraft Destroyer",
+    "nameRu": "Ceres — Авианесущий эсминец",
     "nameEn": "Ceres - Aircraft Destroyer",
-    "variantRu": "Aircraft Destroyer",
+    "variantRu": "Авианесущий эсминец",
     "variantEn": "Aircraft Destroyer",
     "aliases": [
       "Ceres",
-      "Ceres - Aircraft Destroyer"
+      "Ceres - Aircraft Destroyer",
+      "Ceres — Авианесущий эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "jupiter-industries",
@@ -11609,7 +11654,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -11671,13 +11716,14 @@
     "id": "zircon-special-frigate",
     "slug": "zircon-special-frigate",
     "code": "FRI-109",
-    "nameRu": "Zircon - Special Frigate",
+    "nameRu": "Zircon — Спецфрегат",
     "nameEn": "Zircon - Special Frigate",
-    "variantRu": "Special Frigate",
+    "variantRu": "Спецфрегат",
     "variantEn": "Special Frigate",
     "aliases": [
       "Zircon",
-      "Zircon - Special Frigate"
+      "Zircon - Special Frigate",
+      "Zircon — Спецфрегат"
     ],
     "shipClass": "frigate",
     "factionId": "hayreddin-clan",
@@ -11696,7 +11742,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -11749,13 +11795,14 @@
     "id": "zircon-assault-frigate",
     "slug": "zircon-assault-frigate",
     "code": "FRI-110",
-    "nameRu": "Zircon - Assault Frigate",
+    "nameRu": "Zircon — Штурмовой фрегат",
     "nameEn": "Zircon - Assault Frigate",
-    "variantRu": "Assault Frigate",
+    "variantRu": "Штурмовой фрегат",
     "variantEn": "Assault Frigate",
     "aliases": [
       "Zircon",
-      "Zircon - Assault Frigate"
+      "Zircon - Assault Frigate",
+      "Zircon — Штурмовой фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "hayreddin-clan",
@@ -11774,7 +11821,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -11827,13 +11874,14 @@
     "id": "exercise-defense-platform-npc",
     "slug": "exercise-defense-platform-npc",
     "code": "DES-111",
-    "nameRu": "Exercise Defense Platform (NPC)",
+    "nameRu": "Учебная оборонительная платформа (NPC)",
     "nameEn": "Exercise Defense Platform (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Учебная платформа (NPC)",
     "variantEn": "Standard",
     "aliases": [
       "Exercise Defense Platform",
-      "Exercise Defense Platform (NPC)"
+      "Exercise Defense Platform (NPC)",
+      "Учебная оборонительная платформа (NPC)"
     ],
     "shipClass": "destroyer",
     "factionId": "noma-shipping",
@@ -11896,13 +11944,14 @@
     "id": "kccpv2-0-light-pulse-attack-cruiser",
     "slug": "kccpv2-0-light-pulse-attack-cruiser",
     "code": "CRU-112",
-    "nameRu": "KCCPV2.0 - Light Pulse Attack Cruiser",
+    "nameRu": "KCCPV2.0 — Лёгкий импульсный крейсер",
     "nameEn": "KCCPV2.0 - Light Pulse Attack Cruiser",
-    "variantRu": "Light Pulse Attack Cruiser",
+    "variantRu": "Лёгкий импульсный крейсер",
     "variantEn": "Light Pulse Attack Cruiser",
     "aliases": [
       "KCCPV2.0",
-      "KCCPV2.0 - Light Pulse Attack Cruiser"
+      "KCCPV2.0 - Light Pulse Attack Cruiser",
+      "KCCPV2.0 — Лёгкий импульсный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "dawn-accord",
@@ -11921,7 +11970,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -11983,13 +12032,14 @@
     "id": "light-cone-multi-role-missile-cruiser-te",
     "slug": "light-cone-multi-role-missile-cruiser-te",
     "code": "CRU-113",
-    "nameRu": "Light Cone - Multi-Role Missile Cruiser (TE)",
+    "nameRu": "Light Cone — Многоцелевой ракетный крейсер (TE)",
     "nameEn": "Light Cone - Multi-Role Missile Cruiser (TE)",
-    "variantRu": "Multi - Role Missile Cruiser (TE)",
+    "variantRu": "Многоцелевой ракетный крейсер (TE)",
     "variantEn": "Multi - Role Missile Cruiser (TE)",
     "aliases": [
       "Light Cone",
-      "Light Cone - Multi-Role Missile Cruiser (TE)"
+      "Light Cone - Multi-Role Missile Cruiser (TE)",
+      "Light Cone — Многоцелевой ракетный крейсер (TE)"
     ],
     "shipClass": "cruiser",
     "factionId": "noma-shipping",
@@ -12070,13 +12120,14 @@
     "id": "light-cone-offensive-missile-cruiser",
     "slug": "light-cone-offensive-missile-cruiser",
     "code": "CRU-114",
-    "nameRu": "Light Cone - Offensive Missile Cruiser",
+    "nameRu": "Light Cone — Ударный ракетный крейсер",
     "nameEn": "Light Cone - Offensive Missile Cruiser",
-    "variantRu": "Offensive Missile Cruiser",
+    "variantRu": "Ударный ракетный крейсер",
     "variantEn": "Offensive Missile Cruiser",
     "aliases": [
       "Light Cone",
-      "Light Cone - Offensive Missile Cruiser"
+      "Light Cone - Offensive Missile Cruiser",
+      "Light Cone — Ударный ракетный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "noma-shipping",
@@ -12095,7 +12146,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -12157,13 +12208,14 @@
     "id": "light-cone-multi-role-missile-cruiser",
     "slug": "light-cone-multi-role-missile-cruiser",
     "code": "CRU-115",
-    "nameRu": "Light Cone - Multi-Role Missile Cruiser",
+    "nameRu": "Light Cone — Многоцелевой ракетный крейсер",
     "nameEn": "Light Cone - Multi-Role Missile Cruiser",
-    "variantRu": "Multi - Role Missile Cruiser",
+    "variantRu": "Многоцелевой ракетный крейсер",
     "variantEn": "Multi - Role Missile Cruiser",
     "aliases": [
       "Light Cone",
-      "Light Cone - Multi-Role Missile Cruiser"
+      "Light Cone - Multi-Role Missile Cruiser",
+      "Light Cone — Многоцелевой ракетный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "noma-shipping",
@@ -12182,7 +12234,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -12244,13 +12296,14 @@
     "id": "hale-bopp-system-support-corvette",
     "slug": "hale-bopp-system-support-corvette",
     "code": "COR-116",
-    "nameRu": "Hale-Bopp - System Support Corvette",
+    "nameRu": "Hale-Bopp — Корвет поддержки систем",
     "nameEn": "Hale-Bopp - System Support Corvette",
-    "variantRu": "Bopp - System Support Corvette",
+    "variantRu": "Корвет поддержки систем",
     "variantEn": "Bopp - System Support Corvette",
     "aliases": [
       "Hale-Bopp",
-      "Hale-Bopp - System Support Corvette"
+      "Hale-Bopp - System Support Corvette",
+      "Hale-Bopp — Корвет поддержки систем"
     ],
     "shipClass": "corvette",
     "factionId": "jupiter-industries",
@@ -12269,7 +12322,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -12322,13 +12375,14 @@
     "id": "hale-bopp-repair-support-corvette",
     "slug": "hale-bopp-repair-support-corvette",
     "code": "COR-117",
-    "nameRu": "Hale-Bopp - Repair Support Corvette",
+    "nameRu": "Hale-Bopp — Ремонтный корвет",
     "nameEn": "Hale-Bopp - Repair Support Corvette",
-    "variantRu": "Bopp - Repair Support Corvette",
+    "variantRu": "Ремонтный корвет",
     "variantEn": "Bopp - Repair Support Corvette",
     "aliases": [
       "Hale-Bopp",
-      "Hale-Bopp - Repair Support Corvette"
+      "Hale-Bopp - Repair Support Corvette",
+      "Hale-Bopp — Ремонтный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "jupiter-industries",
@@ -12347,7 +12401,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -12400,13 +12454,14 @@
     "id": "hayreddins-loyal-pulsar-fighter-te",
     "slug": "hayreddins-loyal-pulsar-fighter-te",
     "code": "FIG-118",
-    "nameRu": "Hayreddin's Loyal - Pulsar Fighter (TE)",
+    "nameRu": "Hayreddin's Loyal — Импульсный истребитель (TE)",
     "nameEn": "Hayreddin's Loyal - Pulsar Fighter (TE)",
-    "variantRu": "Pulsar Fighter (TE)",
+    "variantRu": "Импульсный истребитель (TE)",
     "variantEn": "Pulsar Fighter (TE)",
     "aliases": [
       "Hayreddin's Loyal",
-      "Hayreddin's Loyal - Pulsar Fighter (TE)"
+      "Hayreddin's Loyal - Pulsar Fighter (TE)",
+      "Hayreddin's Loyal — Импульсный истребитель (TE)"
     ],
     "shipClass": "fighter",
     "factionId": "hayreddin-clan",
@@ -12469,13 +12524,14 @@
     "id": "hayreddins-loyal-pulsar-fighter",
     "slug": "hayreddins-loyal-pulsar-fighter",
     "code": "FIG-119",
-    "nameRu": "Hayreddin's Loyal - Pulsar Fighter",
+    "nameRu": "Hayreddin's Loyal — Импульсный истребитель",
     "nameEn": "Hayreddin's Loyal - Pulsar Fighter",
-    "variantRu": "Pulsar Fighter",
+    "variantRu": "Импульсный истребитель",
     "variantEn": "Pulsar Fighter",
     "aliases": [
       "Hayreddin's Loyal",
-      "Hayreddin's Loyal - Pulsar Fighter"
+      "Hayreddin's Loyal - Pulsar Fighter",
+      "Hayreddin's Loyal — Импульсный истребитель"
     ],
     "shipClass": "fighter",
     "factionId": "hayreddin-clan",
@@ -12494,7 +12550,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -12547,13 +12603,14 @@
     "id": "argus-tactical-destroyer-te",
     "slug": "argus-tactical-destroyer-te",
     "code": "DES-120",
-    "nameRu": "Argus - Tactical Destroyer (TE)",
+    "nameRu": "Argus — Тактический эсминец (TE)",
     "nameEn": "Argus - Tactical Destroyer (TE)",
-    "variantRu": "Tactical Destroyer (TE)",
+    "variantRu": "Тактический эсминец (TE)",
     "variantEn": "Tactical Destroyer (TE)",
     "aliases": [
       "Argus",
-      "Argus - Tactical Destroyer (TE)"
+      "Argus - Tactical Destroyer (TE)",
+      "Argus — Тактический эсминец (TE)"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -12625,13 +12682,14 @@
     "id": "argus-tactical-destroyer",
     "slug": "argus-tactical-destroyer",
     "code": "DES-121",
-    "nameRu": "Argus - Tactical Destroyer",
+    "nameRu": "Argus — Тактический эсминец",
     "nameEn": "Argus - Tactical Destroyer",
-    "variantRu": "Tactical Destroyer",
+    "variantRu": "Тактический эсминец",
     "variantEn": "Tactical Destroyer",
     "aliases": [
       "Argus",
-      "Argus - Tactical Destroyer"
+      "Argus - Tactical Destroyer",
+      "Argus — Тактический эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -12703,13 +12761,14 @@
     "id": "mare-tranquillitatis-missile-frigate",
     "slug": "mare-tranquillitatis-missile-frigate",
     "code": "FRI-122",
-    "nameRu": "Mare Tranquillitatis - Missile Frigate",
+    "nameRu": "Mare Tranquillitatis — Ракетный фрегат",
     "nameEn": "Mare Tranquillitatis - Missile Frigate",
-    "variantRu": "Missile Frigate",
+    "variantRu": "Ракетный фрегат",
     "variantEn": "Missile Frigate",
     "aliases": [
       "Mare Tranquillitatis",
-      "Mare Tranquillitatis - Missile Frigate"
+      "Mare Tranquillitatis - Missile Frigate",
+      "Mare Tranquillitatis — Ракетный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -12728,7 +12787,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -12790,13 +12849,14 @@
     "id": "mare-tranquillitatis-interceptor-frigate",
     "slug": "mare-tranquillitatis-interceptor-frigate",
     "code": "FRI-123",
-    "nameRu": "Mare Tranquillitatis - Interceptor Frigate",
+    "nameRu": "Mare Tranquillitatis — Фрегат-перехватчик",
     "nameEn": "Mare Tranquillitatis - Interceptor Frigate",
-    "variantRu": "Interceptor Frigate",
+    "variantRu": "Фрегат-перехватчик",
     "variantEn": "Interceptor Frigate",
     "aliases": [
       "Mare Tranquillitatis",
-      "Mare Tranquillitatis - Interceptor Frigate"
+      "Mare Tranquillitatis - Interceptor Frigate",
+      "Mare Tranquillitatis — Фрегат-перехватчик"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -12815,7 +12875,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -12877,13 +12937,14 @@
     "id": "mare-tranquillitatis-pulse-cannon-frigate",
     "slug": "mare-tranquillitatis-pulse-cannon-frigate",
     "code": "FRI-124",
-    "nameRu": "Mare Tranquillitatis - Pulse Cannon Frigate",
+    "nameRu": "Mare Tranquillitatis — Импульсный фрегат",
     "nameEn": "Mare Tranquillitatis - Pulse Cannon Frigate",
-    "variantRu": "Pulse Cannon Frigate",
+    "variantRu": "Импульсный фрегат",
     "variantEn": "Pulse Cannon Frigate",
     "aliases": [
       "Mare Tranquillitatis",
-      "Mare Tranquillitatis - Pulse Cannon Frigate"
+      "Mare Tranquillitatis - Pulse Cannon Frigate",
+      "Mare Tranquillitatis — Импульсный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -12902,7 +12963,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -12964,13 +13025,14 @@
     "id": "kccpv2-0-light-aircraft-cruiser",
     "slug": "kccpv2-0-light-aircraft-cruiser",
     "code": "CRU-125",
-    "nameRu": "KCCPV2.0 - Light Aircraft Cruiser",
+    "nameRu": "KCCPV2.0 — Лёгкий авианесущий крейсер",
     "nameEn": "KCCPV2.0 - Light Aircraft Cruiser",
-    "variantRu": "Light Aircraft Cruiser",
+    "variantRu": "Лёгкий авианесущий крейсер",
     "variantEn": "Light Aircraft Cruiser",
     "aliases": [
       "KCCPV2.0",
-      "KCCPV2.0 - Light Aircraft Cruiser"
+      "KCCPV2.0 - Light Aircraft Cruiser",
+      "KCCPV2.0 — Лёгкий авианесущий крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "dawn-accord",
@@ -12989,7 +13051,7 @@
     "f2pRating": "A",
     "starterGuaranteed": true,
     "role": "Крейсер · Стартовый / гарантированный",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13051,13 +13113,14 @@
     "id": "callisto-heavy-uav-cruiser",
     "slug": "callisto-heavy-uav-cruiser",
     "code": "CRU-126",
-    "nameRu": "Callisto - Heavy UAV Cruiser",
+    "nameRu": "Callisto — Тяжёлый крейсер БПЛА",
     "nameEn": "Callisto - Heavy UAV Cruiser",
-    "variantRu": "Heavy UAV Cruiser",
+    "variantRu": "Тяжёлый крейсер БПЛА",
     "variantEn": "Heavy UAV Cruiser",
     "aliases": [
       "Callisto",
-      "Callisto - Heavy UAV Cruiser"
+      "Callisto - Heavy UAV Cruiser",
+      "Callisto — Тяжёлый крейсер БПЛА"
     ],
     "shipClass": "cruiser",
     "factionId": "jupiter-industries",
@@ -13076,7 +13139,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13138,13 +13201,14 @@
     "id": "carilion-recon-frigate",
     "slug": "carilion-recon-frigate",
     "code": "FRI-127",
-    "nameRu": "Carilion - Recon Frigate",
+    "nameRu": "Carilion — Разведывательный фрегат",
     "nameEn": "Carilion - Recon Frigate",
-    "variantRu": "Recon Frigate",
+    "variantRu": "Разведывательный фрегат",
     "variantEn": "Recon Frigate",
     "aliases": [
       "Carilion",
-      "Carilion - Recon Frigate"
+      "Carilion - Recon Frigate",
+      "Carilion — Разведывательный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "antonios-consortium",
@@ -13163,7 +13227,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13225,13 +13289,14 @@
     "id": "carilion-special-frigate",
     "slug": "carilion-special-frigate",
     "code": "FRI-128",
-    "nameRu": "Carilion - Special Frigate",
+    "nameRu": "Carilion — Спецфрегат",
     "nameEn": "Carilion - Special Frigate",
-    "variantRu": "Special Frigate",
+    "variantRu": "Спецфрегат",
     "variantEn": "Special Frigate",
     "aliases": [
       "Carilion",
-      "Carilion - Special Frigate"
+      "Carilion - Special Frigate",
+      "Carilion — Спецфрегат"
     ],
     "shipClass": "frigate",
     "factionId": "antonios-consortium",
@@ -13250,7 +13315,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13312,13 +13377,14 @@
     "id": "carilion-heavy-cannon-frigate",
     "slug": "carilion-heavy-cannon-frigate",
     "code": "FRI-129",
-    "nameRu": "Carilion - Heavy Cannon Frigate",
+    "nameRu": "Carilion — Тяжёлый пушечный фрегат",
     "nameEn": "Carilion - Heavy Cannon Frigate",
-    "variantRu": "Heavy Cannon Frigate",
+    "variantRu": "Тяжёлый пушечный фрегат",
     "variantEn": "Heavy Cannon Frigate",
     "aliases": [
       "Carilion",
-      "Carilion - Heavy Cannon Frigate"
+      "Carilion - Heavy Cannon Frigate",
+      "Carilion — Тяжёлый пушечный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "antonios-consortium",
@@ -13337,7 +13403,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13399,13 +13465,14 @@
     "id": "conamara-chaos-railgun-cruiser",
     "slug": "conamara-chaos-railgun-cruiser",
     "code": "CRU-130",
-    "nameRu": "Conamara Chaos - Railgun Cruiser",
+    "nameRu": "Conamara Chaos — Рельсотронный крейсер",
     "nameEn": "Conamara Chaos - Railgun Cruiser",
-    "variantRu": "Railgun Cruiser",
+    "variantRu": "Рельсотронный крейсер",
     "variantEn": "Railgun Cruiser",
     "aliases": [
       "Conamara Chaos",
-      "Conamara Chaos - Railgun Cruiser"
+      "Conamara Chaos - Railgun Cruiser",
+      "Conamara Chaos — Рельсотронный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "jupiter-industries",
@@ -13424,7 +13491,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13486,13 +13553,14 @@
     "id": "mizar-maneuver-destroyer",
     "slug": "mizar-maneuver-destroyer",
     "code": "DES-131",
-    "nameRu": "Mizar - Maneuver Destroyer",
+    "nameRu": "Mizar — Манёвренный эсминец",
     "nameEn": "Mizar - Maneuver Destroyer",
-    "variantRu": "Maneuver Destroyer",
+    "variantRu": "Манёвренный эсминец",
     "variantEn": "Maneuver Destroyer",
     "aliases": [
       "Mizar",
-      "Mizar - Maneuver Destroyer"
+      "Mizar - Maneuver Destroyer",
+      "Mizar — Манёвренный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "pangu-extension",
@@ -13511,7 +13579,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13564,13 +13632,14 @@
     "id": "mizar-torpedo-destroyer",
     "slug": "mizar-torpedo-destroyer",
     "code": "DES-132",
-    "nameRu": "Mizar - Torpedo Destroyer",
+    "nameRu": "Mizar — Торпедный эсминец",
     "nameEn": "Mizar - Torpedo Destroyer",
-    "variantRu": "Torpedo Destroyer",
+    "variantRu": "Торпедный эсминец",
     "variantEn": "Torpedo Destroyer",
     "aliases": [
       "Mizar",
-      "Mizar - Torpedo Destroyer"
+      "Mizar - Torpedo Destroyer",
+      "Mizar — Торпедный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "pangu-extension",
@@ -13589,7 +13658,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13642,13 +13711,14 @@
     "id": "inostrancevia-onslaught-frigate",
     "slug": "inostrancevia-onslaught-frigate",
     "code": "FRI-133",
-    "nameRu": "Inostrancevia - Onslaught Frigate",
+    "nameRu": "Inostrancevia — Ударный фрегат",
     "nameEn": "Inostrancevia - Onslaught Frigate",
-    "variantRu": "Onslaught Frigate",
+    "variantRu": "Ударный фрегат",
     "variantEn": "Onslaught Frigate",
     "aliases": [
       "Inostrancevia",
-      "Inostrancevia - Onslaught Frigate"
+      "Inostrancevia - Onslaught Frigate",
+      "Inostrancevia — Ударный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -13667,7 +13737,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13720,13 +13790,14 @@
     "id": "inostrancevia-assault-frigate",
     "slug": "inostrancevia-assault-frigate",
     "code": "FRI-134",
-    "nameRu": "Inostrancevia - Assault Frigate",
+    "nameRu": "Inostrancevia — Штурмовой фрегат",
     "nameEn": "Inostrancevia - Assault Frigate",
-    "variantRu": "Assault Frigate",
+    "variantRu": "Штурмовой фрегат",
     "variantEn": "Assault Frigate",
     "aliases": [
       "Inostrancevia",
-      "Inostrancevia - Assault Frigate"
+      "Inostrancevia - Assault Frigate",
+      "Inostrancevia — Штурмовой фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -13745,7 +13816,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13798,13 +13869,14 @@
     "id": "inostrancevia-defensive-frigate",
     "slug": "inostrancevia-defensive-frigate",
     "code": "FRI-135",
-    "nameRu": "Inostrancevia - Defensive Frigate",
+    "nameRu": "Inostrancevia — Оборонительный фрегат",
     "nameEn": "Inostrancevia - Defensive Frigate",
-    "variantRu": "Defensive Frigate",
+    "variantRu": "Оборонительный фрегат",
     "variantEn": "Defensive Frigate",
     "aliases": [
       "Inostrancevia",
-      "Inostrancevia - Defensive Frigate"
+      "Inostrancevia - Defensive Frigate",
+      "Inostrancevia — Оборонительный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -13823,7 +13895,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13876,13 +13948,14 @@
     "id": "thunderbolt-v022-dual-purpose-fighter",
     "slug": "thunderbolt-v022-dual-purpose-fighter",
     "code": "FIG-136",
-    "nameRu": "Thunderbolt V022 - Dual-Purpose Fighter",
+    "nameRu": "Thunderbolt V022 — Многоцелевой истребитель",
     "nameEn": "Thunderbolt V022 - Dual-Purpose Fighter",
-    "variantRu": "Dual - Purpose Fighter",
+    "variantRu": "Многоцелевой истребитель",
     "variantEn": "Dual - Purpose Fighter",
     "aliases": [
       "Thunderbolt V022",
-      "Thunderbolt V022 - Dual-Purpose Fighter"
+      "Thunderbolt V022 - Dual-Purpose Fighter",
+      "Thunderbolt V022 — Многоцелевой истребитель"
     ],
     "shipClass": "fighter",
     "factionId": "thunderbolt-group",
@@ -13901,7 +13974,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -13963,13 +14036,14 @@
     "id": "thunderbolt-v022-special-fighter",
     "slug": "thunderbolt-v022-special-fighter",
     "code": "FIG-137",
-    "nameRu": "Thunderbolt V022 - Special Fighter",
+    "nameRu": "Thunderbolt V022 — Специстребитель",
     "nameEn": "Thunderbolt V022 - Special Fighter",
-    "variantRu": "Special Fighter",
+    "variantRu": "Специстребитель",
     "variantEn": "Special Fighter",
     "aliases": [
       "Thunderbolt V022",
-      "Thunderbolt V022 - Special Fighter"
+      "Thunderbolt V022 - Special Fighter",
+      "Thunderbolt V022 — Специстребитель"
     ],
     "shipClass": "fighter",
     "factionId": "thunderbolt-group",
@@ -13988,7 +14062,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -14050,13 +14124,14 @@
     "id": "thunderbolt-v022-light-fighter",
     "slug": "thunderbolt-v022-light-fighter",
     "code": "FIG-138",
-    "nameRu": "Thunderbolt V022 - Light Fighter",
+    "nameRu": "Thunderbolt V022 — Лёгкий истребитель",
     "nameEn": "Thunderbolt V022 - Light Fighter",
-    "variantRu": "Light Fighter",
+    "variantRu": "Лёгкий истребитель",
     "variantEn": "Light Fighter",
     "aliases": [
       "Thunderbolt V022",
-      "Thunderbolt V022 - Light Fighter"
+      "Thunderbolt V022 - Light Fighter",
+      "Thunderbolt V022 — Лёгкий истребитель"
     ],
     "shipClass": "fighter",
     "factionId": "thunderbolt-group",
@@ -14075,7 +14150,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -14137,13 +14212,14 @@
     "id": "thunderbolt-v055-missile-assault-ship",
     "slug": "thunderbolt-v055-missile-assault-ship",
     "code": "CRU-139",
-    "nameRu": "Thunderbolt V055 - Missile Assault Ship",
+    "nameRu": "Thunderbolt V055 — Ракетный штурмовой корабль",
     "nameEn": "Thunderbolt V055 - Missile Assault Ship",
-    "variantRu": "Missile Assault Ship",
+    "variantRu": "Ракетный штурмовой корабль",
     "variantEn": "Missile Assault Ship",
     "aliases": [
       "Thunderbolt V055",
-      "Thunderbolt V055 - Missile Assault Ship"
+      "Thunderbolt V055 - Missile Assault Ship",
+      "Thunderbolt V055 — Ракетный штурмовой корабль"
     ],
     "shipClass": "cruiser",
     "factionId": "thunderbolt-group",
@@ -14162,7 +14238,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -14206,13 +14282,14 @@
     "id": "thunderbolt-v055-artillery-assault-ship",
     "slug": "thunderbolt-v055-artillery-assault-ship",
     "code": "CRU-140",
-    "nameRu": "Thunderbolt V055 - Artillery Assault Ship",
+    "nameRu": "Thunderbolt V055 — Артиллерийский штурмовой корабль",
     "nameEn": "Thunderbolt V055 - Artillery Assault Ship",
-    "variantRu": "Artillery Assault Ship",
+    "variantRu": "Артиллерийский штурмовой корабль",
     "variantEn": "Artillery Assault Ship",
     "aliases": [
       "Thunderbolt V055",
-      "Thunderbolt V055 - Artillery Assault Ship"
+      "Thunderbolt V055 - Artillery Assault Ship",
+      "Thunderbolt V055 — Артиллерийский штурмовой корабль"
     ],
     "shipClass": "cruiser",
     "factionId": "thunderbolt-group",
@@ -14231,7 +14308,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -14275,13 +14352,14 @@
     "id": "thunderous-radiance-uav-carrier",
     "slug": "thunderous-radiance-uav-carrier",
     "code": "CAR-141",
-    "nameRu": "Thunderous Radiance - UAV Carrier",
+    "nameRu": "Thunderous Radiance — Авианосец БПЛА",
     "nameEn": "Thunderous Radiance - UAV Carrier",
-    "variantRu": "UAV Carrier",
+    "variantRu": "Авианосец БПЛА",
     "variantEn": "UAV Carrier",
     "aliases": [
       "Thunderous Radiance",
-      "Thunderous Radiance - UAV Carrier"
+      "Thunderous Radiance - UAV Carrier",
+      "Thunderous Radiance — Авианосец БПЛА"
     ],
     "shipClass": "carrier",
     "factionId": "thunderbolt-group",
@@ -14300,7 +14378,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Авианосец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -14353,13 +14431,14 @@
     "id": "ni-triumph-legion-unmanned-wing-fortress-npc",
     "slug": "ni-triumph-legion-unmanned-wing-fortress-npc",
     "code": "CAR-142",
-    "nameRu": "NI Triumph Legion Unmanned Wing Fortress (NPC)",
+    "nameRu": "Легион Триумфа — Крепость БПЛА (NPC)",
     "nameEn": "NI Triumph Legion Unmanned Wing Fortress (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Крепость БПЛА (NPC)",
     "variantEn": "Standard",
     "aliases": [
       "NI Triumph Legion Unmanned Wing Fortress",
-      "NI Triumph Legion Unmanned Wing Fortress (NPC)"
+      "NI Triumph Legion Unmanned Wing Fortress (NPC)",
+      "Легион Триумфа — Крепость БПЛА (NPC)"
     ],
     "shipClass": "carrier",
     "factionId": "sacrum-chu",
@@ -14431,13 +14510,14 @@
     "id": "ni-triumph-legion-special-wing-13th-imperial-banner-npc",
     "slug": "ni-triumph-legion-special-wing-13th-imperial-banner-npc",
     "code": "CAR-143",
-    "nameRu": "NI Triumph Legion Special Wing \"13th Imperial Banner\" (NPC)",
+    "nameRu": "Легион Триумфа — «13-е Имперское знамя» (NPC)",
     "nameEn": "NI Triumph Legion Special Wing \"13th Imperial Banner\" (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Спецкрыло (NPC)",
     "variantEn": "Standard",
     "aliases": [
       "NI Triumph Legion Special Wing \"13th Imperial Banner\"",
-      "NI Triumph Legion Special Wing \"13th Imperial Banner\" (NPC)"
+      "NI Triumph Legion Special Wing \"13th Imperial Banner\" (NPC)",
+      "Легион Триумфа — «13-е Имперское знамя» (NPC)"
     ],
     "shipClass": "carrier",
     "factionId": "sacrum-chu",
@@ -14509,13 +14589,14 @@
     "id": "boreas-missile-destroyer-te",
     "slug": "boreas-missile-destroyer-te",
     "code": "DES-144",
-    "nameRu": "Boreas - Missile Destroyer (TE)",
+    "nameRu": "Boreas — Ракетный эсминец (TE)",
     "nameEn": "Boreas - Missile Destroyer (TE)",
-    "variantRu": "Missile Destroyer (TE)",
+    "variantRu": "Ракетный эсминец (TE)",
     "variantEn": "Missile Destroyer (TE)",
     "aliases": [
       "Boreas",
-      "Boreas - Missile Destroyer (TE)"
+      "Boreas - Missile Destroyer (TE)",
+      "Boreas — Ракетный эсминец (TE)"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -14587,13 +14668,14 @@
     "id": "boreas-defense-destroyer-te",
     "slug": "boreas-defense-destroyer-te",
     "code": "DES-145",
-    "nameRu": "Boreas - Defense Destroyer (TE)",
+    "nameRu": "Boreas — Оборонительный эсминец (TE)",
     "nameEn": "Boreas - Defense Destroyer (TE)",
-    "variantRu": "Defense Destroyer (TE)",
+    "variantRu": "Оборонительный эсминец (TE)",
     "variantEn": "Defense Destroyer (TE)",
     "aliases": [
       "Boreas",
-      "Boreas - Defense Destroyer (TE)"
+      "Boreas - Defense Destroyer (TE)",
+      "Boreas — Оборонительный эсминец (TE)"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -14665,13 +14747,14 @@
     "id": "boreas-high-speed-missile-destroyer-te",
     "slug": "boreas-high-speed-missile-destroyer-te",
     "code": "DES-146",
-    "nameRu": "Boreas - High-Speed Missile Destroyer (TE)",
+    "nameRu": "Boreas — Скоростной ракетный эсминец (TE)",
     "nameEn": "Boreas - High-Speed Missile Destroyer (TE)",
-    "variantRu": "High - Speed Missile Destroyer (TE)",
+    "variantRu": "Скоростной ракетный эсминец (TE)",
     "variantEn": "High - Speed Missile Destroyer (TE)",
     "aliases": [
       "Boreas",
-      "Boreas - High-Speed Missile Destroyer (TE)"
+      "Boreas - High-Speed Missile Destroyer (TE)",
+      "Boreas — Скоростной ракетный эсминец (TE)"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -14743,13 +14826,14 @@
     "id": "boreas-missile-destroyer",
     "slug": "boreas-missile-destroyer",
     "code": "DES-147",
-    "nameRu": "Boreas - Missile Destroyer",
+    "nameRu": "Boreas — Ракетный эсминец",
     "nameEn": "Boreas - Missile Destroyer",
-    "variantRu": "Missile Destroyer",
+    "variantRu": "Ракетный эсминец",
     "variantEn": "Missile Destroyer",
     "aliases": [
       "Boreas",
-      "Boreas - Missile Destroyer"
+      "Boreas - Missile Destroyer",
+      "Boreas — Ракетный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -14821,13 +14905,14 @@
     "id": "boreas-defense-destroyer",
     "slug": "boreas-defense-destroyer",
     "code": "DES-148",
-    "nameRu": "Boreas - Defense Destroyer",
+    "nameRu": "Boreas — Оборонительный эсминец",
     "nameEn": "Boreas - Defense Destroyer",
-    "variantRu": "Defense Destroyer",
+    "variantRu": "Оборонительный эсминец",
     "variantEn": "Defense Destroyer",
     "aliases": [
       "Boreas",
-      "Boreas - Defense Destroyer"
+      "Boreas - Defense Destroyer",
+      "Boreas — Оборонительный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -14899,13 +14984,14 @@
     "id": "jaeger-heavy-cannon-cruiser",
     "slug": "jaeger-heavy-cannon-cruiser",
     "code": "CRU-149",
-    "nameRu": "Jaeger - Heavy Cannon Cruiser",
+    "nameRu": "Jaeger — Тяжёлый пушечный крейсер",
     "nameEn": "Jaeger - Heavy Cannon Cruiser",
-    "variantRu": "Heavy Cannon Cruiser",
+    "variantRu": "Тяжёлый пушечный крейсер",
     "variantEn": "Heavy Cannon Cruiser",
     "aliases": [
       "Jaeger",
-      "Jaeger - Heavy Cannon Cruiser"
+      "Jaeger - Heavy Cannon Cruiser",
+      "Jaeger — Тяжёлый пушечный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "antonios-consortium",
@@ -14924,7 +15010,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -14986,13 +15072,14 @@
     "id": "a101-the-rational-combat-attacker-te",
     "slug": "a101-the-rational-combat-attacker-te",
     "code": "FIG-150",
-    "nameRu": "A101 the Rational - Combat Attacker (TE)",
+    "nameRu": "A101 the Rational — Боевой штурмовик (TE)",
     "nameEn": "A101 the Rational - Combat Attacker (TE)",
-    "variantRu": "Combat Attacker (TE)",
+    "variantRu": "Боевой штурмовик (TE)",
     "variantEn": "Combat Attacker (TE)",
     "aliases": [
       "A101 the Rational",
-      "A101 the Rational - Combat Attacker (TE)"
+      "A101 the Rational - Combat Attacker (TE)",
+      "A101 the Rational — Боевой штурмовик (TE)"
     ],
     "shipClass": "fighter",
     "factionId": "sacrum-chu",
@@ -15073,13 +15160,14 @@
     "id": "a101-the-rational-combat-attacker",
     "slug": "a101-the-rational-combat-attacker",
     "code": "FIG-151",
-    "nameRu": "A101 the Rational - Combat Attacker",
+    "nameRu": "A101 the Rational — Боевой штурмовик",
     "nameEn": "A101 the Rational - Combat Attacker",
-    "variantRu": "Combat Attacker",
+    "variantRu": "Боевой штурмовик",
     "variantEn": "Combat Attacker",
     "aliases": [
       "A101 the Rational",
-      "A101 the Rational - Combat Attacker"
+      "A101 the Rational - Combat Attacker",
+      "A101 the Rational — Боевой штурмовик"
     ],
     "shipClass": "fighter",
     "factionId": "sacrum-chu",
@@ -15098,7 +15186,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -15160,13 +15248,14 @@
     "id": "reliat-rapid-torpedo-frigate",
     "slug": "reliat-rapid-torpedo-frigate",
     "code": "FRI-152",
-    "nameRu": "Reliat - Rapid Torpedo Frigate",
+    "nameRu": "Reliat — Скоростной торпедный фрегат",
     "nameEn": "Reliat - Rapid Torpedo Frigate",
-    "variantRu": "Rapid Torpedo Frigate",
+    "variantRu": "Скоростной торпедный фрегат",
     "variantEn": "Rapid Torpedo Frigate",
     "aliases": [
       "Reliat",
-      "Reliat - Rapid Torpedo Frigate"
+      "Reliat - Rapid Torpedo Frigate",
+      "Reliat — Скоростной торпедный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "antonios-consortium",
@@ -15185,7 +15274,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -15247,13 +15336,14 @@
     "id": "reliat-tactical-torpedo-frigate",
     "slug": "reliat-tactical-torpedo-frigate",
     "code": "FRI-153",
-    "nameRu": "Reliat - Tactical Torpedo Frigate",
+    "nameRu": "Reliat — Тактический торпедный фрегат",
     "nameEn": "Reliat - Tactical Torpedo Frigate",
-    "variantRu": "Tactical Torpedo Frigate",
+    "variantRu": "Тактический торпедный фрегат",
     "variantEn": "Tactical Torpedo Frigate",
     "aliases": [
       "Reliat",
-      "Reliat - Tactical Torpedo Frigate"
+      "Reliat - Tactical Torpedo Frigate",
+      "Reliat — Тактический торпедный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "antonios-consortium",
@@ -15272,7 +15362,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -15334,13 +15424,14 @@
     "id": "redbeast-7-13-missile-corvette",
     "slug": "redbeast-7-13-missile-corvette",
     "code": "COR-154",
-    "nameRu": "RedBeast 7-13 - Missile Corvette",
+    "nameRu": "RedBeast 7-13 — Ракетный корвет",
     "nameEn": "RedBeast 7-13 - Missile Corvette",
-    "variantRu": "13 - Missile Corvette",
+    "variantRu": "Ракетный корвет",
     "variantEn": "13 - Missile Corvette",
     "aliases": [
       "RedBeast 7-13",
-      "RedBeast 7-13 - Missile Corvette"
+      "RedBeast 7-13 - Missile Corvette",
+      "RedBeast 7-13 — Ракетный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "noma-shipping",
@@ -15359,7 +15450,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -15412,13 +15503,14 @@
     "id": "redbeast-7-13-breacher-corvette",
     "slug": "redbeast-7-13-breacher-corvette",
     "code": "COR-155",
-    "nameRu": "RedBeast 7-13 - Breacher Corvette",
+    "nameRu": "RedBeast 7-13 — Штурмовой корвет прорыва",
     "nameEn": "RedBeast 7-13 - Breacher Corvette",
-    "variantRu": "13 - Breacher Corvette",
+    "variantRu": "Штурмовой корвет прорыва",
     "variantEn": "13 - Breacher Corvette",
     "aliases": [
       "RedBeast 7-13",
-      "RedBeast 7-13 - Breacher Corvette"
+      "RedBeast 7-13 - Breacher Corvette",
+      "RedBeast 7-13 — Штурмовой корвет прорыва"
     ],
     "shipClass": "corvette",
     "factionId": "noma-shipping",
@@ -15437,7 +15529,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -15490,13 +15582,14 @@
     "id": "sc002-quantum-scout",
     "slug": "sc002-quantum-scout",
     "code": "FIG-156",
-    "nameRu": "SC002 - Quantum Scout",
+    "nameRu": "SC002 — Квантовый разведчик",
     "nameEn": "SC002 - Quantum Scout",
-    "variantRu": "Quantum Scout",
+    "variantRu": "Квантовый разведчик",
     "variantEn": "Quantum Scout",
     "aliases": [
       "SC002",
-      "SC002 - Quantum Scout"
+      "SC002 - Quantum Scout",
+      "SC002 — Квантовый разведчик"
     ],
     "shipClass": "fighter",
     "factionId": "dawn-accord",
@@ -15515,7 +15608,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -15568,13 +15661,14 @@
     "id": "star-sweeper-ion-cannon-cruiser-te",
     "slug": "star-sweeper-ion-cannon-cruiser-te",
     "code": "CRU-157",
-    "nameRu": "Star Sweeper - Ion Cannon Cruiser (TE)",
+    "nameRu": "Star Sweeper — Ионный крейсер (TE)",
     "nameEn": "Star Sweeper - Ion Cannon Cruiser (TE)",
-    "variantRu": "Ion Cannon Cruiser (TE)",
+    "variantRu": "Ионный крейсер (TE)",
     "variantEn": "Ion Cannon Cruiser (TE)",
     "aliases": [
       "Star Sweeper",
-      "Star Sweeper - Ion Cannon Cruiser (TE)"
+      "Star Sweeper - Ion Cannon Cruiser (TE)",
+      "Star Sweeper — Ионный крейсер (TE)"
     ],
     "shipClass": "cruiser",
     "factionId": "sacrum-chu",
@@ -15646,13 +15740,14 @@
     "id": "holy-soul-heavy-frigate",
     "slug": "holy-soul-heavy-frigate",
     "code": "FRI-158",
-    "nameRu": "Holy Soul - Heavy Frigate",
+    "nameRu": "Holy Soul — Тяжёлый фрегат",
     "nameEn": "Holy Soul - Heavy Frigate",
-    "variantRu": "Heavy Frigate",
+    "variantRu": "Тяжёлый фрегат",
     "variantEn": "Heavy Frigate",
     "aliases": [
       "Holy Soul",
-      "Holy Soul - Heavy Frigate"
+      "Holy Soul - Heavy Frigate",
+      "Holy Soul — Тяжёлый фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -15724,13 +15819,14 @@
     "id": "holy-soul-heavy-siege-ship",
     "slug": "holy-soul-heavy-siege-ship",
     "code": "FRI-159",
-    "nameRu": "Holy Soul - Heavy Siege Ship",
+    "nameRu": "Holy Soul — Тяжёлый осадный фрегат",
     "nameEn": "Holy Soul - Heavy Siege Ship",
-    "variantRu": "Heavy Siege Ship",
+    "variantRu": "Тяжёлый осадный фрегат",
     "variantEn": "Heavy Siege Ship",
     "aliases": [
       "Holy Soul",
-      "Holy Soul - Heavy Siege Ship"
+      "Holy Soul - Heavy Siege Ship",
+      "Holy Soul — Тяжёлый осадный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -15802,13 +15898,14 @@
     "id": "thalassa-fluorite-information-destroyer",
     "slug": "thalassa-fluorite-information-destroyer",
     "code": "DES-160",
-    "nameRu": "Thalassa Fluorite - Information Destroyer",
+    "nameRu": "Thalassa Fluorite — Информационный эсминец",
     "nameEn": "Thalassa Fluorite - Information Destroyer",
-    "variantRu": "Information Destroyer",
+    "variantRu": "Информационный эсминец",
     "variantEn": "Information Destroyer",
     "aliases": [
       "Thalassa Fluorite",
-      "Thalassa Fluorite - Information Destroyer"
+      "Thalassa Fluorite - Information Destroyer",
+      "Thalassa Fluorite — Информационный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "hayreddin-clan",
@@ -15827,7 +15924,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -15871,13 +15968,14 @@
     "id": "thalassa-fluorite-electronic-destroyer",
     "slug": "thalassa-fluorite-electronic-destroyer",
     "code": "DES-161",
-    "nameRu": "Thalassa Fluorite - Electronic Destroyer",
+    "nameRu": "Thalassa Fluorite — Эсминец РЭБ",
     "nameEn": "Thalassa Fluorite - Electronic Destroyer",
-    "variantRu": "Electronic Destroyer",
+    "variantRu": "Эсминец РЭБ",
     "variantEn": "Electronic Destroyer",
     "aliases": [
       "Thalassa Fluorite",
-      "Thalassa Fluorite - Electronic Destroyer"
+      "Thalassa Fluorite - Electronic Destroyer",
+      "Thalassa Fluorite — Эсминец РЭБ"
     ],
     "shipClass": "destroyer",
     "factionId": "hayreddin-clan",
@@ -15896,7 +15994,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -15940,13 +16038,14 @@
     "id": "solar-whale-uav-carrier-te",
     "slug": "solar-whale-uav-carrier-te",
     "code": "CAR-162",
-    "nameRu": "Solar Whale - UAV Carrier (TE)",
+    "nameRu": "Solar Whale — Авианосец БПЛА (TE)",
     "nameEn": "Solar Whale - UAV Carrier (TE)",
-    "variantRu": "UAV Carrier (TE)",
+    "variantRu": "Авианосец БПЛА (TE)",
     "variantEn": "UAV Carrier (TE)",
     "aliases": [
       "Solar Whale",
-      "Solar Whale - UAV Carrier (TE)"
+      "Solar Whale - UAV Carrier (TE)",
+      "Solar Whale — Авианосец БПЛА (TE)"
     ],
     "shipClass": "carrier",
     "factionId": "noma-shipping",
@@ -16027,13 +16126,14 @@
     "id": "predator-tactical-aircraft-cruiser",
     "slug": "predator-tactical-aircraft-cruiser",
     "code": "CRU-163",
-    "nameRu": "Predator - Tactical Aircraft Cruiser",
+    "nameRu": "Predator — Тактический авианесущий крейсер",
     "nameEn": "Predator - Tactical Aircraft Cruiser",
-    "variantRu": "Tactical Aircraft Cruiser",
+    "variantRu": "Тактический авианесущий крейсер",
     "variantEn": "Tactical Aircraft Cruiser",
     "aliases": [
       "Predator",
-      "Predator - Tactical Aircraft Cruiser"
+      "Predator - Tactical Aircraft Cruiser",
+      "Predator — Тактический авианесущий крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "antonios-consortium",
@@ -16052,7 +16152,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16114,13 +16214,14 @@
     "id": "predator-aircraft-cruiser",
     "slug": "predator-aircraft-cruiser",
     "code": "CRU-164",
-    "nameRu": "Predator - Aircraft Cruiser",
+    "nameRu": "Predator — Авианесущий крейсер",
     "nameEn": "Predator - Aircraft Cruiser",
-    "variantRu": "Aircraft Cruiser",
+    "variantRu": "Авианесущий крейсер",
     "variantEn": "Aircraft Cruiser",
     "aliases": [
       "Predator",
-      "Predator - Aircraft Cruiser"
+      "Predator - Aircraft Cruiser",
+      "Predator — Авианесущий крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "antonios-consortium",
@@ -16139,7 +16240,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16201,13 +16302,14 @@
     "id": "privateer-armed-fortress-npc",
     "slug": "privateer-armed-fortress-npc",
     "code": "CAR-165",
-    "nameRu": "Privateer Armed Fortress (NPC)",
+    "nameRu": "Вооружённая крепость каперов (NPC)",
     "nameEn": "Privateer Armed Fortress (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Крепость каперов (NPC)",
     "variantEn": "Standard",
     "aliases": [
       "Privateer Armed Fortress",
-      "Privateer Armed Fortress (NPC)"
+      "Privateer Armed Fortress (NPC)",
+      "Вооружённая крепость каперов (NPC)"
     ],
     "shipClass": "carrier",
     "factionId": "unaffiliated",
@@ -16270,13 +16372,14 @@
     "id": "tundra-anti-aircraft-destroyer-te",
     "slug": "tundra-anti-aircraft-destroyer-te",
     "code": "DES-166",
-    "nameRu": "Tundra - Anti-Aircraft Destroyer (TE)",
+    "nameRu": "Tundra — Эсминец ПВО (TE)",
     "nameEn": "Tundra - Anti-Aircraft Destroyer (TE)",
-    "variantRu": "Anti - Aircraft Destroyer (TE)",
+    "variantRu": "Эсминец ПВО (TE)",
     "variantEn": "Anti - Aircraft Destroyer (TE)",
     "aliases": [
       "Tundra",
-      "Tundra - Anti-Aircraft Destroyer (TE)"
+      "Tundra - Anti-Aircraft Destroyer (TE)",
+      "Tundra — Эсминец ПВО (TE)"
     ],
     "shipClass": "destroyer",
     "factionId": "noma-shipping",
@@ -16357,13 +16460,14 @@
     "id": "guardian-experimental-pulse-assault-ship",
     "slug": "guardian-experimental-pulse-assault-ship",
     "code": "DES-167",
-    "nameRu": "Guardian - Experimental Pulse Assault Ship",
+    "nameRu": "Guardian — Эксп. импульсный штурмовик",
     "nameEn": "Guardian - Experimental Pulse Assault Ship",
-    "variantRu": "Experimental Pulse Assault Ship",
+    "variantRu": "Эксп. импульсный штурмовик",
     "variantEn": "Experimental Pulse Assault Ship",
     "aliases": [
       "Guardian",
-      "Guardian - Experimental Pulse Assault Ship"
+      "Guardian - Experimental Pulse Assault Ship",
+      "Guardian — Эксп. импульсный штурмовик"
     ],
     "shipClass": "destroyer",
     "factionId": "antonios-consortium",
@@ -16382,7 +16486,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16444,13 +16548,14 @@
     "id": "tempel-i-information-corvette",
     "slug": "tempel-i-information-corvette",
     "code": "COR-168",
-    "nameRu": "tempel I - Information Corvette",
+    "nameRu": "tempel I — Информационный корвет",
     "nameEn": "tempel I - Information Corvette",
-    "variantRu": "Information Corvette",
+    "variantRu": "Информационный корвет",
     "variantEn": "Information Corvette",
     "aliases": [
       "tempel I",
-      "tempel I - Information Corvette"
+      "tempel I - Information Corvette",
+      "tempel I — Информационный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "jupiter-industries",
@@ -16469,7 +16574,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16522,13 +16627,14 @@
     "id": "tempel-i-alert-corvette",
     "slug": "tempel-i-alert-corvette",
     "code": "COR-169",
-    "nameRu": "tempel I - Alert Corvette",
+    "nameRu": "tempel I — Корвет раннего оповещения",
     "nameEn": "tempel I - Alert Corvette",
-    "variantRu": "Alert Corvette",
+    "variantRu": "Корвет раннего оповещения",
     "variantEn": "Alert Corvette",
     "aliases": [
       "tempel I",
-      "tempel I - Alert Corvette"
+      "tempel I - Alert Corvette",
+      "tempel I — Корвет раннего оповещения"
     ],
     "shipClass": "corvette",
     "factionId": "jupiter-industries",
@@ -16547,7 +16653,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16600,13 +16706,14 @@
     "id": "megrez-heavy-defensive-battlecruiser",
     "slug": "megrez-heavy-defensive-battlecruiser",
     "code": "BAT-170",
-    "nameRu": "Megrez - Heavy Defensive Battlecruiser",
+    "nameRu": "Megrez — Тяжёлый оборонительный БК",
     "nameEn": "Megrez - Heavy Defensive Battlecruiser",
-    "variantRu": "Heavy Defensive Battlecruiser",
+    "variantRu": "Тяжёлый оборонительный БК",
     "variantEn": "Heavy Defensive Battlecruiser",
     "aliases": [
       "Megrez",
-      "Megrez - Heavy Defensive Battlecruiser"
+      "Megrez - Heavy Defensive Battlecruiser",
+      "Megrez — Тяжёлый оборонительный БК"
     ],
     "shipClass": "battlecruiser",
     "factionId": "pangu-extension",
@@ -16625,7 +16732,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Линейный крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16669,13 +16776,14 @@
     "id": "dubhe-support-carrier",
     "slug": "dubhe-support-carrier",
     "code": "CAR-171",
-    "nameRu": "Dubhe - Support Carrier",
+    "nameRu": "Dubhe — Авианосец поддержки",
     "nameEn": "Dubhe - Support Carrier",
-    "variantRu": "Support Carrier",
+    "variantRu": "Авианосец поддержки",
     "variantEn": "Support Carrier",
     "aliases": [
       "Dubhe",
-      "Dubhe - Support Carrier"
+      "Dubhe - Support Carrier",
+      "Dubhe — Авианосец поддержки"
     ],
     "shipClass": "carrier",
     "factionId": "pangu-extension",
@@ -16694,7 +16802,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Авианосец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16747,13 +16855,14 @@
     "id": "skylance-tactical-corvette",
     "slug": "skylance-tactical-corvette",
     "code": "COR-172",
-    "nameRu": "Skylance - Tactical Corvette",
+    "nameRu": "Skylance — Тактический корвет",
     "nameEn": "Skylance - Tactical Corvette",
-    "variantRu": "Tactical Corvette",
+    "variantRu": "Тактический корвет",
     "variantEn": "Tactical Corvette",
     "aliases": [
       "Skylance",
-      "Skylance - Tactical Corvette"
+      "Skylance - Tactical Corvette",
+      "Skylance — Тактический корвет"
     ],
     "shipClass": "corvette",
     "factionId": "pangu-extension",
@@ -16772,7 +16881,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16825,13 +16934,14 @@
     "id": "skylance-heavy-torpedo-corvette",
     "slug": "skylance-heavy-torpedo-corvette",
     "code": "COR-173",
-    "nameRu": "Skylance - Heavy Torpedo Corvette",
+    "nameRu": "Skylance — Тяжёлый торпедный корвет",
     "nameEn": "Skylance - Heavy Torpedo Corvette",
-    "variantRu": "Heavy Torpedo Corvette",
+    "variantRu": "Тяжёлый торпедный корвет",
     "variantEn": "Heavy Torpedo Corvette",
     "aliases": [
       "Skylance",
-      "Skylance - Heavy Torpedo Corvette"
+      "Skylance - Heavy Torpedo Corvette",
+      "Skylance — Тяжёлый торпедный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "pangu-extension",
@@ -16850,7 +16960,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16903,13 +17013,14 @@
     "id": "phecda-assault-corvette",
     "slug": "phecda-assault-corvette",
     "code": "COR-174",
-    "nameRu": "Phecda - Assault Corvette",
+    "nameRu": "Phecda — Штурмовой корвет",
     "nameEn": "Phecda - Assault Corvette",
-    "variantRu": "Assault Corvette",
+    "variantRu": "Штурмовой корвет",
     "variantEn": "Assault Corvette",
     "aliases": [
       "Phecda",
-      "Phecda - Assault Corvette"
+      "Phecda - Assault Corvette",
+      "Phecda — Штурмовой корвет"
     ],
     "shipClass": "corvette",
     "factionId": "pangu-extension",
@@ -16928,7 +17039,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -16972,13 +17083,14 @@
     "id": "phecda-heavy-corvette",
     "slug": "phecda-heavy-corvette",
     "code": "COR-175",
-    "nameRu": "Phecda - Heavy Corvette",
+    "nameRu": "Phecda — Тяжёлый корвет",
     "nameEn": "Phecda - Heavy Corvette",
-    "variantRu": "Heavy Corvette",
+    "variantRu": "Тяжёлый корвет",
     "variantEn": "Heavy Corvette",
     "aliases": [
       "Phecda",
-      "Phecda - Heavy Corvette"
+      "Phecda - Heavy Corvette",
+      "Phecda — Тяжёлый корвет"
     ],
     "shipClass": "corvette",
     "factionId": "pangu-extension",
@@ -16997,7 +17109,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -17041,13 +17153,14 @@
     "id": "merak-combat-attacker",
     "slug": "merak-combat-attacker",
     "code": "FIG-176",
-    "nameRu": "Merak - Combat Attacker",
+    "nameRu": "Merak — Боевой штурмовик",
     "nameEn": "Merak - Combat Attacker",
-    "variantRu": "Combat Attacker",
+    "variantRu": "Боевой штурмовик",
     "variantEn": "Combat Attacker",
     "aliases": [
       "Merak",
-      "Merak - Combat Attacker"
+      "Merak - Combat Attacker",
+      "Merak — Боевой штурмовик"
     ],
     "shipClass": "fighter",
     "factionId": "pangu-extension",
@@ -17066,7 +17179,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -17110,13 +17223,14 @@
     "id": "merak-light-fighter",
     "slug": "merak-light-fighter",
     "code": "FIG-177",
-    "nameRu": "Merak - Light Fighter",
+    "nameRu": "Merak — Лёгкий истребитель",
     "nameEn": "Merak - Light Fighter",
-    "variantRu": "Light Fighter",
+    "variantRu": "Лёгкий истребитель",
     "variantEn": "Light Fighter",
     "aliases": [
       "Merak",
-      "Merak - Light Fighter"
+      "Merak - Light Fighter",
+      "Merak — Лёгкий истребитель"
     ],
     "shipClass": "fighter",
     "factionId": "pangu-extension",
@@ -17135,7 +17249,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -17179,13 +17293,14 @@
     "id": "xa-5-dual-purpose-landing-ship",
     "slug": "xa-5-dual-purpose-landing-ship",
     "code": "FRI-178",
-    "nameRu": "XA-5 - Dual-Purpose Landing Ship",
+    "nameRu": "XA-5 — Универсальный десантный корабль",
     "nameEn": "XA-5 - Dual-Purpose Landing Ship",
-    "variantRu": "5 - Dual - Purpose Landing Ship",
+    "variantRu": "Универсальный десантный корабль",
     "variantEn": "5 - Dual - Purpose Landing Ship",
     "aliases": [
       "XA-5",
-      "XA-5 - Dual-Purpose Landing Ship"
+      "XA-5 - Dual-Purpose Landing Ship",
+      "XA-5 — Универсальный десантный корабль"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -17248,13 +17363,14 @@
     "id": "xa-8-dual-purpose-landing-ship-te",
     "slug": "xa-8-dual-purpose-landing-ship-te",
     "code": "FRI-179",
-    "nameRu": "XA-8 - Dual-Purpose Landing Ship (TE)",
+    "nameRu": "XA-8 — Универсальный десантный корабль (TE)",
     "nameEn": "XA-8 - Dual-Purpose Landing Ship (TE)",
-    "variantRu": "8 - Dual - Purpose Landing Ship (TE)",
+    "variantRu": "Универсальный десантный корабль (TE)",
     "variantEn": "8 - Dual - Purpose Landing Ship (TE)",
     "aliases": [
       "XA-8",
-      "XA-8 - Dual-Purpose Landing Ship (TE)"
+      "XA-8 - Dual-Purpose Landing Ship (TE)",
+      "XA-8 — Универсальный десантный корабль (TE)"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -17317,13 +17433,14 @@
     "id": "xt-10-torpedo-destroyer",
     "slug": "xt-10-torpedo-destroyer",
     "code": "DES-180",
-    "nameRu": "XT-10 - Torpedo Destroyer",
+    "nameRu": "XT-10 — Торпедный эсминец",
     "nameEn": "XT-10 - Torpedo Destroyer",
-    "variantRu": "10 - Torpedo Destroyer",
+    "variantRu": "Торпедный эсминец",
     "variantEn": "10 - Torpedo Destroyer",
     "aliases": [
       "XT-10",
-      "XT-10 - Torpedo Destroyer"
+      "XT-10 - Torpedo Destroyer",
+      "XT-10 — Торпедный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "unaffiliated",
@@ -17395,13 +17512,14 @@
     "id": "xt-11-missile-destroyer",
     "slug": "xt-11-missile-destroyer",
     "code": "DES-181",
-    "nameRu": "XT-11 - Missile Destroyer",
+    "nameRu": "XT-11 — Ракетный эсминец",
     "nameEn": "XT-11 - Missile Destroyer",
-    "variantRu": "11 - Missile Destroyer",
+    "variantRu": "Ракетный эсминец",
     "variantEn": "11 - Missile Destroyer",
     "aliases": [
       "XT-11",
-      "XT-11 - Missile Destroyer"
+      "XT-11 - Missile Destroyer",
+      "XT-11 — Ракетный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "unaffiliated",
@@ -17420,7 +17538,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -17473,13 +17591,14 @@
     "id": "xt-20-escort-cruiser-te",
     "slug": "xt-20-escort-cruiser-te",
     "code": "CRU-182",
-    "nameRu": "XT-20 - Escort Cruiser (TE)",
+    "nameRu": "XT-20 — Крейсер сопровождения (TE)",
     "nameEn": "XT-20 - Escort Cruiser (TE)",
-    "variantRu": "20 - Escort Cruiser (TE)",
+    "variantRu": "Крейсер сопровождения (TE)",
     "variantEn": "20 - Escort Cruiser (TE)",
     "aliases": [
       "XT-20",
-      "XT-20 - Escort Cruiser (TE)"
+      "XT-20 - Escort Cruiser (TE)",
+      "XT-20 — Крейсер сопровождения (TE)"
     ],
     "shipClass": "cruiser",
     "factionId": "unaffiliated",
@@ -17551,13 +17670,14 @@
     "id": "xt-20-aircraft-cruiser-te",
     "slug": "xt-20-aircraft-cruiser-te",
     "code": "CRU-183",
-    "nameRu": "XT-20 - Aircraft Cruiser (TE)",
+    "nameRu": "XT-20 — Авианесущий крейсер (TE)",
     "nameEn": "XT-20 - Aircraft Cruiser (TE)",
-    "variantRu": "20 - Aircraft Cruiser (TE)",
+    "variantRu": "Авианесущий крейсер (TE)",
     "variantEn": "20 - Aircraft Cruiser (TE)",
     "aliases": [
       "XT-20",
-      "XT-20 - Aircraft Cruiser (TE)"
+      "XT-20 - Aircraft Cruiser (TE)",
+      "XT-20 — Авианесущий крейсер (TE)"
     ],
     "shipClass": "cruiser",
     "factionId": "unaffiliated",
@@ -17629,13 +17749,14 @@
     "id": "xt-20-escort-cruiser",
     "slug": "xt-20-escort-cruiser",
     "code": "CRU-184",
-    "nameRu": "XT-20 - Escort Cruiser",
+    "nameRu": "XT-20 — Крейсер сопровождения",
     "nameEn": "XT-20 - Escort Cruiser",
-    "variantRu": "20 - Escort Cruiser",
+    "variantRu": "Крейсер сопровождения",
     "variantEn": "20 - Escort Cruiser",
     "aliases": [
       "XT-20",
-      "XT-20 - Escort Cruiser"
+      "XT-20 - Escort Cruiser",
+      "XT-20 — Крейсер сопровождения"
     ],
     "shipClass": "cruiser",
     "factionId": "unaffiliated",
@@ -17707,13 +17828,14 @@
     "id": "xt-20-auxiliary-cruiser",
     "slug": "xt-20-auxiliary-cruiser",
     "code": "CRU-185",
-    "nameRu": "XT-20 - Auxiliary Cruiser",
+    "nameRu": "XT-20 — Вспомогательный крейсер",
     "nameEn": "XT-20 - Auxiliary Cruiser",
-    "variantRu": "20 - Auxiliary Cruiser",
+    "variantRu": "Вспомогательный крейсер",
     "variantEn": "20 - Auxiliary Cruiser",
     "aliases": [
       "XT-20",
-      "XT-20 - Auxiliary Cruiser"
+      "XT-20 - Auxiliary Cruiser",
+      "XT-20 — Вспомогательный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "unaffiliated",
@@ -17785,13 +17907,14 @@
     "id": "xt-20-aircraft-cruiser",
     "slug": "xt-20-aircraft-cruiser",
     "code": "CRU-186",
-    "nameRu": "XT-20 - Aircraft Cruiser",
+    "nameRu": "XT-20 — Авианесущий крейсер",
     "nameEn": "XT-20 - Aircraft Cruiser",
-    "variantRu": "20 - Aircraft Cruiser",
+    "variantRu": "Авианесущий крейсер",
     "variantEn": "20 - Aircraft Cruiser",
     "aliases": [
       "XT-20",
-      "XT-20 - Aircraft Cruiser"
+      "XT-20 - Aircraft Cruiser",
+      "XT-20 — Авианесущий крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "unaffiliated",
@@ -17863,13 +17986,14 @@
     "id": "xt-6-cannon-frigate",
     "slug": "xt-6-cannon-frigate",
     "code": "FRI-187",
-    "nameRu": "XT-6 - Cannon Frigate",
+    "nameRu": "XT-6 — Пушечный фрегат",
     "nameEn": "XT-6 - Cannon Frigate",
-    "variantRu": "6 - Cannon Frigate",
+    "variantRu": "Пушечный фрегат",
     "variantEn": "6 - Cannon Frigate",
     "aliases": [
       "XT-6",
-      "XT-6 - Cannon Frigate"
+      "XT-6 - Cannon Frigate",
+      "XT-6 — Пушечный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -17888,7 +18012,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -17941,13 +18065,14 @@
     "id": "xt-8-dual-purpose-landing-ship",
     "slug": "xt-8-dual-purpose-landing-ship",
     "code": "FRI-188",
-    "nameRu": "XT-8 - Dual-Purpose Landing Ship",
+    "nameRu": "XT-8 — Универсальный десантный корабль",
     "nameEn": "XT-8 - Dual-Purpose Landing Ship",
-    "variantRu": "8 - Dual - Purpose Landing Ship",
+    "variantRu": "Универсальный десантный корабль",
     "variantEn": "8 - Dual - Purpose Landing Ship",
     "aliases": [
       "XT-8",
-      "XT-8 - Dual-Purpose Landing Ship"
+      "XT-8 - Dual-Purpose Landing Ship",
+      "XT-8 — Универсальный десантный корабль"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -18019,13 +18144,14 @@
     "id": "xt-8-armed-missile-survey-ship",
     "slug": "xt-8-armed-missile-survey-ship",
     "code": "FRI-189",
-    "nameRu": "XT-8 - Armed Missile Survey Ship",
+    "nameRu": "XT-8 — Вооруж. ракетный разведчик",
     "nameEn": "XT-8 - Armed Missile Survey Ship",
-    "variantRu": "8 - Armed Missile Survey Ship",
+    "variantRu": "Вооруж. ракетный разведчик",
     "variantEn": "8 - Armed Missile Survey Ship",
     "aliases": [
       "XT-8",
-      "XT-8 - Armed Missile Survey Ship"
+      "XT-8 - Armed Missile Survey Ship",
+      "XT-8 — Вооруж. ракетный разведчик"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -18097,13 +18223,14 @@
     "id": "xxii-founding-legion-marshal-pallas-npc",
     "slug": "xxii-founding-legion-marshal-pallas-npc",
     "code": "CAR-190",
-    "nameRu": "XXII Founding Legion \"Marshal Pallas\" (NPC)",
+    "nameRu": "XXII легион основания — «Маршал Паллас» (NPC)",
     "nameEn": "XXII Founding Legion \"Marshal Pallas\" (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Флагман NPC",
     "variantEn": "Standard",
     "aliases": [
       "XXII Founding Legion \"Marshal Pallas\"",
-      "XXII Founding Legion \"Marshal Pallas\" (NPC)"
+      "XXII Founding Legion \"Marshal Pallas\" (NPC)",
+      "XXII легион основания — «Маршал Паллас» (NPC)"
     ],
     "shipClass": "carrier",
     "factionId": "sacrum-chu",
@@ -18175,13 +18302,14 @@
     "id": "xxii-combined-legion-fortress-npc",
     "slug": "xxii-combined-legion-fortress-npc",
     "code": "CAR-191",
-    "nameRu": "XXII Combined Legion Fortress (NPC)",
+    "nameRu": "Крепость XXII объединённого легиона (NPC)",
     "nameEn": "XXII Combined Legion Fortress (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Крепость NPC",
     "variantEn": "Standard",
     "aliases": [
       "XXII Combined Legion Fortress",
-      "XXII Combined Legion Fortress (NPC)"
+      "XXII Combined Legion Fortress (NPC)",
+      "Крепость XXII объединённого легиона (NPC)"
     ],
     "shipClass": "carrier",
     "factionId": "sacrum-chu",
@@ -18253,13 +18381,14 @@
     "id": "eris-i-maneuver-assault-destroyer",
     "slug": "eris-i-maneuver-assault-destroyer",
     "code": "DES-192",
-    "nameRu": "Eris I - Maneuver Assault Destroyer",
+    "nameRu": "Eris I — Манёвренный штурмовой эсминец",
     "nameEn": "Eris I - Maneuver Assault Destroyer",
-    "variantRu": "Maneuver Assault Destroyer",
+    "variantRu": "Манёвренный штурмовой эсминец",
     "variantEn": "Maneuver Assault Destroyer",
     "aliases": [
       "Eris I",
-      "Eris I - Maneuver Assault Destroyer"
+      "Eris I - Maneuver Assault Destroyer",
+      "Eris I — Манёвренный штурмовой эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "jupiter-industries",
@@ -18278,7 +18407,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -18340,13 +18469,14 @@
     "id": "arctos-multi-role-cruiser",
     "slug": "arctos-multi-role-cruiser",
     "code": "CRU-193",
-    "nameRu": "Arctos - Multi-role Cruiser",
+    "nameRu": "Arctos — Многоцелевой крейсер",
     "nameEn": "Arctos - Multi-role Cruiser",
-    "variantRu": "Multi - role Cruiser",
+    "variantRu": "Многоцелевой крейсер",
     "variantEn": "Multi - role Cruiser",
     "aliases": [
       "Arctos",
-      "Arctos - Multi-role Cruiser"
+      "Arctos - Multi-role Cruiser",
+      "Arctos — Многоцелевой крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "noma-shipping",
@@ -18365,7 +18495,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -18409,13 +18539,14 @@
     "id": "arctos-heavy-cruiser",
     "slug": "arctos-heavy-cruiser",
     "code": "CRU-194",
-    "nameRu": "Arctos - Heavy Cruiser",
+    "nameRu": "Arctos — Тяжёлый крейсер",
     "nameEn": "Arctos - Heavy Cruiser",
-    "variantRu": "Heavy Cruiser",
+    "variantRu": "Тяжёлый крейсер",
     "variantEn": "Heavy Cruiser",
     "aliases": [
       "Arctos",
-      "Arctos - Heavy Cruiser"
+      "Arctos - Heavy Cruiser",
+      "Arctos — Тяжёлый крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "noma-shipping",
@@ -18434,7 +18565,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -18478,13 +18609,14 @@
     "id": "arctos-anti-aircraft-cruiser",
     "slug": "arctos-anti-aircraft-cruiser",
     "code": "CRU-195",
-    "nameRu": "Arctos - Anti-Aircraft Cruiser",
+    "nameRu": "Arctos — Крейсер ПВО",
     "nameEn": "Arctos - Anti-Aircraft Cruiser",
-    "variantRu": "Anti - Aircraft Cruiser",
+    "variantRu": "Крейсер ПВО",
     "variantEn": "Anti - Aircraft Cruiser",
     "aliases": [
       "Arctos",
-      "Arctos - Anti-Aircraft Cruiser"
+      "Arctos - Anti-Aircraft Cruiser",
+      "Arctos — Крейсер ПВО"
     ],
     "shipClass": "cruiser",
     "factionId": "noma-shipping",
@@ -18503,7 +18635,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -18547,13 +18679,14 @@
     "id": "helios-heavy-torpedo-assault-ship",
     "slug": "helios-heavy-torpedo-assault-ship",
     "code": "DES-196",
-    "nameRu": "Helios - Heavy Torpedo Assault Ship",
+    "nameRu": "Helios — Тяжёлый торпедный штурмовик",
     "nameEn": "Helios - Heavy Torpedo Assault Ship",
-    "variantRu": "Heavy Torpedo Assault Ship",
+    "variantRu": "Тяжёлый торпедный штурмовик",
     "variantEn": "Heavy Torpedo Assault Ship",
     "aliases": [
       "Helios",
-      "Helios - Heavy Torpedo Assault Ship"
+      "Helios - Heavy Torpedo Assault Ship",
+      "Helios — Тяжёлый торпедный штурмовик"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -18634,13 +18767,14 @@
     "id": "helios-tactical-assault-ship",
     "slug": "helios-tactical-assault-ship",
     "code": "DES-197",
-    "nameRu": "Helios - Tactical Assault Ship",
+    "nameRu": "Helios — Тактический штурмовой корабль",
     "nameEn": "Helios - Tactical Assault Ship",
-    "variantRu": "Tactical Assault Ship",
+    "variantRu": "Тактический штурмовой корабль",
     "variantEn": "Tactical Assault Ship",
     "aliases": [
       "Helios",
-      "Helios - Tactical Assault Ship"
+      "Helios - Tactical Assault Ship",
+      "Helios — Тактический штурмовой корабль"
     ],
     "shipClass": "destroyer",
     "factionId": "thunderbolt-group",
@@ -18659,7 +18793,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -18721,13 +18855,14 @@
     "id": "helios-heavy-cannon-assault-ship",
     "slug": "helios-heavy-cannon-assault-ship",
     "code": "DES-198",
-    "nameRu": "Helios - Heavy Cannon Assault Ship",
+    "nameRu": "Helios — Тяжёлый пушечный штурмовик",
     "nameEn": "Helios - Heavy Cannon Assault Ship",
-    "variantRu": "Heavy Cannon Assault Ship",
+    "variantRu": "Тяжёлый пушечный штурмовик",
     "variantEn": "Heavy Cannon Assault Ship",
     "aliases": [
       "Helios",
-      "Helios - Heavy Cannon Assault Ship"
+      "Helios - Heavy Cannon Assault Ship",
+      "Helios — Тяжёлый пушечный штурмовик"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -18808,13 +18943,14 @@
     "id": "helios-heavy-cannon-assault-ship-2",
     "slug": "helios-heavy-cannon-assault-ship-2",
     "code": "DES-199",
-    "nameRu": "Helios - Heavy Cannon Assault Ship (5-Star)",
+    "nameRu": "Helios — Тяжёлый пушечный штурмовик (5★)",
     "nameEn": "Helios - Heavy Cannon Assault Ship (5-Star)",
-    "variantRu": "Heavy Cannon Assault Ship (5-Star)",
+    "variantRu": "Тяжёлый пушечный штурмовик (5★)",
     "variantEn": "Heavy Cannon Assault Ship (5-Star)",
     "aliases": [
       "Helios",
-      "Helios - Heavy Cannon Assault Ship (5-Star)"
+      "Helios - Heavy Cannon Assault Ship (5-Star)",
+      "Helios — Тяжёлый пушечный штурмовик (5★)"
     ],
     "shipClass": "destroyer",
     "factionId": "thunderbolt-group",
@@ -18833,7 +18969,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -18895,13 +19031,14 @@
     "id": "pr024-type-pioneering-ship",
     "slug": "pr024-type-pioneering-ship",
     "code": "DES-200",
-    "nameRu": "PR024 Type - Pioneering Ship",
+    "nameRu": "PR024 Type — Корабль первопроходец",
     "nameEn": "PR024 Type - Pioneering Ship",
-    "variantRu": "Pioneering Ship",
+    "variantRu": "Корабль первопроходец",
     "variantEn": "Pioneering Ship",
     "aliases": [
       "PR024 Type",
-      "PR024 Type - Pioneering Ship"
+      "PR024 Type - Pioneering Ship",
+      "PR024 Type — Корабль первопроходец"
     ],
     "shipClass": "destroyer",
     "factionId": "noma-shipping",
@@ -18920,7 +19057,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -18964,13 +19101,14 @@
     "id": "balancer-anderson-sc020-scout",
     "slug": "balancer-anderson-sc020-scout",
     "code": "FIG-201",
-    "nameRu": "Balancer Anderson SC020 - Scout",
+    "nameRu": "Balancer Anderson SC020 — Разведчик",
     "nameEn": "Balancer Anderson SC020 - Scout",
-    "variantRu": "Scout",
+    "variantRu": "Разведчик",
     "variantEn": "Scout",
     "aliases": [
       "Balancer Anderson SC020",
-      "Balancer Anderson SC020 - Scout"
+      "Balancer Anderson SC020 - Scout",
+      "Balancer Anderson SC020 — Разведчик"
     ],
     "shipClass": "fighter",
     "factionId": "antonios-consortium",
@@ -18989,7 +19127,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Истребитель · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -19051,13 +19189,14 @@
     "id": "noma-330-high-speed-armed-survey-ship-te",
     "slug": "noma-330-high-speed-armed-survey-ship-te",
     "code": "FRI-202",
-    "nameRu": "NOMA 330 - High-Speed Armed Survey Ship (TE)",
+    "nameRu": "NOMA 330 — Скоростной вооруж. разведчик (TE)",
     "nameEn": "NOMA 330 - High-Speed Armed Survey Ship (TE)",
-    "variantRu": "High - Speed Armed Survey Ship (TE)",
+    "variantRu": "Скоростной вооруж. разведчик (TE)",
     "variantEn": "High - Speed Armed Survey Ship (TE)",
     "aliases": [
       "NOMA 330",
-      "NOMA 330 - High-Speed Armed Survey Ship (TE)"
+      "NOMA 330 - High-Speed Armed Survey Ship (TE)",
+      "NOMA 330 — Скоростной вооруж. разведчик (TE)"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -19129,13 +19268,14 @@
     "id": "noma-330-light-armored-survey-ship-te",
     "slug": "noma-330-light-armored-survey-ship-te",
     "code": "FRI-203",
-    "nameRu": "NOMA 330 - Light Armored Survey Ship (TE)",
+    "nameRu": "NOMA 330 — Лёгкий бронир. разведчик (TE)",
     "nameEn": "NOMA 330 - Light Armored Survey Ship (TE)",
-    "variantRu": "Light Armored Survey Ship (TE)",
+    "variantRu": "Лёгкий бронир. разведчик (TE)",
     "variantEn": "Light Armored Survey Ship (TE)",
     "aliases": [
       "NOMA 330",
-      "NOMA 330 - Light Armored Survey Ship (TE)"
+      "NOMA 330 - Light Armored Survey Ship (TE)",
+      "NOMA 330 — Лёгкий бронир. разведчик (TE)"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -19207,13 +19347,14 @@
     "id": "noma-330-light-armored-survey-ship",
     "slug": "noma-330-light-armored-survey-ship",
     "code": "FRI-204",
-    "nameRu": "NOMA 330 - Light Armored Survey Ship",
+    "nameRu": "NOMA 330 — Лёгкий бронир. разведчик",
     "nameEn": "NOMA 330 - Light Armored Survey Ship",
-    "variantRu": "Light Armored Survey Ship",
+    "variantRu": "Лёгкий бронир. разведчик",
     "variantEn": "Light Armored Survey Ship",
     "aliases": [
       "NOMA 330",
-      "NOMA 330 - Light Armored Survey Ship"
+      "NOMA 330 - Light Armored Survey Ship",
+      "NOMA 330 — Лёгкий бронир. разведчик"
     ],
     "shipClass": "frigate",
     "factionId": "unaffiliated",
@@ -19232,7 +19373,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -19285,13 +19426,14 @@
     "id": "noma-m470-uav-frigate-te",
     "slug": "noma-m470-uav-frigate-te",
     "code": "FRI-205",
-    "nameRu": "NOMA M470 - UAV Frigate (TE)",
+    "nameRu": "NOMA M470 — Фрегат БПЛА (TE)",
     "nameEn": "NOMA M470 - UAV Frigate (TE)",
-    "variantRu": "UAV Frigate (TE)",
+    "variantRu": "Фрегат БПЛА (TE)",
     "variantEn": "UAV Frigate (TE)",
     "aliases": [
       "NOMA M470",
-      "NOMA M470 - UAV Frigate (TE)"
+      "NOMA M470 - UAV Frigate (TE)",
+      "NOMA M470 — Фрегат БПЛА (TE)"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -19372,13 +19514,14 @@
     "id": "noma-m470-heavy-landing-ship",
     "slug": "noma-m470-heavy-landing-ship",
     "code": "FRI-206",
-    "nameRu": "NOMA M470 - Heavy Landing Ship",
+    "nameRu": "NOMA M470 — Тяжёлый десантный корабль",
     "nameEn": "NOMA M470 - Heavy Landing Ship",
-    "variantRu": "Heavy Landing Ship",
+    "variantRu": "Тяжёлый десантный корабль",
     "variantEn": "Heavy Landing Ship",
     "aliases": [
       "NOMA M470",
-      "NOMA M470 - Heavy Landing Ship"
+      "NOMA M470 - Heavy Landing Ship",
+      "NOMA M470 — Тяжёлый десантный корабль"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -19397,7 +19540,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -19459,13 +19602,14 @@
     "id": "noma-m470-anti-aircraft-frigate",
     "slug": "noma-m470-anti-aircraft-frigate",
     "code": "FRI-207",
-    "nameRu": "NOMA M470 - Anti-Aircraft Frigate",
+    "nameRu": "NOMA M470 — Фрегат ПВО",
     "nameEn": "NOMA M470 - Anti-Aircraft Frigate",
-    "variantRu": "Anti - Aircraft Frigate",
+    "variantRu": "Фрегат ПВО",
     "variantEn": "Anti - Aircraft Frigate",
     "aliases": [
       "NOMA M470",
-      "NOMA M470 - Anti-Aircraft Frigate"
+      "NOMA M470 - Anti-Aircraft Frigate",
+      "NOMA M470 — Фрегат ПВО"
     ],
     "shipClass": "frigate",
     "factionId": "noma-shipping",
@@ -19484,7 +19628,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -19546,13 +19690,14 @@
     "id": "star-sweeper-ion-cannon-cruiser",
     "slug": "star-sweeper-ion-cannon-cruiser",
     "code": "CRU-208",
-    "nameRu": "Star Sweeper - Ion Cannon Cruiser",
+    "nameRu": "Star Sweeper — Ионный крейсер",
     "nameEn": "Star Sweeper - Ion Cannon Cruiser",
-    "variantRu": "Ion Cannon Cruiser",
+    "variantRu": "Ионный крейсер",
     "variantEn": "Ion Cannon Cruiser",
     "aliases": [
       "Star Sweeper",
-      "Star Sweeper - Ion Cannon Cruiser"
+      "Star Sweeper - Ion Cannon Cruiser",
+      "Star Sweeper — Ионный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "sacrum-chu",
@@ -19624,13 +19769,14 @@
     "id": "chimera-cannon-cruiser",
     "slug": "chimera-cannon-cruiser",
     "code": "CRU-209",
-    "nameRu": "Chimera - Cannon Cruiser",
+    "nameRu": "Chimera — Пушечный крейсер",
     "nameEn": "Chimera - Cannon Cruiser",
-    "variantRu": "Cannon Cruiser",
+    "variantRu": "Пушечный крейсер",
     "variantEn": "Cannon Cruiser",
     "aliases": [
       "Chimera",
-      "Chimera - Cannon Cruiser"
+      "Chimera - Cannon Cruiser",
+      "Chimera — Пушечный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "noma-shipping",
@@ -19649,7 +19795,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -19711,13 +19857,14 @@
     "id": "winged-hussar-integrated-missile-destroyer",
     "slug": "winged-hussar-integrated-missile-destroyer",
     "code": "DES-210",
-    "nameRu": "Winged Hussar - Integrated Missile Destroyer",
+    "nameRu": "Winged Hussar — Универсальный ракетный эсминец",
     "nameEn": "Winged Hussar - Integrated Missile Destroyer",
-    "variantRu": "Integrated Missile Destroyer",
+    "variantRu": "Универсальный ракетный эсминец",
     "variantEn": "Integrated Missile Destroyer",
     "aliases": [
       "Winged Hussar",
-      "Winged Hussar - Integrated Missile Destroyer"
+      "Winged Hussar - Integrated Missile Destroyer",
+      "Winged Hussar — Универсальный ракетный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "antonios-consortium",
@@ -19736,7 +19883,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -19798,13 +19945,14 @@
     "id": "winged-hussar-light-missile-destroyer",
     "slug": "winged-hussar-light-missile-destroyer",
     "code": "DES-211",
-    "nameRu": "Winged Hussar - Light Missile Destroyer",
+    "nameRu": "Winged Hussar — Лёгкий ракетный эсминец",
     "nameEn": "Winged Hussar - Light Missile Destroyer",
-    "variantRu": "Light Missile Destroyer",
+    "variantRu": "Лёгкий ракетный эсминец",
     "variantEn": "Light Missile Destroyer",
     "aliases": [
       "Winged Hussar",
-      "Winged Hussar - Light Missile Destroyer"
+      "Winged Hussar - Light Missile Destroyer",
+      "Winged Hussar — Лёгкий ракетный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "antonios-consortium",
@@ -19823,7 +19971,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -19885,13 +20033,14 @@
     "id": "bluestone-counter-jamming-corvette-provisional-en-2026-12-23",
     "slug": "bluestone-counter-jamming-corvette-provisional-en-2026-12-23",
     "code": "COR-212",
-    "nameRu": "Bluestone - Counter-Jamming Corvette (Provisional EN, 2026-12-23)",
+    "nameRu": "Bluestone — Корвет контр-РЭБ (условн. EN, 2026-12-23)",
     "nameEn": "Bluestone - Counter-Jamming Corvette (Provisional EN, 2026-12-23)",
-    "variantRu": "Counter - Jamming Corvette (Provisional EN, 2026 - 12 - 23)",
+    "variantRu": "Корвет контр-РЭБ (условн. EN, 2026-12-23)",
     "variantEn": "Counter - Jamming Corvette (Provisional EN, 2026 - 12 - 23)",
     "aliases": [
       "Bluestone",
-      "Bluestone - Counter-Jamming Corvette (Provisional EN, 2026-12-23)"
+      "Bluestone - Counter-Jamming Corvette (Provisional EN, 2026-12-23)",
+      "Bluestone — Корвет контр-РЭБ (условн. EN, 2026-12-23)"
     ],
     "shipClass": "corvette",
     "factionId": "hayreddin-clan",
@@ -19910,7 +20059,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -19954,13 +20103,14 @@
     "id": "bluestone-jamming-corvette-provisional-en-2026-12-23",
     "slug": "bluestone-jamming-corvette-provisional-en-2026-12-23",
     "code": "COR-213",
-    "nameRu": "Bluestone - Jamming Corvette (Provisional EN, 2026-12-23)",
+    "nameRu": "Bluestone — Корвет РЭБ (условн. EN, 2026-12-23)",
     "nameEn": "Bluestone - Jamming Corvette (Provisional EN, 2026-12-23)",
-    "variantRu": "Jamming Corvette (Provisional EN, 2026 - 12 - 23)",
+    "variantRu": "Корвет РЭБ (условн. EN, 2026-12-23)",
     "variantEn": "Jamming Corvette (Provisional EN, 2026 - 12 - 23)",
     "aliases": [
       "Bluestone",
-      "Bluestone - Jamming Corvette (Provisional EN, 2026-12-23)"
+      "Bluestone - Jamming Corvette (Provisional EN, 2026-12-23)",
+      "Bluestone — Корвет РЭБ (условн. EN, 2026-12-23)"
     ],
     "shipClass": "corvette",
     "factionId": "hayreddin-clan",
@@ -19979,7 +20129,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -20023,13 +20173,14 @@
     "id": "vanguard-dual-purpose-assault-ship",
     "slug": "vanguard-dual-purpose-assault-ship",
     "code": "DES-214",
-    "nameRu": "Vanguard - Dual-Purpose Assault Ship",
+    "nameRu": "Vanguard — Многоцелевой штурмовик",
     "nameEn": "Vanguard - Dual-Purpose Assault Ship",
-    "variantRu": "Dual - Purpose Assault Ship",
+    "variantRu": "Многоцелевой штурмовик",
     "variantEn": "Dual - Purpose Assault Ship",
     "aliases": [
       "Vanguard",
-      "Vanguard - Dual-Purpose Assault Ship"
+      "Vanguard - Dual-Purpose Assault Ship",
+      "Vanguard — Многоцелевой штурмовик"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -20048,7 +20199,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -20101,13 +20252,14 @@
     "id": "vanguard-aircraft-destroyer",
     "slug": "vanguard-aircraft-destroyer",
     "code": "DES-215",
-    "nameRu": "Vanguard - Aircraft Destroyer",
+    "nameRu": "Vanguard — Авианесущий эсминец",
     "nameEn": "Vanguard - Aircraft Destroyer",
-    "variantRu": "Aircraft Destroyer",
+    "variantRu": "Авианесущий эсминец",
     "variantEn": "Aircraft Destroyer",
     "aliases": [
       "Vanguard",
-      "Vanguard - Aircraft Destroyer"
+      "Vanguard - Aircraft Destroyer",
+      "Vanguard — Авианесущий эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "sacrum-chu",
@@ -20126,7 +20278,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -20179,13 +20331,14 @@
     "id": "stellar-cruiser-ranger-class-civilian-sightseeing-ship",
     "slug": "stellar-cruiser-ranger-class-civilian-sightseeing-ship",
     "code": "CRU-216",
-    "nameRu": "Stellar Cruiser - Ranger-class Civilian Sightseeing Ship",
+    "nameRu": "Stellar Cruiser — Гражданский прогулочный лайнер",
     "nameEn": "Stellar Cruiser - Ranger-class Civilian Sightseeing Ship",
-    "variantRu": "Ranger - class Civilian Sightseeing Ship",
+    "variantRu": "Гражданский прогулочный лайнер",
     "variantEn": "Ranger - class Civilian Sightseeing Ship",
     "aliases": [
       "Stellar Cruiser",
-      "Stellar Cruiser - Ranger-class Civilian Sightseeing Ship"
+      "Stellar Cruiser - Ranger-class Civilian Sightseeing Ship",
+      "Stellar Cruiser — Гражданский прогулочный лайнер"
     ],
     "shipClass": "cruiser",
     "factionId": "antonios-consortium",
@@ -20248,13 +20401,14 @@
     "id": "crasher-high-speed-aircraft-transportte",
     "slug": "crasher-high-speed-aircraft-transportte",
     "code": "CRU-217",
-    "nameRu": "Crasher - High Speed Aircraft Transport(TE)",
+    "nameRu": "Crasher — Скоростной авиатранспорт (TE)",
     "nameEn": "Crasher - High Speed Aircraft Transport(TE)",
-    "variantRu": "High Speed Aircraft Transport(TE)",
+    "variantRu": "Скоростной авиатранспорт (TE)",
     "variantEn": "High Speed Aircraft Transport(TE)",
     "aliases": [
       "Crasher",
-      "Crasher - High Speed Aircraft Transport(TE)"
+      "Crasher - High Speed Aircraft Transport(TE)",
+      "Crasher — Скоростной авиатранспорт (TE)"
     ],
     "shipClass": "cruiser",
     "factionId": "sacrum-chu",
@@ -20326,13 +20480,14 @@
     "id": "crasher-armed-transport",
     "slug": "crasher-armed-transport",
     "code": "CRU-218",
-    "nameRu": "Crasher - Armed Transport",
+    "nameRu": "Crasher — Вооружённый транспорт",
     "nameEn": "Crasher - Armed Transport",
-    "variantRu": "Armed Transport",
+    "variantRu": "Вооружённый транспорт",
     "variantEn": "Armed Transport",
     "aliases": [
       "Crasher",
-      "Crasher - Armed Transport"
+      "Crasher - Armed Transport",
+      "Crasher — Вооружённый транспорт"
     ],
     "shipClass": "cruiser",
     "factionId": "sacrum-chu",
@@ -20404,13 +20559,14 @@
     "id": "eris-i-armored-destroyer",
     "slug": "eris-i-armored-destroyer",
     "code": "DES-219",
-    "nameRu": "Eris I - Armored Destroyer",
+    "nameRu": "Eris I — Бронированный эсминец",
     "nameEn": "Eris I - Armored Destroyer",
-    "variantRu": "Armored Destroyer",
+    "variantRu": "Бронированный эсминец",
     "variantEn": "Armored Destroyer",
     "aliases": [
       "Eris I",
-      "Eris I - Armored Destroyer"
+      "Eris I - Armored Destroyer",
+      "Eris I — Бронированный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "jupiter-industries",
@@ -20429,7 +20585,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -20491,13 +20647,14 @@
     "id": "grim-reaper-assault-frigate-te",
     "slug": "grim-reaper-assault-frigate-te",
     "code": "FRI-220",
-    "nameRu": "Grim Reaper - Assault Frigate (TE)",
+    "nameRu": "Grim Reaper — Штурмовой фрегат (TE)",
     "nameEn": "Grim Reaper - Assault Frigate (TE)",
-    "variantRu": "Assault Frigate (TE)",
+    "variantRu": "Штурмовой фрегат (TE)",
     "variantEn": "Assault Frigate (TE)",
     "aliases": [
       "Grim Reaper",
-      "Grim Reaper - Assault Frigate (TE)"
+      "Grim Reaper - Assault Frigate (TE)",
+      "Grim Reaper — Штурмовой фрегат (TE)"
     ],
     "shipClass": "frigate",
     "factionId": "sacrum-chu",
@@ -20569,13 +20726,14 @@
     "id": "grim-reaper-assault-frigate",
     "slug": "grim-reaper-assault-frigate",
     "code": "FRI-221",
-    "nameRu": "Grim Reaper - Assault Frigate",
+    "nameRu": "Grim Reaper — Штурмовой фрегат",
     "nameEn": "Grim Reaper - Assault Frigate",
-    "variantRu": "Assault Frigate",
+    "variantRu": "Штурмовой фрегат",
     "variantEn": "Assault Frigate",
     "aliases": [
       "Grim Reaper",
-      "Grim Reaper - Assault Frigate"
+      "Grim Reaper - Assault Frigate",
+      "Grim Reaper — Штурмовой фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "sacrum-chu",
@@ -20647,13 +20805,14 @@
     "id": "aldabra-heavy-cannon-destroyer",
     "slug": "aldabra-heavy-cannon-destroyer",
     "code": "DES-222",
-    "nameRu": "Aldabra - Heavy Cannon Destroyer",
+    "nameRu": "Aldabra — Тяжелопушечный эсминец",
     "nameEn": "Aldabra - Heavy Cannon Destroyer",
-    "variantRu": "Heavy Cannon Destroyer",
+    "variantRu": "Тяжелопушечный эсминец",
     "variantEn": "Heavy Cannon Destroyer",
     "aliases": [
       "Aldabra",
-      "Aldabra - Heavy Cannon Destroyer"
+      "Aldabra - Heavy Cannon Destroyer",
+      "Aldabra — Тяжелопушечный эсминец"
     ],
     "shipClass": "destroyer",
     "factionId": "noma-shipping",
@@ -20672,7 +20831,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -20734,13 +20893,14 @@
     "id": "aldabra-heavy-anti-aircraft-destroyer",
     "slug": "aldabra-heavy-anti-aircraft-destroyer",
     "code": "DES-223",
-    "nameRu": "Aldabra - Heavy Anti-Aircraft Destroyer",
+    "nameRu": "Aldabra — Тяжёлый эсминец ПВО",
     "nameEn": "Aldabra - Heavy Anti-Aircraft Destroyer",
-    "variantRu": "Heavy Anti - Aircraft Destroyer",
+    "variantRu": "Тяжёлый эсминец ПВО",
     "variantEn": "Heavy Anti - Aircraft Destroyer",
     "aliases": [
       "Aldabra",
-      "Aldabra - Heavy Anti-Aircraft Destroyer"
+      "Aldabra - Heavy Anti-Aircraft Destroyer",
+      "Aldabra — Тяжёлый эсминец ПВО"
     ],
     "shipClass": "destroyer",
     "factionId": "noma-shipping",
@@ -20759,7 +20919,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Эсминец · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -20821,13 +20981,14 @@
     "id": "alkiad-special-frigate",
     "slug": "alkiad-special-frigate",
     "code": "FRI-224",
-    "nameRu": "Alkiad - Special Frigate",
+    "nameRu": "Alkiad — Спецфрегат",
     "nameEn": "Alkiad - Special Frigate",
-    "variantRu": "Special Frigate",
+    "variantRu": "Спецфрегат",
     "variantEn": "Special Frigate",
     "aliases": [
       "Alkiad",
-      "Alkiad - Special Frigate"
+      "Alkiad - Special Frigate",
+      "Alkiad — Спецфрегат"
     ],
     "shipClass": "frigate",
     "factionId": "pangu-extension",
@@ -20846,7 +21007,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -20890,13 +21051,14 @@
     "id": "alkiad-generic-frigate",
     "slug": "alkiad-generic-frigate",
     "code": "FRI-225",
-    "nameRu": "Alkiad - Generic Frigate",
+    "nameRu": "Alkiad — Универсальный фрегат",
     "nameEn": "Alkiad - Generic Frigate",
-    "variantRu": "Generic Frigate",
+    "variantRu": "Универсальный фрегат",
     "variantEn": "Generic Frigate",
     "aliases": [
       "Alkiad",
-      "Alkiad - Generic Frigate"
+      "Alkiad - Generic Frigate",
+      "Alkiad — Универсальный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "pangu-extension",
@@ -20915,7 +21077,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -20959,13 +21121,14 @@
     "id": "crasher-aircraft-transport",
     "slug": "crasher-aircraft-transport",
     "code": "CRU-226",
-    "nameRu": "Crasher - Aircraft Transport",
+    "nameRu": "Crasher — Авиатранспорт",
     "nameEn": "Crasher - Aircraft Transport",
-    "variantRu": "Aircraft Transport",
+    "variantRu": "Авиатранспорт",
     "variantEn": "Aircraft Transport",
     "aliases": [
       "Crasher",
-      "Crasher - Aircraft Transport"
+      "Crasher - Aircraft Transport",
+      "Crasher — Авиатранспорт"
     ],
     "shipClass": "cruiser",
     "factionId": "sacrum-chu",
@@ -21037,13 +21200,14 @@
     "id": "silent-assassin-armored-corvette",
     "slug": "silent-assassin-armored-corvette",
     "code": "COR-227",
-    "nameRu": "Silent Assassin - Armored Corvette",
+    "nameRu": "Silent Assassin — Бронированный корвет",
     "nameEn": "Silent Assassin - Armored Corvette",
-    "variantRu": "Armored Corvette",
+    "variantRu": "Бронированный корвет",
     "variantEn": "Armored Corvette",
     "aliases": [
       "Silent Assassin",
-      "Silent Assassin - Armored Corvette"
+      "Silent Assassin - Armored Corvette",
+      "Silent Assassin — Бронированный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "noma-shipping",
@@ -21062,7 +21226,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -21115,13 +21279,14 @@
     "id": "mare-nubium-light-landing-ship",
     "slug": "mare-nubium-light-landing-ship",
     "code": "FRI-228",
-    "nameRu": "Mare Nubium - Light Landing Ship",
+    "nameRu": "Mare Nubium — Лёгкий десантный корабль",
     "nameEn": "Mare Nubium - Light Landing Ship",
-    "variantRu": "Light Landing Ship",
+    "variantRu": "Лёгкий десантный корабль",
     "variantEn": "Light Landing Ship",
     "aliases": [
       "Mare Nubium",
-      "Mare Nubium - Light Landing Ship"
+      "Mare Nubium - Light Landing Ship",
+      "Mare Nubium — Лёгкий десантный корабль"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -21140,7 +21305,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -21193,13 +21358,14 @@
     "id": "mare-nubium-anti-aircraft-frigate",
     "slug": "mare-nubium-anti-aircraft-frigate",
     "code": "FRI-229",
-    "nameRu": "Mare Nubium - Anti-Aircraft Frigate",
+    "nameRu": "Mare Nubium — Фрегат ПВО",
     "nameEn": "Mare Nubium - Anti-Aircraft Frigate",
-    "variantRu": "Anti - Aircraft Frigate",
+    "variantRu": "Фрегат ПВО",
     "variantEn": "Anti - Aircraft Frigate",
     "aliases": [
       "Mare Nubium",
-      "Mare Nubium - Anti-Aircraft Frigate"
+      "Mare Nubium - Anti-Aircraft Frigate",
+      "Mare Nubium — Фрегат ПВО"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -21218,7 +21384,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -21271,13 +21437,14 @@
     "id": "warspite-assault-battleship-modified-version",
     "slug": "warspite-assault-battleship-modified-version",
     "code": "BAT-230",
-    "nameRu": "Warspite - Assault Battleship - Modified Version",
+    "nameRu": "Warspite — Штурмовой линкор (модифицированный)",
     "nameEn": "Warspite - Assault Battleship - Modified Version",
-    "variantRu": "Assault Battleship - Modified Version",
+    "variantRu": "Штурмовой линкор (модифицированный)",
     "variantEn": "Assault Battleship - Modified Version",
     "aliases": [
       "Warspite",
-      "Warspite - Assault Battleship - Modified Version"
+      "Warspite - Assault Battleship - Modified Version",
+      "Warspite — Штурмовой линкор (модифицированный)"
     ],
     "shipClass": "battleship",
     "factionId": "sacrum-chu",
@@ -21349,13 +21516,14 @@
     "id": "alioth-support-cruiser",
     "slug": "alioth-support-cruiser",
     "code": "CRU-231",
-    "nameRu": "Alioth - Support Cruiser",
+    "nameRu": "Alioth — Крейсер поддержки",
     "nameEn": "Alioth - Support Cruiser",
-    "variantRu": "Support Cruiser",
+    "variantRu": "Крейсер поддержки",
     "variantEn": "Support Cruiser",
     "aliases": [
       "Alioth",
-      "Alioth - Support Cruiser"
+      "Alioth - Support Cruiser",
+      "Alioth — Крейсер поддержки"
     ],
     "shipClass": "cruiser",
     "factionId": "pangu-extension",
@@ -21374,7 +21542,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -21427,13 +21595,14 @@
     "id": "alioth-repair-cruiser",
     "slug": "alioth-repair-cruiser",
     "code": "CRU-232",
-    "nameRu": "Alioth - Repair Cruiser",
+    "nameRu": "Alioth — Ремонтный крейсер",
     "nameEn": "Alioth - Repair Cruiser",
-    "variantRu": "Repair Cruiser",
+    "variantRu": "Ремонтный крейсер",
     "variantEn": "Repair Cruiser",
     "aliases": [
       "Alioth",
-      "Alioth - Repair Cruiser"
+      "Alioth - Repair Cruiser",
+      "Alioth — Ремонтный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "pangu-extension",
@@ -21452,7 +21621,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -21505,13 +21674,14 @@
     "id": "alioth-defensive-cruiser",
     "slug": "alioth-defensive-cruiser",
     "code": "CRU-233",
-    "nameRu": "Alioth - Defensive Cruiser",
+    "nameRu": "Alioth — Оборонительный крейсер",
     "nameEn": "Alioth - Defensive Cruiser",
-    "variantRu": "Defensive Cruiser",
+    "variantRu": "Оборонительный крейсер",
     "variantEn": "Defensive Cruiser",
     "aliases": [
       "Alioth",
-      "Alioth - Defensive Cruiser"
+      "Alioth - Defensive Cruiser",
+      "Alioth — Оборонительный крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "pangu-extension",
@@ -21530,7 +21700,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -21583,13 +21753,14 @@
     "id": "exercise-armored-platform-npc",
     "slug": "exercise-armored-platform-npc",
     "code": "DES-234",
-    "nameRu": "Exercise Armored Platform (NPC)",
+    "nameRu": "Учебная бронированная платформа (NPC)",
     "nameEn": "Exercise Armored Platform (NPC)",
-    "variantRu": "Standard",
+    "variantRu": "Учебная платформа (NPC)",
     "variantEn": "Standard",
     "aliases": [
       "Exercise Armored Platform",
-      "Exercise Armored Platform (NPC)"
+      "Exercise Armored Platform (NPC)",
+      "Учебная бронированная платформа (NPC)"
     ],
     "shipClass": "destroyer",
     "factionId": "noma-shipping",
@@ -21652,13 +21823,14 @@
     "id": "astro-tracer-combat-attacker",
     "slug": "astro-tracer-combat-attacker",
     "code": "FIG-235",
-    "nameRu": "Astro-tracer - Combat Attacker",
+    "nameRu": "Astro-tracer — Боевой штурмовик",
     "nameEn": "Astro-tracer - Combat Attacker",
-    "variantRu": "tracer - Combat Attacker",
+    "variantRu": "Боевой штурмовик",
     "variantEn": "tracer - Combat Attacker",
     "aliases": [
       "Astro-tracer",
-      "Astro-tracer - Combat Attacker"
+      "Astro-tracer - Combat Attacker",
+      "Astro-tracer — Боевой штурмовик"
     ],
     "shipClass": "fighter",
     "factionId": "unaffiliated",
@@ -21730,13 +21902,14 @@
     "id": "wildfire-torpedo-corvette-te",
     "slug": "wildfire-torpedo-corvette-te",
     "code": "COR-236",
-    "nameRu": "Wildfire - Torpedo Corvette (TE)",
+    "nameRu": "Wildfire — Торпедный корвет (TE)",
     "nameEn": "Wildfire - Torpedo Corvette (TE)",
-    "variantRu": "Torpedo Corvette (TE)",
+    "variantRu": "Торпедный корвет (TE)",
     "variantEn": "Torpedo Corvette (TE)",
     "aliases": [
       "Wildfire",
-      "Wildfire - Torpedo Corvette (TE)"
+      "Wildfire - Torpedo Corvette (TE)",
+      "Wildfire — Торпедный корвет (TE)"
     ],
     "shipClass": "corvette",
     "factionId": "sacrum-chu",
@@ -21808,13 +21981,14 @@
     "id": "wildfire-tactical-torpedo-corvette",
     "slug": "wildfire-tactical-torpedo-corvette",
     "code": "COR-237",
-    "nameRu": "Wildfire - Tactical Torpedo Corvette",
+    "nameRu": "Wildfire — Тактический торпедный корвет",
     "nameEn": "Wildfire - Tactical Torpedo Corvette",
-    "variantRu": "Tactical Torpedo Corvette",
+    "variantRu": "Тактический торпедный корвет",
     "variantEn": "Tactical Torpedo Corvette",
     "aliases": [
       "Wildfire",
-      "Wildfire - Tactical Torpedo Corvette"
+      "Wildfire - Tactical Torpedo Corvette",
+      "Wildfire — Тактический торпедный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "thunderbolt-group",
@@ -21833,7 +22007,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -21886,13 +22060,14 @@
     "id": "wildfire-melee-corvette",
     "slug": "wildfire-melee-corvette",
     "code": "COR-238",
-    "nameRu": "Wildfire - Melee Corvette",
+    "nameRu": "Wildfire — Корвет ближнего боя",
     "nameEn": "Wildfire - Melee Corvette",
-    "variantRu": "Melee Corvette",
+    "variantRu": "Корвет ближнего боя",
     "variantEn": "Melee Corvette",
     "aliases": [
       "Wildfire",
-      "Wildfire - Melee Corvette"
+      "Wildfire - Melee Corvette",
+      "Wildfire — Корвет ближнего боя"
     ],
     "shipClass": "corvette",
     "factionId": "thunderbolt-group",
@@ -21911,7 +22086,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Корвет · Специальный / Старая империя / каперский (SP / 5★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -21964,13 +22139,14 @@
     "id": "wildfire-torpedo-corvette",
     "slug": "wildfire-torpedo-corvette",
     "code": "COR-239",
-    "nameRu": "Wildfire - Torpedo Corvette",
+    "nameRu": "Wildfire — Торпедный корвет",
     "nameEn": "Wildfire - Torpedo Corvette",
-    "variantRu": "Torpedo Corvette",
+    "variantRu": "Торпедный корвет",
     "variantEn": "Torpedo Corvette",
     "aliases": [
       "Wildfire",
-      "Wildfire - Torpedo Corvette"
+      "Wildfire - Torpedo Corvette",
+      "Wildfire — Торпедный корвет"
     ],
     "shipClass": "corvette",
     "factionId": "sacrum-chu",
@@ -22042,13 +22218,14 @@
     "id": "ranger-comprehensive-warfare-cruiser",
     "slug": "ranger-comprehensive-warfare-cruiser",
     "code": "CRU-240",
-    "nameRu": "Ranger - Comprehensive Warfare Cruiser",
+    "nameRu": "Ranger — Универсальный боевой крейсер",
     "nameEn": "Ranger - Comprehensive Warfare Cruiser",
-    "variantRu": "Comprehensive Warfare Cruiser",
+    "variantRu": "Универсальный боевой крейсер",
     "variantEn": "Comprehensive Warfare Cruiser",
     "aliases": [
       "Ranger",
-      "Ranger - Comprehensive Warfare Cruiser"
+      "Ranger - Comprehensive Warfare Cruiser",
+      "Ranger — Универсальный боевой крейсер"
     ],
     "shipClass": "cruiser",
     "factionId": "antonios-consortium",
@@ -22067,7 +22244,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Крейсер · Ограниченный пул систем (RE / 3★–4★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -22120,13 +22297,14 @@
     "id": "mare-imbrium-experimental-pulse-cannon-frigate",
     "slug": "mare-imbrium-experimental-pulse-cannon-frigate",
     "code": "FRI-241",
-    "nameRu": "Mare Imbrium - Experimental Pulse Cannon Frigate",
+    "nameRu": "Mare Imbrium — Эксп. импульсный фрегат",
     "nameEn": "Mare Imbrium - Experimental Pulse Cannon Frigate",
-    "variantRu": "Experimental Pulse Cannon Frigate",
+    "variantRu": "Эксп. импульсный фрегат",
     "variantEn": "Experimental Pulse Cannon Frigate",
     "aliases": [
       "Mare Imbrium",
-      "Mare Imbrium - Experimental Pulse Cannon Frigate"
+      "Mare Imbrium - Experimental Pulse Cannon Frigate",
+      "Mare Imbrium — Эксп. импульсный фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -22145,7 +22323,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],
@@ -22207,13 +22385,14 @@
     "id": "mare-imbrium-assault-frigate",
     "slug": "mare-imbrium-assault-frigate",
     "code": "FRI-242",
-    "nameRu": "Mare Imbrium - Assault Frigate",
+    "nameRu": "Mare Imbrium — Штурмовой фрегат",
     "nameEn": "Mare Imbrium - Assault Frigate",
-    "variantRu": "Assault Frigate",
+    "variantRu": "Штурмовой фрегат",
     "variantEn": "Assault Frigate",
     "aliases": [
       "Mare Imbrium",
-      "Mare Imbrium - Assault Frigate"
+      "Mare Imbrium - Assault Frigate",
+      "Mare Imbrium — Штурмовой фрегат"
     ],
     "shipClass": "frigate",
     "factionId": "jupiter-industries",
@@ -22232,7 +22411,7 @@
     "f2pRating": "B",
     "starterGuaranteed": false,
     "role": "Фрегат · Постоянный пул (2★)",
-    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.",
+    "verdict": "Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.",
     "tpPriority": [],
     "pros": [],
     "cons": [],

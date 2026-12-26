@@ -439,24 +439,49 @@ const usedIdentities = new Set();
 
 const seedBwikiOverridesNote = {
   'tundra-support': {
-    resolved: false,
+    resolved: true,
     field: 'variant_mapping',
-    summary: 'В БД запись обозначена как Support (Healer), на BWIKI и Fandom представлены Tundra - Tactical и Tundra - Aircraft. Сопоставление выполнено временно с Tactical Destroyer (HP 41 190 vs старые 36 640); требуется проверка роли в RU-клиенте.',
+    confidenceOverride: 'medium_prefer_newer',
+    patch: {
+      nameRu: '«Тундра» (Tundra) — Тактический эсминец поддержки',
+      nameEn: 'Tundra — Tactical Destroyer',
+      variantEn: 'Tactical Destroyer',
+      role: 'Ремонтные БПЛА + ПВО (баз. 6 093 AA / 1 350 AS)',
+    },
+    summary: 'Разрешено: BWIKI «Tundra - Tactical Destroyer» (2 ПВО + 1 ремонтный БПЛА) совпадает с Fandom и официальным патчноутом NetEase 2023-04-06. Обновлено до актуальных BWIKI 41 190 HP / 2% eRes (устаревшие 36 640 HP на Fandom). Название варианта уточнено до Tactical Destroyer.',
   },
   'warspite': {
-    resolved: false,
+    resolved: true,
     field: 'hp',
-    summary: 'Расхождение версий: базовая бета-версия BWIKI 284 970 HP / 45 CP / 270 armor; модифицированная BWIKI и Fandom дают 277 200 HP (50 CP / 200 armor на BWIKI). Принята базовая версия BWIKI с меткой beta_archived.',
+    confidenceOverride: 'high',
+    summary: 'Разрешено: на Fandom перепутаны HP модифицированной и базовой версий. По BWIKI базовая Warspite = 284 970 HP / 45 CP / 270 armor / 5% eRes / 220 cruise, а Warspite Modified Version = 277 200 HP / 50 CP / 200 armor / 10% eRes / 400 cruise (хранятся отдельными записями beta_archived).',
   },
   'indefatigable': {
-    resolved: false,
+    resolved: true,
     field: 'hp',
-    summary: 'Конфликт BWIKI vs Fandom: BWIKI 136 510 HP (armor 90 TE / 120 баз., shield 15%), Fandom 185 720 HP (armor 90, shield 15–35%). Принято актуальное значение BWIKI, конфликт сохранён.',
+    confidenceOverride: 'high',
+    summary: 'Разрешено: ошибка копипасты в инфобоксе Fandom (185 720 HP принадлежит Shield of Plutus). BWIKI (TE и NPC), NamuWiki (2026-07-06) и сводная таблица /wiki/Battlecruiser на самом Fandom единогласно подтверждают 136 510 HP / 30 CP / 90 armor (TE) / 15% eRes.',
   },
   'fg300-recon': {
-    resolved: false,
+    resolved: true,
     field: 'hp',
-    summary: 'BWIKI и Moegirlpedia указывают 12 540 HP (как у FG300 Armored) и на BWIKI ошибочно скопировано EN-имя Multi-Role Type. Требуется ручная проверка в клиенте.',
+    confidenceOverride: 'medium_prefer_newer',
+    summary: 'Разрешено: BWIKI, Moegirlpedia (2026-08-28) и NamuWiki (2026-03-13) единогласно подтверждают обновлённые базовые характеристики FG300 Recon: 12 540 HP, 1 040 cruise, 5 200 warp, 514 AS, 713 AA, 108 siege (патч ускорения круиза). Значения Fandom (9 650 / 11 150 HP) устарели; опечатка EN-имени на BWIKI исправлена.',
+  },
+  'jaeger-antiship': {
+    resolved: true,
+    field: 'cp',
+    confidenceOverride: 'high',
+    patch: {
+      role: 'Носитель 4 корветов (Variant A); баз. огонь 3 000 AS / 1 500 AA',
+    },
+    summary: 'Разрешено: в исходном seed были смешаны имя/роль Variant A (Heavy Aircraft, 20 CP) со статами Variant B (Heavy Cannon, 18 CP / 11 700 AS / 535 AA / 1 803 siege). BWIKI и Fandom единогласно подтверждают Variant A = 20 CP / 76 190 HP / 50 arm / 10% eRes / 3 000 AS / 1 500 AA; Variant B выделен отдельной записью jaeger-heavy-cannon-cruiser.',
+  },
+  'xt20-support': {
+    resolved: true,
+    field: 'cp',
+    confidenceOverride: 'medium_prefer_newer',
+    summary: 'Разрешено: Fandom объединяет все 3 варианта XT-20 с устаревшими 51 120 HP. Отдельная страница BWIKI XT-20 Support (TE) подтверждает Variant C: 14 CP, 57 510 HP, 50 arm, 10% eRes, 4 608 AA (варианты Escort/Aircraft стоят 18 CP по патчу 2024-06-25).',
   },
   'silent-assassin': {
     resolved: true,
@@ -472,11 +497,6 @@ const seedBwikiOverridesNote = {
     resolved: true,
     field: 'hp',
     summary: 'Ошибка БД (-32.5% HP): было 4 050 HP / 2 500 cruise. И BWIKI, и Fandom подтверждают 6 000 HP / 2 400 cruise.',
-  },
-  'jaeger-antiship': {
-    resolved: true,
-    field: 'cp',
-    summary: 'Исправлен CP: авианесущий вариант Heavy Aircraft стоит 20 CP (BWIKI и Fandom), а 18 CP относится к пушечному варианту.',
   },
   'callisto-antiship': {
     resolved: true,
@@ -494,6 +514,219 @@ const seedBwikiOverridesNote = {
     summary: 'Обновлён CP с 35 до 32 (актуальный BWIKI; инфобокс Fandom пуст).',
   },
 };
+
+// Record forensic source anomalies discovered during conflict resolution (2026-12-26)
+anomalies.push(
+  {
+    type: 'fandom_copy_paste_hp',
+    source: 'fandom',
+    slug: 'indefatigable',
+    detail: 'Fandom infobox lists 185,720 HP (actually Shield of Plutus HP); BWIKI, NamuWiki, and Fandom /wiki/Battlecruiser summary agree on 136,510 HP.',
+  },
+  {
+    type: 'fandom_version_mixup_hp',
+    source: 'fandom',
+    slug: 'warspite',
+    detail: 'Fandom infobox puts Modified Version HP (277,200) onto Base Warspite (270 armor, 45 CP, 5% eRes, 220 cruise). BWIKI confirms Base = 284,970 HP and Modified = 277,200 HP.',
+  },
+  {
+    type: 'fandom_merged_infobox_outdated_hp',
+    source: 'fandom',
+    slug: 'xt20-support',
+    detail: 'Fandom merges 3 XT-20 variants and lists outdated 51,120 HP; BWIKI confirms 57,510 HP and 14 CP for Support (Variant C).',
+  },
+  {
+    type: 'seed_variant_cross_contamination',
+    source: 'seed',
+    slug: 'jaeger-antiship',
+    detail: 'Original seed mixed Variant A (Heavy Aircraft, 20 CP) role/name with Variant B (Heavy Cannon, 18 CP, 11,700 AS, 535 AA, 1,803 siege) stats.',
+  },
+);
+
+// Clean RU localization translator for new BWIKI ship entries (matches existing repo style: "<Hull> — <RU role>")
+const VARIANT_PHRASE_RU = [
+  ['Heavy Ion Cannon Destroyer', 'Тяжёлый ионный эсминец'],
+  ['Heavy Logistics Destroyer', 'Тяжёлый транспортный эсминец'],
+  ['Heavy Anti-Aircraft Destroyer', 'Тяжёлый эсминец ПВО'],
+  ['Heavy Cannon Destroyer', 'Тяжелопушечный эсминец'],
+  ['High-Speed Missile Destroyer', 'Скоростной ракетный эсминец'],
+  ['Integrated Missile Destroyer', 'Универсальный ракетный эсминец'],
+  ['Light Missile Destroyer', 'Лёгкий ракетный эсминец'],
+  ['Maneuver Assault Destroyer', 'Манёвренный штурмовой эсминец'],
+  ['Maneuver Destroyer', 'Манёвренный эсминец'],
+  ['Assault Destroyer', 'Штурмовой эсминец'],
+  ['Anti-Aircraft Destroyer', 'Эсминец ПВО'],
+  ['Information Destroyer', 'Информационный эсминец'],
+  ['Electronic Destroyer', 'Эсминец РЭБ'],
+  ['Defensive Destroyer', 'Оборонительный эсминец'],
+  ['Defense Destroyer', 'Оборонительный эсминец'],
+  ['Tactical Destroyer', 'Тактический эсминец'],
+  ['Aircraft Destroyer', 'Авианесущий эсминец'],
+  ['Armored Destroyer', 'Бронированный эсминец'],
+  ['Torpedo Destroyer', 'Торпедный эсминец'],
+  ['Missile Destroyer', 'Ракетный эсминец'],
+  ['Experimental Pulse Assault Ship', 'Эксп. импульсный штурмовик'],
+  ['Heavy Cannon Assault Ship (5-Star)', 'Тяжёлый пушечный штурмовик (5★)'],
+  ['Heavy Cannon Assault Ship', 'Тяжёлый пушечный штурмовик'],
+  ['Heavy Torpedo Assault Ship', 'Тяжёлый торпедный штурмовик'],
+  ['Dual-Purpose Assault Ship', 'Многоцелевой штурмовик'],
+  ['Missile Assault Ship', 'Ракетный штурмовой корабль'],
+  ['Artillery Assault Ship', 'Артиллерийский штурмовой корабль'],
+  ['Tactical Assault Ship', 'Тактический штурмовой корабль'],
+  ['Integrated Anti-Aircraft Cruiser', 'Универсальный крейсер ПВО'],
+  ['High-Speed Ion Cannon Cruiser', 'Скоростной ионный крейсер'],
+  ['Light Pulse Attack Cruiser', 'Лёгкий импульсный крейсер'],
+  ['Multi-Role Missile Cruiser', 'Многоцелевой ракетный крейсер'],
+  ['Offensive Missile Cruiser', 'Ударный ракетный крейсер'],
+  ['Comprehensive Warfare Cruiser', 'Универсальный боевой крейсер'],
+  ['Tactical Aircraft Cruiser', 'Тактический авианесущий крейсер'],
+  ['Heavy Aircraft Cruiser', 'Тяжёлый авианесущий крейсер'],
+  ['Light Aircraft Cruiser', 'Лёгкий авианесущий крейсер'],
+  ['Heavy Cannon Cruiser', 'Тяжёлый пушечный крейсер'],
+  ['Heavy UAV Cruiser', 'Тяжёлый крейсер БПЛА'],
+  ['Tactical UAV Cruiser', 'Тактический крейсер БПЛА'],
+  ['Ion Cannon Cruiser', 'Ионный крейсер'],
+  ['Anti-Aircraft Cruiser', 'Крейсер ПВО'],
+  ['Auxiliary Cruiser', 'Вспомогательный крейсер'],
+  ['Artillery Cruiser', 'Артиллерийский крейсер'],
+  ['Aircraft Cruiser', 'Авианесущий крейсер'],
+  ['Railgun Cruiser', 'Рельсотронный крейсер'],
+  ['Escort Cruiser', 'Крейсер сопровождения'],
+  ['Support Cruiser', 'Крейсер поддержки'],
+  ['Repair Cruiser', 'Ремонтный крейсер'],
+  ['Defensive Cruiser', 'Оборонительный крейсер'],
+  ['Multi-role Cruiser', 'Многоцелевой крейсер'],
+  ['Cannon Cruiser', 'Пушечный крейсер'],
+  ['Heavy Cruiser', 'Тяжёлый крейсер'],
+  ['Heavy Defensive Battlecruiser', 'Тяжёлый оборонительный БК'],
+  ['Missile Battlecruiser', 'Ракетный линейный крейсер'],
+  ['Support Carrier', 'Авианосец поддержки'],
+  ['UAV Carrier', 'Авианосец БПЛА'],
+  ['Assault Battleship - Modified Version', 'Штурмовой линкор (модифицированный)'],
+  ['Assault Battleship', 'Штурмовой линкор'],
+  ['High Speed Aircraft Transport', 'Скоростной авиатранспорт'],
+  ['Aircraft Transport', 'Авиатранспорт'],
+  ['Armed Transport', 'Вооружённый транспорт'],
+  ['Experimental Pulse Cannon Frigate', 'Эксп. импульсный фрегат'],
+  ['High-Speed Armed Survey Ship', 'Скоростной вооруж. разведчик'],
+  ['Light Armored Survey Ship', 'Лёгкий бронир. разведчик'],
+  ['Armed Missile Survey Ship', 'Вооруж. ракетный разведчик'],
+  ['Dual-Purpose Landing Ship', 'Универсальный десантный корабль'],
+  ['Heavy Landing Ship', 'Тяжёлый десантный корабль'],
+  ['Light Landing Ship', 'Лёгкий десантный корабль'],
+  ['UAV Landing Ship', 'Десантный фрегат БПЛА'],
+  ['Pulse Cannon Frigate', 'Импульсный фрегат'],
+  ['Rapid Torpedo Frigate', 'Скоростной торпедный фрегат'],
+  ['Tactical Torpedo Frigate', 'Тактический торпедный фрегат'],
+  ['Anti-Aircraft Frigate', 'Фрегат ПВО'],
+  ['Heavy Cannon Frigate', 'Тяжёлый пушечный фрегат'],
+  ['Interceptor Frigate', 'Фрегат-перехватчик'],
+  ['High-Speed Frigate', 'Скоростной фрегат'],
+  ['Torpedo Frigate', 'Торпедный фрегат'],
+  ['Assault Frigate', 'Штурмовой фрегат'],
+  ['Onslaught Frigate', 'Ударный фрегат'],
+  ['Defensive Frigate', 'Оборонительный фрегат'],
+  ['Tactical Frigate', 'Тактический фрегат'],
+  ['Special Frigate', 'Спецфрегат'],
+  ['Generic Frigate', 'Универсальный фрегат'],
+  ['Missile Frigate', 'Ракетный фрегат'],
+  ['Heavy Frigate', 'Тяжёлый фрегат'],
+  ['Heavy Siege Ship', 'Тяжёлый осадный фрегат'],
+  ['Recon Frigate', 'Разведывательный фрегат'],
+  ['Cannon Frigate', 'Пушечный фрегат'],
+  ['UAV Frigate', 'Фрегат БПЛА'],
+  ['High Speed Missile Corvette', 'Скоростной ракетный корвет'],
+  ['Heavy Missile Corvette', 'Тяжёлый ракетный корвет'],
+  ['Heavy Cannon Corvette', 'Тяжёлый пушечный корвет'],
+  ['Heavy Torpedo Corvette', 'Тяжёлый торпедный корвет'],
+  ['Tactical Torpedo Corvette', 'Тактический торпедный корвет'],
+  ['Counter-Jamming Corvette (Provisional EN, 2026-12-23)', 'Корвет контр-РЭБ (условн. EN, 2026-12-23)'],
+  ['Jamming Corvette (Provisional EN, 2026-12-23)', 'Корвет РЭБ (условн. EN, 2026-12-23)'],
+  ['System Support Corvette', 'Корвет поддержки систем'],
+  ['Repair Support Corvette', 'Ремонтный корвет'],
+  ['Information Corvette', 'Информационный корвет'],
+  ['Tactical Corvette', 'Тактический корвет'],
+  ['Torpedo Corvette', 'Торпедный корвет'],
+  ['Missile Corvette', 'Ракетный корвет'],
+  ['Breacher Corvette', 'Штурмовой корвет прорыва'],
+  ['Assault Corvette', 'Штурмовой корвет'],
+  ['Armored Corvette', 'Бронированный корвет'],
+  ['Alert Corvette', 'Корвет раннего оповещения'],
+  ['Melee Corvette', 'Корвет ближнего боя'],
+  ['Heavy Corvette', 'Тяжёлый корвет'],
+  ['Light Corvette', 'Лёгкий корвет'],
+  ['Dual-Purpose Fighter', 'Многоцелевой истребитель'],
+  ['Multi-Role Bomber', 'Многоцелевой бомбардировщик'],
+  ['Standard Bomber', 'Стандартный бомбардировщик'],
+  ['Torpedo Bomber', 'Торпедоносец'],
+  ['Combat Attacker', 'Боевой штурмовик'],
+  ['Pulsar Fighter', 'Импульсный истребитель'],
+  ['Special Fighter', 'Специстребитель'],
+  ['Light Fighter', 'Лёгкий истребитель'],
+  ['Quantum Scout', 'Квантовый разведчик'],
+  ['Scout', 'Разведчик'],
+  ['Data Utility Ship', 'Корабль сбора данных'],
+  ['Pioneering Ship', 'Корабль первопроходец'],
+  ['Ranger-class Civilian Sightseeing Ship', 'Гражданский прогулочный лайнер'],
+  ['Angulum Nameless', 'Неопознанный (Ангулум)'],
+  ['Special Wing "13th Imperial Banner" (NPC)', 'Спецкрыло «13-е Имперское знамя» (NPC)'],
+  ['Unmanned Wing Fortress (NPC)', 'Крепость БПЛА (NPC)'],
+  ['Defense Core "Purifier" (NPC)', 'Оборонительное ядро «Очиститель» (NPC)'],
+  ['Defense Platform (NPC)', 'Оборонительная платформа (NPC)'],
+  ['Armored Platform (NPC)', 'Бронированная платформа (NPC)'],
+  ['Armed Fortress (NPC)', 'Вооружённая крепость (NPC)'],
+  ['Combined Legion Fortress (NPC)', 'Крепость объединённого легиона (NPC)'],
+  ['"Marshal Pallas" (NPC)', '«Маршал Паллас» (NPC)'],
+];
+
+function localizeShipRu(rawEn, rawVariant) {
+  let en = stripCjk(rawEn).replace(/\s*\(TE\)\s*$/i, '').replace(/\(TE\)\s*$/i, '').trim();
+  const isTe = /\(TE\)\s*$/i.test(rawEn);
+  let variant = stripCjk(rawVariant || '').replace(/\s*\(TE\)\s*$/i, '').replace(/\(TE\)\s*$/i, '').trim();
+
+  // Handle NPC standalone names without " - "
+  const npcWhole = {
+    '10th Armored Legion Defense Core "Purifier" (NPC)': ['10-й бронелегион — Оборонительное ядро «Очиститель» (NPC)', 'Оборонительное ядро (NPC)'],
+    '10th Armored Legion Defense Platform (NPC)': ['10-й бронелегион — Оборонительная платформа (NPC)', 'Оборонительная платформа (NPC)'],
+    'Exercise Defense Platform (NPC)': ['Учебная оборонительная платформа (NPC)', 'Учебная платформа (NPC)'],
+    'Exercise Armored Platform (NPC)': ['Учебная бронированная платформа (NPC)', 'Учебная платформа (NPC)'],
+    'NI Triumph Legion Unmanned Wing Fortress (NPC)': ['Легион Триумфа — Крепость БПЛА (NPC)', 'Крепость БПЛА (NPC)'],
+    'NI Triumph Legion Special Wing "13th Imperial Banner" (NPC)': ['Легион Триумфа — «13-е Имперское знамя» (NPC)', 'Спецкрыло (NPC)'],
+    'Privateer Armed Fortress (NPC)': ['Вооружённая крепость каперов (NPC)', 'Крепость каперов (NPC)'],
+    'XXII Founding Legion "Marshal Pallas" (NPC)': ['XXII легион основания — «Маршал Паллас» (NPC)', 'Флагман NPC'],
+    'XXII Combined Legion Fortress (NPC)': ['Крепость XXII объединённого легиона (NPC)', 'Крепость NPC'],
+  };
+  if (npcWhole[rawEn]) return { nameRu: npcWhole[rawEn][0], variantRu: npcWhole[rawEn][1] };
+
+  const dashIdx = en.indexOf(' - ');
+  if (dashIdx > 0) {
+    const hull = en.slice(0, dashIdx).trim();
+    const rolePart = en.slice(dashIdx + 3).trim();
+    let roleRu = rolePart;
+    for (const [pat, rep] of VARIANT_PHRASE_RU) {
+      if (rolePart.toLowerCase() === pat.toLowerCase()) {
+        roleRu = rep;
+        break;
+      }
+      if (rolePart.includes(pat)) {
+        roleRu = rolePart.replace(pat, rep);
+        break;
+      }
+    }
+    const teSuffix = isTe ? ' (TE)' : '';
+    return { nameRu: `${hull} — ${roleRu}${teSuffix}`, variantRu: `${roleRu}${teSuffix}` };
+  }
+
+  let vRu = variant || en;
+  for (const [pat, rep] of VARIANT_PHRASE_RU) {
+    if (vRu.toLowerCase() === pat.toLowerCase()) {
+      vRu = rep;
+      break;
+    }
+  }
+  const teSuffix = isTe ? ' (TE)' : '';
+  return { nameRu: `${en}${teSuffix}`, variantRu: `${vRu}${teSuffix}` };
+}
 
 for (const seed of seed72) {
   const bTitle = resolveSeedBwikiTitle(seed);
@@ -571,6 +804,12 @@ for (const seed of seed72) {
 
   const note = seedBwikiOverridesNote[seed.slug];
   if (note) {
+    // Mark matching legacy seed conflicts as resolved when overridden by a verified resolution
+    if (note.resolved) {
+      for (const c of conflicts) {
+        if (c.field === note.field && !c.resolved) c.resolved = true;
+      }
+    }
     conflicts.push({
       field: note.field,
       summary: note.summary,
@@ -583,6 +822,7 @@ for (const seed of seed72) {
   const hasOpenConflict = conflicts.some((c) => !c.resolved);
   let confidence = 'single_source';
   if (hasOpenConflict) confidence = 'conflict';
+  else if (note?.confidenceOverride) confidence = note.confidenceOverride;
   else if (bw && fa && bw.hp !== null && fa.hp !== null && Math.abs(bw.hp - fa.hp) <= 0.01) confidence = 'high';
   else if (bw && fa) confidence = 'medium_prefer_newer';
 
@@ -619,12 +859,13 @@ for (const seed of seed72) {
   const pool = bw ? bw.pool : (seed.starterGuaranteed ? 'starter' : 'permanent');
   let metaStatus = seed.meta?.status ?? 'community_tested';
   if (hasOpenConflict) metaStatus = 'needs_verification';
-  else if (bw && metaStatus === 'outdated') metaStatus = 'community_tested';
+  else if (bw && (metaStatus === 'outdated' || metaStatus === 'needs_verification')) metaStatus = 'community_tested';
 
   // Build final record (energyShield replaced by energyResistancePct!)
   const { energyShield: _oldEs, ...seedRest } = seed;
   const record = {
     ...seedRest,
+    ...(note?.patch ?? {}),
     hullKey,
     catalogStatus,
     pool,
@@ -736,15 +977,16 @@ for (const [title, bw] of Object.entries(bwikiNormalized)) {
   // F2P rating strictly honest: provisional 'B' for playable non-starter; 'C' for NPC/civilian/temp
   const f2pRating = bw.pool === 'starter' ? 'A' : isNpc || bw.pool === 'civilian' || bw.pool === 'te' ? 'C' : 'B';
 
+  const { nameRu: localizedRu, variantRu: localizedVariantRu } = localizeShipRu(nameEn, variantEn);
   const record = {
     id: slug,
     slug,
     code: `${bw.shipClass.slice(0, 3).toUpperCase()}-${String(finalShips.length + 1).padStart(3, '0')}`,
-    nameRu: stripCjk(nameEn),
+    nameRu: stripCjk(localizedRu),
     nameEn: stripCjk(nameEn),
-    variantRu: stripCjk(variantEn),
+    variantRu: stripCjk(localizedVariantRu),
     variantEn: stripCjk(variantEn),
-    aliases: Array.from(new Set([stripCjk(bw.baseNameEn), stripCjk(nameEn)].filter(Boolean))),
+    aliases: Array.from(new Set([stripCjk(bw.baseNameEn), stripCjk(nameEn), stripCjk(localizedRu)].filter(Boolean))),
     shipClass: bw.shipClass,
     factionId: bw.factionId,
     blueprintPool: poolRu,
@@ -768,7 +1010,7 @@ for (const [title, bw] of Object.entries(bwikiNormalized)) {
         ? 'Временный чертёж (TE) — доступен только внутри ограниченных соглашений/сезонов. Русская локализация требует подтверждения.'
         : bw.pool === 'beta' || bw.pool === 'civilian'
           ? 'Архивный / бета / гражданский корабль (6★ на BWIKI). Отделён от стандартного пула чертежей.'
-          : 'Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Официальное русское название требует проверки в клиенте игры.',
+          : 'Базовые характеристики импортированы из актуального каталога BWIKI (2026-12-26). Русское название предварительно локализовано и требует сверки в клиенте игры.',
     tpPriority: [],
     pros: [],
     cons: [],

@@ -13,6 +13,30 @@
     "reason": "Empty hull placeholder/redirect"
   },
   {
+    "type": "fandom_copy_paste_hp",
+    "source": "fandom",
+    "slug": "indefatigable",
+    "detail": "Fandom infobox lists 185,720 HP (actually Shield of Plutus HP); BWIKI, NamuWiki, and Fandom /wiki/Battlecruiser summary agree on 136,510 HP."
+  },
+  {
+    "type": "fandom_version_mixup_hp",
+    "source": "fandom",
+    "slug": "warspite",
+    "detail": "Fandom infobox puts Modified Version HP (277,200) onto Base Warspite (270 armor, 45 CP, 5% eRes, 220 cruise). BWIKI confirms Base = 284,970 HP and Modified = 277,200 HP."
+  },
+  {
+    "type": "fandom_merged_infobox_outdated_hp",
+    "source": "fandom",
+    "slug": "xt20-support",
+    "detail": "Fandom merges 3 XT-20 variants and lists outdated 51,120 HP; BWIKI confirms 57,510 HP and 14 CP for Support (Variant C)."
+  },
+  {
+    "type": "seed_variant_cross_contamination",
+    "source": "seed",
+    "slug": "jaeger-antiship",
+    "detail": "Original seed mixed Variant A (Heavy Aircraft, 20 CP) role/name with Variant B (Heavy Cannon, 18 CP, 11,700 AS, 535 AA, 1,803 siege) stats."
+  },
+  {
     "type": "buff_multiplier_signature",
     "slug": "taurus-assault",
     "field": "hp",

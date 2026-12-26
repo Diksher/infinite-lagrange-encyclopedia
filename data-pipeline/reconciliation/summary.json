@@ -33,11 +33,10 @@
     "battleship": 2
   },
   "byConfidence": {
-    "medium_prefer_newer": 175,
-    "conflict": 6,
-    "high": 11,
+    "medium_prefer_newer": 178,
+    "high": 14,
     "single_source": 50
   },
   "conflictsLogged": 244,
-  "anomaliesDetected": 13
+  "anomaliesDetected": 17
 }

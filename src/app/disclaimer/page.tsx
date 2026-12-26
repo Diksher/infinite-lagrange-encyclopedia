@@ -20,7 +20,20 @@ export default function DisclaimerPage() {
         <p>
           <strong>Lagrange Base</strong> — независимый некоммерческий фанатский проект. Сайт не
           аффилирован с NetEase Games / Exptional Global, не выдаёт себя за официальный ресурс и не
-          копирует целиком статьи или защищённые изображения из сторонних источников.
+          копирует целиком статьи из сторонних источников.
+        </p>
+        <p>
+          Изображения 3D-моделей кораблей (72 из 74 записей) подгружаются напрямую с открытой{' '}
+          <a
+            href="https://infinite-lagrange.fandom.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sky-300 hover:underline"
+          >
+            Infinite Lagrange Wiki (Fandom)
+          </a>{' '}
+          с указанием ссылки на источник на каждой карточке корабля. Права на игровые модели и
+          дизайн принадлежат NetEase Games / Exptional Global.
         </p>
         <p>
           Все числовые характеристики снабжаются ссылкой на источник, датой проверки и одним из 4

@@ -1,18 +1,19 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
-import { Filter, GitCompare, Search } from 'lucide-react';
+import { Filter, GitCompare, Search, Sparkles } from 'lucide-react';
 import type { ShipClass, ShipRecord, VerificationStatus } from '@/lib/schema';
-import { CLASS_META } from '@/lib/site';
+import { CLASS_META, FACTION_LABELS } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
-import { ShipSilhouette } from './ShipSilhouette';
+import { ShipVisual } from './ShipVisual';
 
 const ROW_LABELS: Record<string, string> = {
   front: 'Передний',
   mid: 'Средний',
   back: 'Задний',
-  utility: 'Тыл / утилити',
+  utility: 'Тыл / добыча',
 };
 
 const TIER_STYLES: Record<string, string> = {
@@ -29,20 +30,30 @@ export function ShipCatalogClient({
   ships: ShipRecord[];
   initialClass?: ShipClass;
 }) {
+  const searchParams = useSearchParams();
   const [query, setQuery] = useState('');
   const [classFilter, setClassFilter] = useState<string>(initialClass ?? 'all');
   const [tierFilter, setTierFilter] = useState<string>('all');
   const [statusFilter, setStatusFilter] = useState<VerificationStatus | 'all'>('all');
+  const [starterOnly, setStarterOnly] = useState(false);
   const [sortBy, setSortBy] = useState<'tier' | 'cp' | 'hp' | 'name'>('tier');
+
+  useEffect(() => {
+    if (searchParams.get('starter') === '1') setStarterOnly(true);
+  }, [searchParams]);
+
+  const starterCount = useMemo(() => ships.filter((s) => s.starterGuaranteed).length, [ships]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = ships.filter((s) => {
+      if (starterOnly && !s.starterGuaranteed) return false;
       if (classFilter !== 'all' && s.shipClass !== classFilter) return false;
       if (tierFilter !== 'all' && s.f2pRating !== tierFilter) return false;
       if (statusFilter !== 'all' && s.meta.status !== statusFilter) return false;
       if (q) {
-        const hay = `${s.nameRu} ${s.nameEn} ${s.role} ${s.factionId} ${s.aliases.join(' ')}`.toLowerCase();
+        const factionRu = FACTION_LABELS[s.factionId] ?? s.factionId;
+        const hay = `${s.nameRu} ${s.nameEn} ${s.role} ${s.factionId} ${factionRu} ${s.aliases.join(' ')}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -55,7 +66,7 @@ export function ShipCatalogClient({
       if (sortBy === 'hp') return (b.hp ?? -1) - (a.hp ?? -1);
       return a.nameRu.localeCompare(b.nameRu, 'ru');
     });
-  }, [ships, query, classFilter, tierFilter, statusFilter, sortBy]);
+  }, [ships, query, classFilter, tierFilter, statusFilter, starterOnly, sortBy]);
 
   return (
     <div className="space-y-5">
@@ -67,11 +78,25 @@ export function ShipCatalogClient({
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Фильтр по названию RU/EN, роли, фракции (напр. Taurus, ST59, noma)..."
+              placeholder="Поиск по названию, роли или компании (напр. Taurus, ST59, НОМА)..."
               className="w-full rounded-lg border border-slate-700 bg-slate-950/80 py-2 pl-9 pr-3 text-sm text-white placeholder-slate-500 outline-none focus:border-sky-400"
             />
           </div>
           <div className="flex flex-wrap items-center gap-2">
+            {starterCount > 0 && (
+              <button
+                type="button"
+                onClick={() => setStarterOnly((v) => !v)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition ${
+                  starterOnly
+                    ? 'border-cyan-400 bg-cyan-500/20 text-cyan-200'
+                    : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-cyan-400/50'
+                }`}
+              >
+                <Sparkles className="h-3.5 w-3.5" />
+                Только стартовые ({starterCount})
+              </button>
+            )}
             {!initialClass && (
               <select
                 value={classFilter}
@@ -92,7 +117,7 @@ export function ShipCatalogClient({
               className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 outline-none focus:border-sky-400"
             >
               <option value="all">Любой F2P тир</option>
-              <option value="S">Тир S</option>
+              <option value="S">Тир S (лучшие)</option>
               <option value="A">Тир A</option>
               <option value="B">Тир B</option>
               <option value="C">Тир C</option>
@@ -120,10 +145,11 @@ export function ShipCatalogClient({
             </select>
           </div>
         </div>
-        <div className="flex items-center justify-between text-xs text-slate-400">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
           <span className="inline-flex items-center gap-1.5">
             <Filter className="h-3.5 w-3.5 text-sky-400" />
             Показано: <strong className="text-white">{filtered.length}</strong> из {ships.length}
+            {starterOnly && <span className="text-cyan-300"> · фильтр: гарантированные стартовые</span>}
           </span>
           <Link href="/tools/compare/" className="inline-flex items-center gap-1 text-sky-400 hover:underline">
             <GitCompare className="h-3.5 w-3.5" />
@@ -149,21 +175,30 @@ export function ShipCatalogClient({
                 <div className="mb-2 flex items-start justify-between gap-2">
                   <div className="min-w-0">
                     <div className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
-                      {CLASS_META[s.shipClass]?.labelRu ?? s.shipClass} · {s.factionId}
+                      {CLASS_META[s.shipClass]?.labelRu ?? s.shipClass} · {FACTION_LABELS[s.factionId] ?? s.factionId}
                     </div>
                     <h3 className="truncate text-base font-semibold text-white group-hover:text-sky-300">
                       {s.nameRu}
                     </h3>
                     <div className="truncate font-mono text-[11px] text-slate-400">{s.nameEn}</div>
                   </div>
-                  <span
-                    className={`shrink-0 rounded border px-2 py-0.5 font-mono text-xs font-bold ${TIER_STYLES[s.f2pRating] ?? TIER_STYLES.B}`}
-                  >
-                    {s.f2pRating}
-                  </span>
+                  <div className="flex shrink-0 flex-col items-end gap-1">
+                    <span
+                      className={`rounded border px-2 py-0.5 font-mono text-xs font-bold ${TIER_STYLES[s.f2pRating] ?? TIER_STYLES.B}`}
+                    >
+                      {s.f2pRating}
+                    </span>
+                    {s.starterGuaranteed && (
+                      <span className="rounded bg-cyan-500/15 px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase text-cyan-300">
+                        Старт
+                      </span>
+                    )}
+                  </div>
                 </div>
 
-                <ShipSilhouette shipClass={s.shipClass} className="my-2 h-10 w-full opacity-90" />
+                <div className="my-2.5">
+                  <ShipVisual imageUrl={s.imageUrl} alt={`${s.nameRu} (${s.nameEn})`} shipClass={s.shipClass} size="card" />
+                </div>
 
                 <p className="text-xs text-slate-300">{s.role}</p>
 

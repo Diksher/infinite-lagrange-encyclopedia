@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Wrench } from 'lucide-react';
 import { FLEET_BUILDS, SHIPS } from '@/data';
+import { FLEET_CATEGORY_LABELS } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { StatusBadge } from '@/components/StatusBadge';
 
@@ -48,7 +49,7 @@ export default function FleetPage() {
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded bg-sky-500/15 px-2 py-0.5 font-mono text-[11px] uppercase text-sky-300">
-                      {b.category}
+                      {FLEET_CATEGORY_LABELS[b.category] ?? b.category}
                     </span>
                     <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-amber-300">
                       {totalCp} / {b.cpCap} CP
@@ -77,17 +78,28 @@ export default function FleetPage() {
                     <Link
                       key={sl.shipId}
                       href={ship ? `/ships/${ship.slug}/` : '/ships/'}
-                      className="rounded-lg border border-slate-800 bg-slate-950/60 p-3 hover:border-sky-400/40"
+                      className="flex items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
                     >
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-xs font-semibold text-white">
-                          {sl.qty}× {ship?.nameRu ?? sl.shipId}
-                        </span>
-                        <span className="font-mono text-[11px] text-amber-300">
-                          {ship?.cp ? `${ship.cp * sl.qty} CP` : 'Н/Д'}
-                        </span>
+                      {ship?.imageUrl && (
+                        <img
+                          src={ship.imageUrl}
+                          alt=""
+                          loading="lazy"
+                          referrerPolicy="no-referrer"
+                          className="h-10 w-16 shrink-0 rounded border border-slate-800 bg-[#060a10] object-contain"
+                        />
+                      )}
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="truncate text-xs font-semibold text-white">
+                            {sl.qty}× {ship?.nameRu ?? sl.shipId}
+                          </span>
+                          <span className="shrink-0 font-mono text-[11px] text-amber-300">
+                            {ship?.cp ? `${ship.cp * sl.qty} CP` : 'Н/Д'}
+                          </span>
+                        </div>
+                        {sl.roleNote && <div className="mt-0.5 truncate text-[11px] text-slate-400">{sl.roleNote}</div>}
                       </div>
-                      {sl.roleNote && <div className="mt-1 text-[11px] text-slate-400">{sl.roleNote}</div>}
                     </Link>
                   );
                 })}

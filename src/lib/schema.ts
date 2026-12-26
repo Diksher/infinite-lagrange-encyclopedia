@@ -85,6 +85,8 @@ export interface ShipRecord {
   tpPriority: string[];
   pros: string[];
   cons: string[];
+  imageUrl?: string;
+  imageSourceUrl?: string;
   meta: EntityMeta;
 }
 

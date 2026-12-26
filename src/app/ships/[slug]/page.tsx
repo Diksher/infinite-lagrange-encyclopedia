@@ -3,10 +3,10 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight, Check, GitCompare, Wrench, X } from 'lucide-react';
 import { FLEET_BUILDS, MODULES, PATCH_UPDATES, SHIPS, getFactionById, getShipBySlug } from '@/data';
-import { CLASS_META, SITE_URL } from '@/lib/site';
+import { CLASS_META, FACTION_LABELS, SITE_URL } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EntityMetaPanel, StatusBadge } from '@/components/StatusBadge';
-import { ShipSilhouette } from '@/components/ShipSilhouette';
+import { ShipVisual } from '@/components/ShipVisual';
 
 const ROW_LABEL: Record<string, string> = {
   front: 'Передний ряд',
@@ -31,6 +31,7 @@ export async function generateMetadata({
     title: `${ship.nameRu} (${ship.nameEn}) — характеристики, роль, сборки`,
     description: `${ship.nameRu} (${ship.nameEn}) в Infinite Lagrange: класс ${CLASS_META[ship.shipClass]?.labelRu}, CP ${ship.cp ?? 'Н/Д'}, роль «${ship.role}», плюсы/минусы и статус достоверности.`,
     alternates: { canonical: `/ships/${ship.slug}/` },
+    ...(ship.imageUrl ? { openGraph: { images: [{ url: ship.imageUrl, alt: ship.nameRu }] } } : {}),
   };
 }
 
@@ -45,6 +46,7 @@ export default async function ShipDetailPage({
 
   const classInfo = CLASS_META[ship.shipClass];
   const faction = getFactionById(ship.factionId);
+  const factionLabel = faction?.nameRu ?? FACTION_LABELS[ship.factionId] ?? ship.factionId;
   const relatedBuilds = FLEET_BUILDS.filter((b) =>
     b.entries.some((e) => e.shipId === ship.id || e.shipId === ship.slug),
   );
@@ -60,6 +62,7 @@ export default async function ShipDetailPage({
     dateModified: ship.meta.lastVerifiedAt,
     inLanguage: 'ru',
     url: `${SITE_URL}/ships/${ship.slug}/`,
+    ...(ship.imageUrl ? { image: ship.imageUrl } : {}),
   };
 
   return (
@@ -86,11 +89,16 @@ export default async function ShipDetailPage({
                 {classInfo.labelRu}
               </span>
               <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-slate-300">
-                {faction?.nameRu ?? ship.factionId}
+                {factionLabel}
               </span>
               <span className="rounded border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
                 F2P {ship.f2pRating}
               </span>
+              {ship.starterGuaranteed && (
+                <span className="rounded border border-cyan-400/40 bg-cyan-500/15 px-2 py-0.5 font-mono text-[11px] font-semibold text-cyan-200">
+                  Стартовый корабль
+                </span>
+              )}
               <StatusBadge status={ship.meta.status} />
             </div>
             <h1 className="text-2xl font-bold text-white sm:text-4xl">{ship.nameRu}</h1>
@@ -116,11 +124,14 @@ export default async function ShipDetailPage({
             </div>
           </div>
 
-          <div className="w-full max-w-xs shrink-0 rounded-xl border border-slate-800 bg-slate-950/70 p-4">
-            <ShipSilhouette shipClass={ship.shipClass} className="h-20 w-full" />
-            <div className="mt-3 text-center text-xs text-slate-400">
-              Схематичный силуэт класса ({classInfo.labelRu})
-            </div>
+          <div className="w-full max-w-sm shrink-0 rounded-xl border border-slate-800 bg-slate-950/70 p-3">
+            <ShipVisual
+              imageUrl={ship.imageUrl}
+              imageSourceUrl={ship.imageSourceUrl}
+              alt={`${ship.nameRu} (${ship.nameEn})`}
+              shipClass={ship.shipClass}
+              size="detail"
+            />
           </div>
         </div>
       </section>
@@ -280,10 +291,11 @@ export default async function ShipDetailPage({
           <h2 className="text-lg font-bold text-white">Другие {classInfo.pluralRu.toLowerCase()}</h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {peerShips.map((p) => (
-              <Link key={p.slug} href={`/ships/${p.slug}/`} className="portal-card rounded-xl p-4">
-                <div className="text-sm font-semibold text-white">{p.nameRu}</div>
+              <Link key={p.slug} href={`/ships/${p.slug}/`} className="portal-card group rounded-xl p-3">
+                <ShipVisual imageUrl={p.imageUrl} alt={p.nameRu} shipClass={p.shipClass} size="card" />
+                <div className="mt-2 text-sm font-semibold text-white group-hover:text-sky-300">{p.nameRu}</div>
                 <div className="mt-0.5 font-mono text-[11px] text-slate-400">
-                  {p.nameEn} · CP: {p.cp ?? 'Н/Д'}
+                  CP: {p.cp ?? 'Н/Д'} · F2P {p.f2pRating}
                 </div>
               </Link>
             ))}

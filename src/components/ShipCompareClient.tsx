@@ -5,12 +5,13 @@ import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { X } from 'lucide-react';
 import type { ShipRecord } from '@/lib/schema';
-import { CLASS_META } from '@/lib/site';
+import { CLASS_META, FACTION_LABELS } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
+import { ShipVisual } from './ShipVisual';
 
 export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
   const searchParams = useSearchParams();
-  const [selected, setSelected] = useState<string[]>(['taurus-pulse', 'ruby-ion', 'mare-imbrium-pulse']);
+  const [selected, setSelected] = useState<string[]>(['taurus-pulse', 'ruby-ion', 'fg300-armored']);
 
   const map = useMemo(() => new Map(ships.map((s) => [s.slug, s])), [ships]);
 
@@ -39,8 +40,9 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
     higherBetter?: boolean;
   }> = [
     { label: 'Класс', getVal: (s) => CLASS_META[s.shipClass]?.labelRu ?? s.shipClass },
-    { label: 'Фракция', getVal: (s) => s.factionId },
+    { label: 'Компания / фракция', getVal: (s) => FACTION_LABELS[s.factionId] ?? s.factionId },
     { label: 'F2P рейтинг', getVal: (s) => s.f2pRating },
+    { label: 'Стартовый корабль', getVal: (s) => (s.starterGuaranteed ? 'Да' : 'Нет') },
     { label: 'CP (актуальный)', getVal: (s) => s.cp, higherBetter: false },
     { label: 'Прочность (HP)', getVal: (s) => s.hp, higherBetter: true },
     { label: 'Броня (физ.)', getVal: (s) => s.armor, higherBetter: true },
@@ -101,11 +103,12 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
             <tr className="border-b border-slate-800 bg-slate-950/70">
               <th className="w-48 p-3.5 font-mono text-[11px] uppercase text-slate-400">Параметр</th>
               {items.map((s) => (
-                <th key={s.slug} className="p-3.5">
-                  <Link href={`/ships/${s.slug}/`} className="block text-sm font-bold text-white hover:text-sky-300">
+                <th key={s.slug} className="w-56 p-3.5 align-top">
+                  <ShipVisual imageUrl={s.imageUrl} alt={s.nameRu} shipClass={s.shipClass} size="card" />
+                  <Link href={`/ships/${s.slug}/`} className="mt-2 block text-sm font-bold text-white hover:text-sky-300">
                     {s.nameRu}
                   </Link>
-                  <div className="mt-1 font-mono text-[10px] font-normal text-slate-400">{s.nameEn}</div>
+                  <div className="mt-0.5 font-mono text-[10px] font-normal text-slate-400">{s.nameEn}</div>
                   <div className="mt-1.5">
                     <StatusBadge status={s.meta.status} compact />
                   </div>

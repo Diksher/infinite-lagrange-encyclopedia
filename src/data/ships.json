@@ -52,7 +52,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/0/07/FG300VarB.png/revision/latest/scale-to-width-down/640?cb=20210804192747",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300_-_Armored_Frigate"
   },
   {
     "id": "fg300-recon",
@@ -104,7 +106,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/2/27/FG300VarC.png/revision/latest/scale-to-width-down/640?cb=20210805124619",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300_-_Recon_Frigate"
   },
   {
     "id": "fg300-multirole",
@@ -156,7 +160,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ab/FG300VarA.png/revision/latest/scale-to-width-down/640?cb=20210804151632",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300"
   },
   {
     "id": "ac721-logistics",
@@ -209,7 +215,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/71/AC721VarA.png/revision/latest/scale-to-width-down/640?cb=20210907144358",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/AC721_-_Heavy_Logistics_Destroyer"
   },
   {
     "id": "ac721-aircraft",
@@ -263,7 +271,9 @@
         "fandom-wiki",
         "seesaa-jp"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/71/AC721VarA.png/revision/latest/scale-to-width-down/640?cb=20210907144358",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/AC721"
   },
   {
     "id": "cas066-generic",
@@ -317,7 +327,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/3/3d/CAS066VarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/CAS066_-_Generic_Cruiser"
   },
   {
     "id": "kccpv2-integrated",
@@ -369,7 +381,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c4/KCCPV2.0VarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0_-_Light_Attack_Cruiser"
   },
   {
     "id": "st59-defensive",
@@ -424,7 +438,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/8/8f/ST59Holographic.png/revision/latest/scale-to-width-down/640?cb=20220221190940",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/ST59_-_Defensive_Battlecruiser"
   },
   {
     "id": "spear-uranus",
@@ -477,7 +493,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/4/4d/Sou_plain.png/revision/latest/scale-to-width-down/640?cb=20210910164803",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Spear_of_Uranus_-_Heavy_Battlecruiser"
   },
   {
     "id": "constantine-great",
@@ -529,7 +547,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/e/e0/ConstantinetheGreatHolographic.png/revision/latest/scale-to-width-down/640?cb=20220418212501",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Constantine_the_Great_-_Multi-Role_Battlecruiser"
   },
   {
     "id": "eternal-storm",
@@ -581,7 +601,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/71/EternalStormHolographic.png/revision/latest/scale-to-width-down/640?cb=20211119201625",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Eternal_Storm_-_Attack_Battlecruiser"
   },
   {
     "id": "thunderbolt-star",
@@ -633,7 +655,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/a4/Thunderbolt.jpg/revision/latest/scale-to-width-down/640?cb=20240922084610",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Thunderbolt_Star_-_Multirole_Arsenal_Ship"
   },
   {
     "id": "cv3000-carrier",
@@ -685,7 +709,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/0/0e/CV3000.AC-100.png/revision/latest?cb=20221209163409",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/CV3000_-_High-Speed_Carrier"
   },
   {
     "id": "marshal-crux",
@@ -736,7 +762,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/6/6c/MarshalCruxHolographic.jpg/revision/latest/scale-to-width-down/640?cb=20220207170315",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Marshal_Crux_-_Carrier"
   },
   {
     "id": "solar-whale",
@@ -787,7 +815,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/4/45/SolarWhaleHologram.jpg/revision/latest/scale-to-width-down/640?cb=20230122221356",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Solar_Whale_-_Armed_Tactical_Carrier"
   },
   {
     "id": "x8-utility",
@@ -839,7 +869,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/9d/X8Holographic.png/revision/latest/scale-to-width-down/640?cb=20220321191552",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/X8_-_Small_Utility_Ship"
   },
   {
     "id": "x10-utility",
@@ -890,7 +922,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/a3/X10Holographic.png/revision/latest/scale-to-width-down/640?cb=20220321192019",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/X10_-_Medium_Utility_Ship"
   },
   {
     "id": "x20-utility",
@@ -942,7 +976,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c1/X20Holographic.png/revision/latest/scale-to-width-down/640?cb=20220321192240",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/X20_-_Large_Utility_Ship"
   },
   {
     "id": "noma-m470-support",
@@ -994,7 +1030,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/6/66/NOMAM470VarA.png/revision/latest/scale-to-width-down/640?cb=20210809130013",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/NOMA_M470"
   },
   {
     "id": "reliat-stealth",
@@ -1046,7 +1084,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/e/e8/ReliatVarA.png/revision/latest/scale-to-width-down/640?cb=20210820032532",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Reliat"
   },
   {
     "id": "ruby-railgun",
@@ -1098,7 +1138,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/96/RubyVarA.png/revision/latest/scale-to-width-down/640?cb=20210818132018",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby"
   },
   {
     "id": "eris-heavy-cannon",
@@ -1150,7 +1192,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/4/43/ErisIVarA.png/revision/latest/scale-to-width-down/640?cb=20210907144556",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Eris_I"
   },
   {
     "id": "tundra-aircraft",
@@ -1201,7 +1245,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/8/87/TundraVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232100",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra"
   },
   {
     "id": "tundra-support",
@@ -1253,7 +1299,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/8/87/TundraVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232100",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra"
   },
   {
     "id": "winged-hussar-aa",
@@ -1305,7 +1353,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ae/WingedHussarVarA.png/revision/latest/scale-to-width-down/640?cb=20210907145123",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar"
   },
   {
     "id": "ceres-support",
@@ -1357,7 +1407,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/72/Ceres_air_plain.png/revision/latest/scale-to-width-down/640?cb=20210908164046",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ceres"
   },
   {
     "id": "quaoar-railgun",
@@ -1409,7 +1461,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/d/dc/QuaoarVarAHolographic.jpg/revision/latest/scale-to-width-down/640?cb=20220118193707",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Quaoar"
   },
   {
     "id": "aldabra-heavy-cannon",
@@ -1460,7 +1514,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/e/e2/AldabraVarA.png/revision/latest/scale-to-width-down/640?cb=20220207213310",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Aldabra"
   },
   {
     "id": "eternal-heavens-carrier",
@@ -1511,7 +1567,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/0/08/EternalHeavens.jpg/revision/latest/scale-to-width-down/640?cb=20240228205848",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Eternal_Heavens_-_UAV_Carrier"
   },
   {
     "id": "callisto-torpedo",
@@ -1564,7 +1622,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/5/52/CallistoVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232103",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto"
   },
   {
     "id": "callisto-antiship",
@@ -1616,7 +1676,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/5/52/CallistoVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232103",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto"
   },
   {
     "id": "chimera-heavy",
@@ -1668,7 +1730,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/ce/ChimeraVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera"
   },
   {
     "id": "chimera-defensive",
@@ -1719,7 +1783,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/ce/ChimeraVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera"
   },
   {
     "id": "io-ion",
@@ -1771,7 +1837,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ad/IoVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20220208144045",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Io"
   },
   {
     "id": "io-siege",
@@ -1822,7 +1890,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ad/IoVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20220208144045",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Io"
   },
   {
     "id": "light-cone-aa",
@@ -1873,7 +1943,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/0/07/LightConeVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20220208161246",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Light_Cone"
   },
   {
     "id": "conamara-plasma",
@@ -1925,7 +1997,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/e/e7/ConamaraChaosVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20211202175119",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Conamara_Chaos"
   },
   {
     "id": "ranger-ion",
@@ -1976,7 +2050,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ad/RangerAHologram.jpg/revision/latest/scale-to-width-down/640?cb=20240607145909",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ranger"
   },
   {
     "id": "vitas-b010",
@@ -2028,7 +2104,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/7f/Vitas-B010VarA.jpg/revision/latest/scale-to-width-down/640?cb=20211004192715",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Vitas-B010VarA.jpg"
   },
   {
     "id": "vitas-a021",
@@ -2080,7 +2158,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/77/Fighter_vitas-a021.png/revision/latest?cb=20210626101520",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Fighter_vitas-a021.png"
   },
   {
     "id": "mistral",
@@ -2132,7 +2212,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/96/MistralHolographic.jpg/revision/latest/scale-to-width-down/640?cb=20211117171615",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Mistral_-_Combat_Attacker"
   },
   {
     "id": "spore-a404",
@@ -2183,7 +2265,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/5/5f/SporeA404VarA.png/revision/latest/scale-to-width-down/640?cb=20211004190012",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Spore_A404_-_Light_Fighter"
   },
   {
     "id": "sandrake",
@@ -2235,7 +2319,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/cb/SandrakeVarA.png/revision/latest/scale-to-width-down/640?cb=20211004185834",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Sandrake_-_Atmospheric_Interceptor"
   },
   {
     "id": "strix-a100",
@@ -2286,7 +2372,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/d/df/StrixA100VarA.png/revision/latest/scale-to-width-down/640?cb=20210907145018",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Strix_A100_-_Joint_Attacker"
   },
   {
     "id": "b192-newland",
@@ -2336,7 +2424,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ab/B192NewlandVarA.png/revision/latest/scale-to-width-down/640?cb=20211004190641",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/B192_Newland_-_Heavy_Attacker"
   },
   {
     "id": "janbiya-aer410",
@@ -2386,7 +2476,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/0/01/JanbiyaAer410VarA.png/revision/latest/scale-to-width-down/640?cb=20210907144925",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Janbiya_Aer410_-_Assault_Attacker"
   },
   {
     "id": "bullfrog",
@@ -2436,7 +2528,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/b/b7/BullfrogVarA.png/revision/latest/scale-to-width-down/640?cb=20211004185613",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Bullfrog_-_Dual-Purpose_Bomber"
   },
   {
     "id": "stingray",
@@ -2487,7 +2581,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/5/50/StingrayVarA.png/revision/latest/scale-to-width-down/640?cb=20211004191720",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Stingray_-_Torpedo_Bomber"
   },
   {
     "id": "cellular-defender",
@@ -2539,7 +2635,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/1/15/CellularDefenderVarA.png/revision/latest/scale-to-width-down/640?cb=20211004200124",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Cellular_Defender"
   },
   {
     "id": "cv-t800",
@@ -2590,7 +2688,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/8/8b/CVT800VarAHolographic.jpg/revision/latest/scale-to-width-down/640?cb=20211114184936",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:CVT800VarAHolographic.jpg"
   },
   {
     "id": "nebula-chaser-pulse",
@@ -2641,7 +2741,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c4/NebulaChaserVarA.png/revision/latest/scale-to-width-down/640?cb=20210907144953",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser"
   },
   {
     "id": "nebula-chaser-ballistic",
@@ -2691,7 +2793,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c4/NebulaChaserVarA.png/revision/latest/scale-to-width-down/640?cb=20210907144953",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser"
   },
   {
     "id": "void-elfin",
@@ -2741,7 +2845,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/2/2e/VoidElfinVarA.png/revision/latest/scale-to-width-down/640?cb=20211004201038",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Void_Elfin"
   },
   {
     "id": "s-levy9",
@@ -2792,7 +2898,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/2/28/S-Levy_9.jpg/revision/latest?cb=20250115190043",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:S-Levy_9.jpg"
   },
   {
     "id": "silent-assassin",
@@ -2842,7 +2950,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/b/b1/SilentAssassinVarA.png/revision/latest/scale-to-width-down/640?cb=20211004200934",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Silent_Assassin"
   },
   {
     "id": "shadow-of-the-somme",
@@ -2894,7 +3004,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/6/6e/Shadow-of-The-Somme-temp-img.png/revision/latest?cb=20260116162430",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Shadow-of-The-Somme-temp-img.png"
   },
   {
     "id": "constantine-the-great",
@@ -2946,7 +3058,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/e/e0/ConstantinetheGreatHolographic.png/revision/latest/scale-to-width-down/640?cb=20220418212501",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Constantine_the_Great_-_Multi-Role_Battlecruiser"
   },
   {
     "id": "spear-of-uranus",
@@ -2998,7 +3112,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/4/4d/Sou_plain.png/revision/latest/scale-to-width-down/640?cb=20210910164803",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Spear_of_Uranus_-_Heavy_Battlecruiser"
   },
   {
     "id": "shield-of-plutus",
@@ -3049,7 +3165,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/a5/Shield_of_Plutus.jpg/revision/latest?cb=20250122093746",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Shield_of_Plutus.jpg"
   },
   {
     "id": "antontas-swordbearer",
@@ -3100,7 +3218,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/e/e8/Swordbearer.png/revision/latest/scale-to-width-down/640?cb=20251009090442",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Swordbearer.png"
   },
   {
     "id": "indefatigable",
@@ -3203,7 +3323,9 @@
         "fandom-wiki",
         "seesaa-jp"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/96/RubyVarA.png/revision/latest/scale-to-width-down/640?cb=20210818132018",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby"
   },
   {
     "id": "ruby-defensive",
@@ -3253,7 +3375,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/96/RubyVarA.png/revision/latest/scale-to-width-down/640?cb=20210818132018",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby"
   },
   {
     "id": "taurus-pulse",
@@ -3329,7 +3453,9 @@
           "resolved": true
         }
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/3/34/Destroyer_taurus.png/revision/latest?cb=20210625191229",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer"
   },
   {
     "id": "taurus-assault",
@@ -3405,7 +3531,9 @@
           "resolved": true
         }
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/3/34/Destroyer_taurus.png/revision/latest?cb=20210625191229",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus"
   },
   {
     "id": "guardian-support",
@@ -3456,7 +3584,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/6/6b/GuardianVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20211207161312",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian_-_Support_Destroyer"
   },
   {
     "id": "guardian-dual",
@@ -3508,7 +3638,9 @@
         "fandom-wiki",
         "seesaa-jp"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/6/6b/GuardianVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20211207161312",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian"
   },
   {
     "id": "jaeger-antiship",
@@ -3570,7 +3702,9 @@
           "resolved": false
         }
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/3/30/JaegerVarAHolographic.jpg/revision/latest/scale-to-width-down/640?cb=20211202190716",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Jaeger_-_Heavy_Aircraft_Cruiser"
   },
   {
     "id": "predator-aa",
@@ -3620,7 +3754,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/0/01/PredatorVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Predator"
   },
   {
     "id": "kccpv2-railgun",
@@ -3670,7 +3806,9 @@
       "sourceIds": [
         "fandom-wiki"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c4/KCCPV2.0VarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0_-_Light_Attack_Cruiser"
   },
   {
     "id": "xt20-support",
@@ -3790,7 +3928,9 @@
         "fandom-angulum",
         "seesaa-jp"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/cc/FSV830.Holographic.jpg/revision/latest/scale-to-width-down/640?cb=20220622160120",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FSV830_-_Fast_Combat_Support_Ship"
   },
   {
     "id": "ediacaran",
@@ -3847,7 +3987,9 @@
         "fandom-aux",
         "fandom-angulum"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/3/34/Image.png/revision/latest/scale-to-width-down/640?cb=20240131025253",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ediacaran_-_Heavy_Firepower_Auxiliary_Ship"
   },
   {
     "id": "warspite",
@@ -3904,6 +4046,8 @@
         "fandom-warspite",
         "fandom-angulum"
       ]
-    }
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/d/d8/WarspiteAssaultBattleship.jpg/revision/latest/scale-to-width-down/640?cb=20250207180417",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Warspite"
   }
 ]

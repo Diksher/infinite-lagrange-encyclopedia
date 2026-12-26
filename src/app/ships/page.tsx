@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SHIPS } from '@/data';
@@ -8,7 +9,7 @@ import { ShipCatalogClient } from '@/components/ShipCatalogClient';
 export const metadata: Metadata = {
   title: 'Каталог кораблей Infinite Lagrange (74 записи)',
   description:
-    'Полный русскоязычный каталог кораблей Infinite Lagrange: истребители, корветы, фрегаты, эсминцы, крейсеры, линейные крейсеры, линкор Warspite, авианосцы и вспомогательные суда.',
+    'Полный русскоязычный каталог кораблей Infinite Lagrange с реальными изображениями моделей: истребители, корветы, фрегаты, эсминцы, крейсеры, линейные крейсеры, линкор Warspite, авианосцы и вспомогательные суда.',
   alternates: { canonical: '/ships/' },
 };
 
@@ -19,9 +20,9 @@ export default function ShipsPage() {
       <div>
         <h1 className="text-2xl font-bold text-white sm:text-3xl">Каталог кораблей</h1>
         <p className="mt-2 max-w-3xl text-sm text-slate-400">
-          {SHIPS.length} уникальных кораблей и модификаций со статусами достоверности, ссылками на
-          источники и актуальными значениями CP после ребаланса 25.06.2024. Отсутствующие
-          официальные значения помечены честно как «Н/Д».
+          {SHIPS.length} уникальных кораблей и модификаций с актуальными изображениями моделей из
+          Infinite Lagrange Wiki, статусами достоверности и CP после ребаланса 25.06.2024. Новичку
+          удобнее всего нажать фильтр «Только стартовые».
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
           {Object.entries(CLASS_META).map(([key, meta]) => (
@@ -36,7 +37,9 @@ export default function ShipsPage() {
         </div>
       </div>
 
-      <ShipCatalogClient ships={SHIPS} />
+      <Suspense fallback={<div className="portal-card rounded-xl p-8 text-sm text-slate-400">Загрузка каталога...</div>}>
+        <ShipCatalogClient ships={SHIPS} />
+      </Suspense>
     </div>
   );
 }

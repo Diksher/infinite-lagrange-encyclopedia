@@ -55,3 +55,14 @@
   .mobile-home-experience__copy small { color:#9eacbd; font-size:11px; line-height:1.35; }
   .mobile-home-experience__arrow { margin-left:auto; color:#7dd3fc; font-size:20px; }
 }
+
+/* Keep advanced ship filters compact on phones while preserving desktop layout */
+.ship-filter-details > summary::after { content: "＋"; float: right; }
+.ship-filter-details[open] > summary::after { content: "−"; }
+@media (min-width: 768px) {
+  .ship-filter-details > summary { display: none; }
+  .ship-filter-details > div { display: flex !important; }
+}
+@media (max-width: 767px) {
+  .ship-filter-details > div { padding-top: 2px; }
+}

@@ -3,6 +3,8 @@ import { SITE_URL } from '@/lib/site';
 import { CLASS_META } from '@/lib/site';
 import { GUIDES, MECHANICS, SHIPS } from '@/data';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date('2026-12-26');
   const staticPaths = [

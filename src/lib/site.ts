@@ -1,5 +1,7 @@
 import type { ModuleCategory, ShipClass, VerificationStatus } from './schema';
 
+export const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH || '').replace(/\/$/, '');
+
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') || 'https://lagrange-portal.ru';
 

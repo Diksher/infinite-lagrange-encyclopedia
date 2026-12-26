@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import type { MetadataRoute } from 'next';
-import { SITE_NAME, SITE_URL } from '@/lib/site';
+import { BASE_PATH, SITE_NAME, SITE_URL } from '@/lib/site';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 import Script from 'next/script';
 import { PortalHeader } from '@/components/PortalHeader';
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} — Энциклопедия и конструктор флота Infinite Lagrange`,
     description:
       'Проверяемая база кораблей, модулей, механик и готовых сборок Infinite Lagrange на русском языке.',
-    images: [{ url: '/hero-lagrange.jpg', width: 1280, height: 720, alt: 'Infinite Lagrange Portal' }],
+    images: [{ url: `${BASE_PATH}/hero-lagrange.jpg`, width: 1280, height: 720, alt: 'Infinite Lagrange Portal' }],
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,

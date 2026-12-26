@@ -12,7 +12,7 @@ import {
   Wrench,
 } from 'lucide-react';
 import { FACTIONS, GUIDES, MECHANICS, PATCH_UPDATES, SHIPS, getPortalStats } from '@/data';
-import { CLASS_META } from '@/lib/site';
+import { BASE_PATH, CLASS_META } from '@/lib/site';
 import { StatusBadge } from '@/components/StatusBadge';
 import { ShipSilhouette } from '@/components/ShipSilhouette';
 
@@ -27,7 +27,7 @@ export default function HomePage() {
       {/* Hero section */}
       <section className="relative overflow-hidden rounded-2xl border border-sky-400/20 bg-[#080f18]">
         <img
-          src="/hero-lagrange.jpg"
+          src={`${BASE_PATH}/hero-lagrange.jpg`}
           alt="Врата Лагранжа — Infinite Lagrange"
           className="absolute inset-0 h-full w-full object-cover opacity-35"
         />

@@ -4,8 +4,14 @@ import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { Check, Filter, GitCompare, Search, Sparkles, X } from 'lucide-react';
-import type { ShipClass, ShipRecord, VerificationStatus } from '@/lib/schema';
-import { CLASS_META, FACTION_LABELS, VARIANT_BADGE_STYLES } from '@/lib/site';
+import type { CatalogStatus, ShipClass, ShipPool, ShipRecord, VerificationStatus } from '@/lib/schema';
+import {
+  CATALOG_STATUS_LABELS,
+  CLASS_META,
+  FACTION_LABELS,
+  POOL_LABELS,
+  VARIANT_BADGE_STYLES,
+} from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
 import { ShipVisual } from './ShipVisual';
 
@@ -32,6 +38,8 @@ export function ShipCatalogClient({
 }) {
   const searchParams = useSearchParams();
   const [query, setQuery] = useState('');
+  const [catalogFilter, setCatalogFilter] = useState<CatalogStatus | 'all'>(initialClass ? 'all' : 'active');
+  const [poolFilter, setPoolFilter] = useState<ShipPool | 'all'>('all');
   const [classFilter, setClassFilter] = useState<string>(initialClass ?? 'all');
   const [tierFilter, setTierFilter] = useState<string>('all');
   const [variantFilter, setVariantFilter] = useState<string>('all');
@@ -41,10 +49,21 @@ export function ShipCatalogClient({
   const [hasFirepowerOnly, setHasFirepowerOnly] = useState(false);
   const [compareSlugs, setCompareSlugs] = useState<string[]>([]);
   const [sortBy, setSortBy] = useState<'tier' | 'cp' | 'hp' | 'hpPerCp' | 'warp' | 'antiShip' | 'name'>('tier');
+  const [showAll, setShowAll] = useState(false);
 
   useEffect(() => {
     if (searchParams.get('starter') === '1') setStarterOnly(true);
+    const cat = searchParams.get('catalog') as CatalogStatus | 'all' | null;
+    if (cat && ['active', 'temporary_te', 'beta_archived', 'npc', 'all'].includes(cat)) {
+      setCatalogFilter(cat);
+    }
   }, [searchParams]);
+
+  const catalogCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: ships.length, active: 0, temporary_te: 0, beta_archived: 0, npc: 0 };
+    for (const s of ships) counts[s.catalogStatus] = (counts[s.catalogStatus] ?? 0) + 1;
+    return counts;
+  }, [ships]);
 
   const starterCount = useMemo(() => ships.filter((s) => s.starterGuaranteed).length, [ships]);
   const hullCounts = useMemo(() => {
@@ -74,6 +93,8 @@ export function ShipCatalogClient({
 
   const hasActiveFilters =
     Boolean(query.trim()) ||
+    (!initialClass && catalogFilter !== 'active') ||
+    poolFilter !== 'all' ||
     (!initialClass && classFilter !== 'all') ||
     tierFilter !== 'all' ||
     variantFilter !== 'all' ||
@@ -84,6 +105,8 @@ export function ShipCatalogClient({
 
   const resetFilters = () => {
     setQuery('');
+    setCatalogFilter(initialClass ? 'all' : 'active');
+    setPoolFilter('all');
     setClassFilter(initialClass ?? 'all');
     setTierFilter('all');
     setVariantFilter('all');
@@ -96,6 +119,8 @@ export function ShipCatalogClient({
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = ships.filter((s) => {
+      if (catalogFilter !== 'all' && s.catalogStatus !== catalogFilter) return false;
+      if (poolFilter !== 'all' && s.pool !== poolFilter) return false;
       if (starterOnly && !s.starterGuaranteed) return false;
       if (multiVariantOnly && !(s.hullKey && (hullCounts.get(s.hullKey) ?? 0) >= 2)) return false;
       if (hasFirepowerOnly && s.antiShip == null && s.antiAir == null && s.siege == null) return false;
@@ -125,12 +150,33 @@ export function ShipCatalogClient({
       if (sortBy === 'antiShip') return (b.antiShip ?? -1) - (a.antiShip ?? -1);
       return a.nameRu.localeCompare(b.nameRu, 'ru');
     });
-  }, [ships, query, classFilter, tierFilter, variantFilter, statusFilter, starterOnly, multiVariantOnly, hasFirepowerOnly, hullCounts, sortBy]);
+  }, [ships, query, catalogFilter, poolFilter, classFilter, tierFilter, variantFilter, statusFilter, starterOnly, multiVariantOnly, hasFirepowerOnly, hullCounts, sortBy]);
+
+  const visibleShips = showAll || filtered.length <= 48 ? filtered : filtered.slice(0, 48);
 
   return (
     <div className="space-y-5">
       {/* Filter Toolbar */}
       <div className="portal-card space-y-3 rounded-xl p-4">
+        <div className="flex flex-wrap gap-2">
+          {(['active', 'temporary_te', 'beta_archived', 'npc', 'all'] as const).map((st) => (
+            <button
+              key={st}
+              type="button"
+              onClick={() => {
+                setCatalogFilter(st);
+                setShowAll(false);
+              }}
+              className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${
+                catalogFilter === st
+                  ? 'border-sky-400 bg-sky-500/20 text-sky-200'
+                  : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-sky-400/50'
+              }`}
+            >
+              {st === 'all' ? 'Все' : CATALOG_STATUS_LABELS[st]} ({catalogCounts[st] ?? 0})
+            </button>
+          ))}
+        </div>
         <div className="flex flex-col gap-3 md:flex-row">
           <div className="relative flex-1">
             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
@@ -195,6 +241,18 @@ export function ShipCatalogClient({
                 ))}
               </select>
             )}
+            <select
+              value={poolFilter}
+              onChange={(e) => setPoolFilter(e.target.value as ShipPool | 'all')}
+              className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 outline-none focus:border-sky-400"
+            >
+              <option value="all">Любой пул</option>
+              {Object.entries(POOL_LABELS).map(([k, lbl]) => (
+                <option key={k} value={k}>
+                  {lbl}
+                </option>
+              ))}
+            </select>
             <select
               value={tierFilter}
               onChange={(e) => setTierFilter(e.target.value)}
@@ -318,17 +376,18 @@ export function ShipCatalogClient({
           По выбранным фильтрам корабли не найдены.
         </div>
       ) : (
+        <>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((s) => (
+          {visibleShips.map((s) => (
             <Link
               key={s.slug}
               href={`/ships/${s.slug}/`}
-              className="portal-card group flex flex-col justify-between rounded-xl p-4"
+              className="portal-card group flex min-w-0 flex-col justify-between rounded-xl p-4"
             >
-              <div>
+              <div className="min-w-0">
                 <div className="mb-2 flex items-start justify-between gap-2">
                   <div className="min-w-0">
-                    <div className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                    <div className="truncate font-mono text-[10px] uppercase tracking-wider text-slate-400">
                       {CLASS_META[s.shipClass]?.labelRu ?? s.shipClass} · {FACTION_LABELS[s.factionId] ?? s.factionId}
                     </div>
                     <h3 className="truncate text-base font-semibold text-white group-hover:text-sky-300">
@@ -416,6 +475,18 @@ export function ShipCatalogClient({
             </Link>
           ))}
         </div>
+        {!showAll && filtered.length > 48 && (
+          <div className="flex justify-center pt-2">
+            <button
+              type="button"
+              onClick={() => setShowAll(true)}
+              className="rounded-lg border border-sky-400/50 bg-sky-500/15 px-5 py-2.5 text-sm font-semibold text-sky-200 transition hover:bg-sky-500/25"
+            >
+              Показать все {filtered.length} кораблей (ещё {filtered.length - 48})
+            </button>
+          </div>
+        )}
+        </>
       )}
     </div>
   );

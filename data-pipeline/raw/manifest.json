@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-12-26",
+  "sources": [
+    "bwiki",
+    "fandom",
+    "moegirlpedia",
+    "official-netease"
+  ],
+  "files": [
+    {
+      "file": "bwiki_ships_full.json",
+      "bytes": 2004818,
+      "sha256": "88355f0b29d14d9fcfab5527bc9e4aef982754de6af7249faa719fd8d52749a1"
+    },
+    {
+      "file": "fandom_ships_full.json",
+      "bytes": 830556,
+      "sha256": "782a695249fbc58dd963672518374d7f30adf79a1d80ca6150a535e53da3176a"
+    },
+    {
+      "file": "bwiki_extra.json",
+      "bytes": 49055,
+      "sha256": "da1d028972eb8caa950366c84885ddb7251ce510fff1d0905135d701513b769c"
+    },
+    {
+      "file": "fandom_stubs.json",
+      "bytes": 448,
+      "sha256": "9e286072fcecdc8680ec7145627693e62f11d488d1471a5704301f48268b705c"
+    },
+    {
+      "file": "fandom_outdated.json",
+      "bytes": 48,
+      "sha256": "291130200fd730b3b47fa9d33008860d2d155b0153909bd5710661b864a8525f"
+    },
+    {
+      "file": "fandom_todo.json",
+      "bytes": 632,
+      "sha256": "5323a845da0da0c1949d728f4014e51b9659acea180db7d5033e96fb3136d44e"
+    },
+    {
+      "file": "moegirl_manifest.json",
+      "bytes": 2260,
+      "sha256": "4401599a6ceae5753f8b6c9a4ae2975015784f83b52727fc6921c03183976916"
+    },
+    {
+      "file": "bwiki_unreleased.json",
+      "bytes": 19379,
+      "sha256": "0c6057e82e1c948670a714f474916f189e133f3633dcc630a3a877af96f99bdc"
+    }
+  ]
+}

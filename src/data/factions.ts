@@ -93,7 +93,52 @@ export const FACTIONS: FactionRecord[] = [
     meta: {
       status: 'community_tested',
       lastVerifiedAt: '2026-12-26',
-      sourceIds: ['fandom-angulum', 'fandom-warspite'],
+      sourceIds: ['fandom-angulum', 'fandom-warspite', 'bwiki-ships'],
+    },
+  },
+  {
+    id: 'pangu-extension',
+    slug: 'pangu-extension',
+    nameRu: 'Пангу Экстеншн (Pangu Extension)',
+    nameEn: 'Pangu Extension & Development',
+    focus: 'Инфраструктура звёздных врат, десантные и тяжёлые промышленные корабли',
+    description:
+      'Одна из шести крупнейших корпораций галактики Лагранжа (префикс вооружения E по номенклатуре BWIKI). Контролирует ключевые узлы инфраструктуры и выпускает специализированные корабли экспансии.',
+    notableShips: ['mare-nubium-anti-aircraft-frigate', 'mare-serenitatis-heavy-frigate'],
+    meta: {
+      status: 'community_tested',
+      lastVerifiedAt: '2026-12-26',
+      sourceIds: ['bwiki-ships', 'bwiki-weapon-naming', 'moegirl-star-hunter'],
+    },
+  },
+  {
+    id: 'thunderbolt-group',
+    slug: 'thunderbolt-group',
+    nameRu: 'Тандерболт Текнолоджи (Thunderbolt Group)',
+    nameEn: 'Thunderbolt Technology',
+    focus: 'Штурмовые корабли, арсенальные БК, авианосцы БПЛА и тяжёлая огневая мощь',
+    description:
+      'Одна из шести крупнейших корпораций галактики Лагранжа (префикс вооружения H по номенклатуре BWIKI). Производитель линейки Thunderbolt Star, Thunderbolt V055, Thunderbolt V022 и Thunderous Radiance.',
+    notableShips: ['thunderbolt-star', 'thunderbolt-v055-missile-assault-ship', 'thunderous-radiance-uav-carrier'],
+    meta: {
+      status: 'community_tested',
+      lastVerifiedAt: '2026-12-26',
+      sourceIds: ['bwiki-ships', 'bwiki-weapon-naming', 'moegirl-star-hunter'],
+    },
+  },
+  {
+    id: 'unaffiliated',
+    slug: 'unaffiliated',
+    nameRu: 'Независимые и Изгнанники',
+    nameEn: 'Independent / Exiles',
+    focus: 'Независимые технологии, каперские и прочие неаффилированные суда',
+    description:
+      'Сводная категория для кораблей независимых производителей, каперов, изгнанников и служебных NPC-формирований вне шести основных корпораций.',
+    notableShips: ['xt20-support', 'x8-utility', 'x10-utility', 'x20-utility'],
+    meta: {
+      status: 'community_tested',
+      lastVerifiedAt: '2026-12-26',
+      sourceIds: ['bwiki-ships'],
     },
   },
 ];

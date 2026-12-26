@@ -76,6 +76,35 @@ export const FACTION_LABELS: Record<string, string> = {
   'antonios-consortium': 'Консорциум Антониос',
   'hayreddin-clan': 'Клан Хайреддина',
   'sacrum-chu': 'Империум Сакрум Чу',
+  'pangu-extension': 'Пангу Экстеншн',
+  'thunderbolt-group': 'Тандерболт Текнолоджи',
+  unaffiliated: 'Независимые / Изгнанники',
+};
+
+export const CATALOG_STATUS_LABELS: Record<string, string> = {
+  active: 'Активные',
+  temporary_te: 'Временные (TE)',
+  beta_archived: 'Бета / архив / гражд.',
+  npc: 'NPC / крепости',
+  unreleased: 'Нереализованные',
+};
+
+export const POOL_LABELS: Record<string, string> = {
+  starter: 'Стартовый (1★)',
+  permanent: 'Постоянный (2★)',
+  re: 'Звёздносистемный RE (3★–4★)',
+  te: 'Временный (TE)',
+  sp: 'Специальный SP (5★)',
+  beta: 'Бета / архив (6★)',
+  civilian: 'Гражданский (6★)',
+  npc: 'NPC / учебная цель',
+};
+
+export const CONFIDENCE_META: Record<string, { label: string; className: string }> = {
+  high: { label: 'Высокая (BWIKI + Fandom)', className: 'border-emerald-400/40 bg-emerald-500/15 text-emerald-300' },
+  medium_prefer_newer: { label: 'Средняя (свежий BWIKI)', className: 'border-sky-400/40 bg-sky-500/15 text-sky-300' },
+  conflict: { label: 'Конфликт источников', className: 'border-amber-400/45 bg-amber-500/15 text-amber-300' },
+  single_source: { label: '1 источник', className: 'border-slate-500/40 bg-slate-700/40 text-slate-300' },
 };
 
 export const FLEET_CATEGORY_LABELS: Record<string, string> = {

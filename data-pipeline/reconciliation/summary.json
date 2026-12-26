@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-26",
+  "totalPlayableAndCatalogRecords": 242,
+  "unreleasedCount": 41,
+  "skippedBlankPages": 1,
+  "skippedDuplicatePages": 5,
+  "byCatalogStatus": {
+    "active": 181,
+    "temporary_te": 26,
+    "beta_archived": 7,
+    "npc": 28
+  },
+  "byPool": {
+    "starter": 12,
+    "permanent": 75,
+    "re": 79,
+    "sp": 15,
+    "te": 26,
+    "beta": 6,
+    "npc": 28,
+    "civilian": 1
+  },
+  "byClass": {
+    "frigate": 52,
+    "destroyer": 52,
+    "cruiser": 54,
+    "battlecruiser": 10,
+    "carrier": 12,
+    "utility": 4,
+    "fighter": 25,
+    "corvette": 29,
+    "auxiliary": 2,
+    "battleship": 2
+  },
+  "byConfidence": {
+    "medium_prefer_newer": 175,
+    "conflict": 6,
+    "high": 11,
+    "single_source": 50
+  },
+  "conflictsLogged": 244,
+  "anomaliesDetected": 13
+}

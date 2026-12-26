@@ -1,0 +1,2442 @@
+[
+  {
+    "slug": "fg300-multirole",
+    "field": "hp",
+    "seed": 9650,
+    "bwiki": 10530,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E5%A4%9A%E7%94%A8%E9%80%94%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 9650,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "fg300-multirole",
+    "field": "hp",
+    "old": 9650,
+    "bwiki": 10530,
+    "fandom": 9650,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E5%A4%9A%E7%94%A8%E9%80%94%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "fg300-armored",
+    "field": "hp",
+    "seed": 11150,
+    "bwiki": 12540,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E8%A3%85%E7%94%B2%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 9650,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "fg300-armored",
+    "field": "armor",
+    "seed": 15,
+    "bwiki": 15,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E8%A3%85%E7%94%B2%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 5,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "fg300-armored",
+    "field": "cruise",
+    "seed": 1000,
+    "bwiki": 900,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E8%A3%85%E7%94%B2%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 1000,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "fg300-armored",
+    "field": "warp",
+    "seed": 5000,
+    "bwiki": 4500,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E8%A3%85%E7%94%B2%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 5000,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "fg300-armored",
+    "field": "hp",
+    "old": 11150,
+    "bwiki": 12540,
+    "fandom": 9650,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E8%A3%85%E7%94%B2%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "fg300-armored",
+    "field": "cruise",
+    "old": 1000,
+    "bwiki": 900,
+    "fandom": 1000,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E8%A3%85%E7%94%B2%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "fg300-armored",
+    "field": "warp",
+    "old": 5000,
+    "bwiki": 4500,
+    "fandom": 5000,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E8%A3%85%E7%94%B2%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "fg300-recon",
+    "field": "hp",
+    "seed": 11150,
+    "bwiki": 12540,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E4%BE%A6%E5%AF%9F%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 9650,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "fg300-recon",
+    "field": "cruise",
+    "seed": 1100,
+    "bwiki": 1040,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E4%BE%A6%E5%AF%9F%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 1000,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "fg300-recon",
+    "field": "warp",
+    "seed": 5000,
+    "bwiki": 5200,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E4%BE%A6%E5%AF%9F%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 5000,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "fg300-recon",
+    "field": "hp",
+    "old": 11150,
+    "bwiki": 12540,
+    "fandom": 9650,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E4%BE%A6%E5%AF%9F%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "fg300-recon",
+    "field": "cruise",
+    "old": 1100,
+    "bwiki": 1040,
+    "fandom": 1000,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E4%BE%A6%E5%AF%9F%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "fg300-recon",
+    "field": "warp",
+    "old": 5000,
+    "bwiki": 5200,
+    "fandom": 5000,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E4%BE%A6%E5%AF%9F%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ac721-logistics",
+    "field": "hp",
+    "seed": 34140,
+    "bwiki": 34140,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/AC721-%E9%87%8D%E5%9E%8B%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 31240,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/AC721_-_Heavy_Missile_Destroyer",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ac721-aircraft",
+    "field": "hp",
+    "seed": 30730,
+    "bwiki": 30730,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/AC721-%E9%87%8D%E5%9E%8B%E4%B8%A4%E6%A0%96%E7%AA%81%E5%87%BB%E8%88%B0",
+    "fandom": 28130,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/AC721_-_Heavy_Dual-Purpose_Assault_Ship",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ac721-aircraft",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/AC721-%E9%87%8D%E5%9E%8B%E4%B8%A4%E6%A0%96%E7%AA%81%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/AC721_-_Heavy_Dual-Purpose_Assault_Ship",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "kccpv2-integrated",
+    "field": "hp",
+    "seed": 46260,
+    "bwiki": 52040,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/KCCPV2.0-%E8%BD%BB%E5%9E%8B%E6%94%BB%E5%87%BB%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 46260,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "kccpv2-integrated",
+    "field": "hp",
+    "old": 46260,
+    "bwiki": 52040,
+    "fandom": 46260,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/KCCPV2.0-%E8%BD%BB%E5%9E%8B%E6%94%BB%E5%87%BB%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "kccpv2-integrated",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/KCCPV2.0-%E8%BD%BB%E5%9E%8B%E6%94%BB%E5%87%BB%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "st59-defensive",
+    "field": "antiAir",
+    "old": 216,
+    "bwiki": 900,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/ST59%E7%BA%A7-%E9%98%B2%E5%BE%A1%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/ST59_-_Defensive_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "eternal-storm",
+    "field": "hp",
+    "seed": 146740,
+    "bwiki": 146740,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%B0%B8%E6%81%92%E9%A3%8E%E6%9A%B4%E7%BA%A7-%E6%94%BB%E5%87%BB%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 130460,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eternal_Storm_-_Attack_Battlecruiser",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "eternal-storm",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%B0%B8%E6%81%92%E9%A3%8E%E6%9A%B4%E7%BA%A7-%E6%94%BB%E5%87%BB%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eternal_Storm_-_Attack_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "eternal-storm",
+    "field": "antiShip",
+    "old": 28240,
+    "bwiki": 32240,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%B0%B8%E6%81%92%E9%A3%8E%E6%9A%B4%E7%BA%A7-%E6%94%BB%E5%87%BB%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eternal_Storm_-_Attack_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "eternal-storm",
+    "field": "siege",
+    "old": 4899,
+    "bwiki": 5739,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%B0%B8%E6%81%92%E9%A3%8E%E6%9A%B4%E7%BA%A7-%E6%94%BB%E5%87%BB%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eternal_Storm_-_Attack_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "thunderbolt-star",
+    "field": "cp",
+    "old": 35,
+    "bwiki": 32,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%9B%B7%E7%81%AB%E4%B9%8B%E6%98%9F-%E7%BB%BC%E5%90%88%E6%AD%A6%E5%BA%93%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Thunderbolt_Star_-_Multirole_Arsenal_Ship",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "thunderbolt-star",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 15,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%9B%B7%E7%81%AB%E4%B9%8B%E6%98%9F-%E7%BB%BC%E5%90%88%E6%AD%A6%E5%BA%93%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Thunderbolt_Star_-_Multirole_Arsenal_Ship",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "cv3000-carrier",
+    "field": "hp",
+    "seed": 278340,
+    "bwiki": 278340,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/CV3000%E7%BA%A7-%E5%BF%AB%E9%80%9F%E8%88%AA%E7%A9%BA%E6%AF%8D%E8%88%B0",
+    "fandom": 254740,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/CV3000_-_High-Speed_Carrier",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "marshal-crux",
+    "field": "hp",
+    "seed": 278340,
+    "bwiki": 278340,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%97%E5%8D%81%E5%AD%97%E6%98%9F%E5%85%83%E5%B8%85%E7%BA%A7-%E6%AD%A6%E8%A3%85%E8%88%AA%E7%A9%BA%E6%AF%8D%E8%88%B0",
+    "fandom": 254740,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Marshal_Crux_-_Carrier",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "solar-whale",
+    "field": "hp",
+    "seed": 329430,
+    "bwiki": 329430,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%A4%AA%E9%98%B3%E9%B2%B8-%E6%AD%A6%E8%A3%85%E6%88%98%E7%95%A5%E8%88%AA%E7%A9%BA%E6%AF%8D%E8%88%B0",
+    "fandom": 292890,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Solar_Whale_-_Armed_Tactical_Carrier",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "x8-utility",
+    "field": "hp",
+    "old": 4100,
+    "bwiki": 4590,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/X8-%E5%B0%8F%E5%9E%8B%E5%B7%A5%E7%A8%8B%E8%88%B0",
+    "fandomUrl": null,
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "x10-utility",
+    "field": "hp",
+    "old": 11150,
+    "bwiki": 12180,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/X10-%E4%B8%AD%E5%9E%8B%E5%B7%A5%E7%A8%8B%E8%88%B0",
+    "fandomUrl": null,
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "x20-utility",
+    "field": "hp",
+    "old": 27810,
+    "bwiki": 32190,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/X20-%E5%A4%A7%E5%9E%8B%E5%B7%A5%E7%A8%8B%E8%88%B0",
+    "fandomUrl": null,
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "noma-m470-support",
+    "field": "hp",
+    "seed": 12810,
+    "bwiki": 14000,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%AF%BA%E7%8E%9BM470%E7%BA%A7-%E6%94%AF%E6%8F%B4%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 12810,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/NOMA_M470",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "noma-m470-support",
+    "field": "hp",
+    "old": 12810,
+    "bwiki": 14000,
+    "fandom": 12810,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%AF%BA%E7%8E%9BM470%E7%BA%A7-%E6%94%AF%E6%8F%B4%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/NOMA_M470",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "reliat-stealth",
+    "field": "hp",
+    "seed": 9650,
+    "bwiki": 10530,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%9B%B7%E9%87%8C%E4%BA%9A%E7%89%B9%E7%BA%A7-%E9%9A%90%E8%BA%AB%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 10540,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Reliat",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "reliat-stealth",
+    "field": "hp",
+    "old": 9650,
+    "bwiki": 10530,
+    "fandom": 10540,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%9B%B7%E9%87%8C%E4%BA%9A%E7%89%B9%E7%BA%A7-%E9%9A%90%E8%BA%AB%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Reliat",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ruby-railgun",
+    "field": "hp",
+    "seed": 16520,
+    "bwiki": 16520,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E9%87%8D%E5%9E%8B%E8%BD%A8%E9%81%93%E7%82%AE%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 15120,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ruby-railgun",
+    "field": "antiAir",
+    "old": 75,
+    "bwiki": 216,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E9%87%8D%E5%9E%8B%E8%BD%A8%E9%81%93%E7%82%AE%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "eris-heavy-cannon",
+    "field": "cp",
+    "seed": 9,
+    "bwiki": 9,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%98%8B%E7%A5%9E%E6%98%9FI%E7%BA%A7-%E9%87%8D%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 7,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eris_I",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "eris-heavy-cannon",
+    "field": "cruise",
+    "seed": 850,
+    "bwiki": 850,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%98%8B%E7%A5%9E%E6%98%9FI%E7%BA%A7-%E9%87%8D%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 900,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eris_I",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "eris-heavy-cannon",
+    "field": "warp",
+    "seed": 4250,
+    "bwiki": 4250,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%98%8B%E7%A5%9E%E6%98%9FI%E7%BA%A7-%E9%87%8D%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 4500,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eris_I",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "eris-heavy-cannon",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%98%8B%E7%A5%9E%E6%98%9FI%E7%BA%A7-%E9%87%8D%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eris_I",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "tundra-support",
+    "field": "hp",
+    "seed": 36640,
+    "bwiki": 41190,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%8B%94%E5%8E%9F%E7%BA%A7-%E6%88%98%E6%9C%AF%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 36640,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "tundra-support",
+    "field": "hp",
+    "old": 36640,
+    "bwiki": 41190,
+    "fandom": 36640,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%8B%94%E5%8E%9F%E7%BA%A7-%E6%88%98%E6%9C%AF%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "tundra-support",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%8B%94%E5%8E%9F%E7%BA%A7-%E6%88%98%E6%9C%AF%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "tundra-aircraft",
+    "field": "hp",
+    "seed": 36640,
+    "bwiki": 40030,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%8B%94%E5%8E%9F%E7%BA%A7-%E8%BD%BD%E6%9C%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 36640,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "tundra-aircraft",
+    "field": "hp",
+    "old": 36640,
+    "bwiki": 40030,
+    "fandom": 36640,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%8B%94%E5%8E%9F%E7%BA%A7-%E8%BD%BD%E6%9C%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "tundra-aircraft",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%8B%94%E5%8E%9F%E7%BA%A7-%E8%BD%BD%E6%9C%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "winged-hussar-aa",
+    "field": "hp",
+    "seed": 20780,
+    "bwiki": 22710,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%AA%E9%AA%91%E5%85%B5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 20780,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "winged-hussar-aa",
+    "field": "armor",
+    "seed": 30,
+    "bwiki": 30,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%AA%E9%AA%91%E5%85%B5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 20,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "winged-hussar-aa",
+    "field": "energyResistancePct",
+    "seed": 0,
+    "bwiki": 5,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%AA%E9%AA%91%E5%85%B5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 2,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "winged-hussar-aa",
+    "field": "cruise",
+    "seed": 850,
+    "bwiki": 850,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%AA%E9%AA%91%E5%85%B5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 700,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "winged-hussar-aa",
+    "field": "warp",
+    "seed": 4200,
+    "bwiki": 4250,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%AA%E9%AA%91%E5%85%B5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 3500,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "winged-hussar-aa",
+    "field": "hp",
+    "old": 20780,
+    "bwiki": 22710,
+    "fandom": 20780,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%AA%E9%AA%91%E5%85%B5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "winged-hussar-aa",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 5,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%AA%E9%AA%91%E5%85%B5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "winged-hussar-aa",
+    "field": "warp",
+    "old": 4200,
+    "bwiki": 4250,
+    "fandom": 3500,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%AA%E9%AA%91%E5%85%B5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Winged_Hussar",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ceres-support",
+    "field": "hp",
+    "seed": 29570,
+    "bwiki": 32310,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%B0%B7%E7%A5%9E%E6%98%9F%E7%BA%A7-%E6%94%AF%E6%8F%B4%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 29570,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ceres",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ceres-support",
+    "field": "hp",
+    "old": 29570,
+    "bwiki": 32310,
+    "fandom": 29570,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%B0%B7%E7%A5%9E%E6%98%9F%E7%BA%A7-%E6%94%AF%E6%8F%B4%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ceres",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ceres-support",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%B0%B7%E7%A5%9E%E6%98%9F%E7%BA%A7-%E6%94%AF%E6%8F%B4%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ceres",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "quaoar-railgun",
+    "field": "hp",
+    "seed": 27960,
+    "bwiki": 30540,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%88%9B%E7%A5%9E%E6%98%9F%E7%BA%A7-%E8%BD%A8%E9%81%93%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 27960,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Quaoar",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "quaoar-railgun",
+    "field": "hp",
+    "old": 27960,
+    "bwiki": 30540,
+    "fandom": 27960,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%88%9B%E7%A5%9E%E6%98%9F%E7%BA%A7-%E8%BD%A8%E9%81%93%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Quaoar",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "quaoar-railgun",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%88%9B%E7%A5%9E%E6%98%9F%E7%BA%A7-%E8%BD%A8%E9%81%93%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Quaoar",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "aldabra-heavy-cannon",
+    "field": "hp",
+    "seed": 37090,
+    "bwiki": 37090,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%BA%9A%E8%BE%BE%E4%BC%AF%E6%8B%89%E7%BA%A7-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%9D%9A%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 32980,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Aldabra",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "aldabra-heavy-cannon",
+    "field": "armor",
+    "old": 30,
+    "bwiki": 45,
+    "fandom": 45,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%BA%9A%E8%BE%BE%E4%BC%AF%E6%8B%89%E7%BA%A7-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%9D%9A%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Aldabra",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "aldabra-heavy-cannon",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 4,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%BA%9A%E8%BE%BE%E4%BC%AF%E6%8B%89%E7%BA%A7-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%9D%9A%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Aldabra",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "eternal-heavens-carrier",
+    "field": "antiAir",
+    "old": 3130,
+    "bwiki": 4008,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%B0%B8%E6%81%92%E8%8B%8D%E7%A9%B9%E7%BA%A7-%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%88%AA%E7%A9%BA%E6%AF%8D%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Eternal_Heavens_-_UAV_Carrier",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-torpedo",
+    "field": "hp",
+    "old": 70810,
+    "bwiki": 79630,
+    "fandom": 79630,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-torpedo",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-torpedo",
+    "field": "antiShip",
+    "old": 15050,
+    "bwiki": 21950,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-torpedo",
+    "field": "antiAir",
+    "old": 1400,
+    "bwiki": 236,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-torpedo",
+    "field": "siege",
+    "old": 3983,
+    "bwiki": 4543,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-antiship",
+    "field": "cp",
+    "seed": 20,
+    "bwiki": 18,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%9B%86%E6%9D%9F%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandom": 20,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "callisto-antiship",
+    "field": "cp",
+    "old": 20,
+    "bwiki": 18,
+    "fandom": 20,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%9B%86%E6%9D%9F%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-antiship",
+    "field": "hp",
+    "old": 70810,
+    "bwiki": 79630,
+    "fandom": 79630,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%9B%86%E6%9D%9F%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-antiship",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%9B%86%E6%9D%9F%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-antiship",
+    "field": "antiShip",
+    "old": 18504,
+    "bwiki": 18883,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%9B%86%E6%9D%9F%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-antiship",
+    "field": "antiAir",
+    "old": 840,
+    "bwiki": 356,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%9B%86%E6%9D%9F%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "callisto-antiship",
+    "field": "siege",
+    "old": 3728,
+    "bwiki": 5289,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%A1%E5%88%A9%E6%96%AF%E6%89%98-%E9%9B%86%E6%9D%9F%E9%B1%BC%E9%9B%B7%E8%A2%AD%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "chimera-heavy",
+    "field": "hp",
+    "seed": 89390,
+    "bwiki": 89390,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%A5%87%E7%BE%8E%E6%8B%89%E7%BA%A7-%E9%87%8D%E5%9E%8B%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 77240,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "chimera-heavy",
+    "field": "cp",
+    "old": 20,
+    "bwiki": 18,
+    "fandom": 18,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%A5%87%E7%BE%8E%E6%8B%89%E7%BA%A7-%E9%87%8D%E5%9E%8B%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "chimera-heavy",
+    "field": "antiShip",
+    "old": 17650,
+    "bwiki": 14567,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%A5%87%E7%BE%8E%E6%8B%89%E7%BA%A7-%E9%87%8D%E5%9E%8B%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "chimera-heavy",
+    "field": "siege",
+    "old": 3342,
+    "bwiki": 1893,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%A5%87%E7%BE%8E%E6%8B%89%E7%BA%A7-%E9%87%8D%E5%9E%8B%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "chimera-defensive",
+    "field": "cp",
+    "seed": 20,
+    "bwiki": 20,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%A5%87%E7%BE%8E%E6%8B%89%E7%BA%A7-%E9%98%B2%E5%BE%A1%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 18,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "chimera-defensive",
+    "field": "hp",
+    "seed": 97270,
+    "bwiki": 97270,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%A5%87%E7%BE%8E%E6%8B%89%E7%BA%A7-%E9%98%B2%E5%BE%A1%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 77240,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "chimera-defensive",
+    "field": "armor",
+    "seed": 130,
+    "bwiki": 130,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%A5%87%E7%BE%8E%E6%8B%89%E7%BA%A7-%E9%98%B2%E5%BE%A1%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 80,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "io-ion",
+    "field": "hp",
+    "seed": 53690,
+    "bwiki": 62120,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9D%9A%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 53690,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "io-ion",
+    "field": "hp",
+    "old": 53690,
+    "bwiki": 62120,
+    "fandom": 53690,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9D%9A%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-ion",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9D%9A%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-ion",
+    "field": "antiShip",
+    "old": 19928,
+    "bwiki": 28585,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9D%9A%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-ion",
+    "field": "antiAir",
+    "old": 1260,
+    "bwiki": 787,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9D%9A%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-ion",
+    "field": "siege",
+    "old": 3753,
+    "bwiki": 6057,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9D%9A%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-siege",
+    "field": "hp",
+    "seed": 53690,
+    "bwiki": 62120,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9F%8E%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 53690,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "io-siege",
+    "field": "hp",
+    "old": 53690,
+    "bwiki": 62120,
+    "fandom": 53690,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9F%8E%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-siege",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9F%8E%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-siege",
+    "field": "antiShip",
+    "old": 15990,
+    "bwiki": 23185,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9F%8E%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-siege",
+    "field": "antiAir",
+    "old": 2085,
+    "bwiki": 385,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9F%8E%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "io-siege",
+    "field": "siege",
+    "old": 11979,
+    "bwiki": 19065,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%89%BE%E5%A5%A5%E7%BA%A7-%E6%94%BB%E5%9F%8E%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "light-cone-aa",
+    "field": "hp",
+    "seed": 61850,
+    "bwiki": 69570,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%85%89%E9%94%A5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 61850,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Light_Cone",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "light-cone-aa",
+    "field": "hp",
+    "old": 61850,
+    "bwiki": 69570,
+    "fandom": 61850,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%85%89%E9%94%A5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Light_Cone",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "light-cone-aa",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%85%89%E9%94%A5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Light_Cone",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "light-cone-aa",
+    "field": "antiShip",
+    "old": 7200,
+    "bwiki": 7875,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%85%89%E9%94%A5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Light_Cone",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "light-cone-aa",
+    "field": "antiAir",
+    "old": 11280,
+    "bwiki": 8572,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%85%89%E9%94%A5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Light_Cone",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "light-cone-aa",
+    "field": "siege",
+    "old": 570,
+    "bwiki": 780,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%85%89%E9%94%A5%E7%BA%A7-%E5%8C%BA%E5%9F%9F%E9%98%B2%E7%A9%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Light_Cone",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "conamara-plasma",
+    "field": "hp",
+    "seed": 61850,
+    "bwiki": 71600,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%BA%B7%E7%BA%B3%E9%A9%AC%E6%8B%89%E6%B7%B7%E6%B2%8C%E7%BA%A7-%E9%AB%98%E9%80%9F%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 61850,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Conamara_Chaos",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "conamara-plasma",
+    "field": "hp",
+    "old": 61850,
+    "bwiki": 71600,
+    "fandom": 61850,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%BA%B7%E7%BA%B3%E9%A9%AC%E6%8B%89%E6%B7%B7%E6%B2%8C%E7%BA%A7-%E9%AB%98%E9%80%9F%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Conamara_Chaos",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "conamara-plasma",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%BA%B7%E7%BA%B3%E9%A9%AC%E6%8B%89%E6%B7%B7%E6%B2%8C%E7%BA%A7-%E9%AB%98%E9%80%9F%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Conamara_Chaos",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "conamara-plasma",
+    "field": "antiShip",
+    "old": 16388,
+    "bwiki": 26661,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%BA%B7%E7%BA%B3%E9%A9%AC%E6%8B%89%E6%B7%B7%E6%B2%8C%E7%BA%A7-%E9%AB%98%E9%80%9F%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Conamara_Chaos",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "conamara-plasma",
+    "field": "antiAir",
+    "old": 3072,
+    "bwiki": 529,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%BA%B7%E7%BA%B3%E9%A9%AC%E6%8B%89%E6%B7%B7%E6%B2%8C%E7%BA%A7-%E9%AB%98%E9%80%9F%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Conamara_Chaos",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "conamara-plasma",
+    "field": "siege",
+    "old": 2622,
+    "bwiki": 4450,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%BA%B7%E7%BA%B3%E9%A9%AC%E6%8B%89%E6%B7%B7%E6%B2%8C%E7%BA%A7-%E9%AB%98%E9%80%9F%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Conamara_Chaos",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ranger-ion",
+    "field": "cruise",
+    "seed": 400,
+    "bwiki": 400,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%B8%B8%E9%AA%91%E5%85%B5%E7%BA%A7-%E9%87%8D%E5%9E%8B%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 500,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ranger",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ranger-ion",
+    "field": "warp",
+    "seed": 2000,
+    "bwiki": 2000,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%B8%B8%E9%AA%91%E5%85%B5%E7%BA%A7-%E9%87%8D%E5%9E%8B%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 2500,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ranger",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ranger-ion",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%B8%B8%E9%AA%91%E5%85%B5%E7%BA%A7-%E9%87%8D%E5%9E%8B%E7%A6%BB%E5%AD%90%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ranger",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "vitas-a021",
+    "field": "hp",
+    "seed": 4920,
+    "bwiki": 5370,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AFA021-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandom": 4920,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas_A021_-_Heavy_Attacker",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "vitas-a021",
+    "field": "armor",
+    "seed": 3,
+    "bwiki": 3,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AFA021-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandom": 0,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas_A021_-_Heavy_Attacker",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "vitas-a021",
+    "field": "hp",
+    "old": 4920,
+    "bwiki": 5370,
+    "fandom": 4920,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AFA021-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas_A021_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "vitas-a021",
+    "field": "antiShip",
+    "old": 1206,
+    "bwiki": 2613,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AFA021-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas_A021_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "vitas-a021",
+    "field": "antiAir",
+    "old": 300,
+    "bwiki": 540,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AFA021-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas_A021_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "vitas-a021",
+    "field": "siege",
+    "old": 181,
+    "bwiki": 543,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AFA021-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas_A021_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "vitas-b010",
+    "field": "hp",
+    "seed": 5340,
+    "bwiki": 5860,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AF-B010-%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandom": 5340,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas-B010_-_Bomber",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "vitas-b010",
+    "field": "armor",
+    "seed": 10,
+    "bwiki": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AF-B010-%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandom": 0,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas-B010_-_Bomber",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "vitas-b010",
+    "field": "hp",
+    "old": 5340,
+    "bwiki": 5860,
+    "fandom": 5340,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AF-B010-%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas-B010_-_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "vitas-b010",
+    "field": "antiShip",
+    "old": 2294,
+    "bwiki": 4588,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AF-B010-%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas-B010_-_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "vitas-b010",
+    "field": "siege",
+    "old": 848,
+    "bwiki": 1696,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BB%B4%E5%A1%94%E6%96%AF-B010-%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Vitas-B010_-_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "mistral",
+    "field": "hp",
+    "seed": 5000,
+    "bwiki": 5400,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%B1%B3%E6%96%AF%E7%89%B9%E6%8B%89-%E6%88%98%E6%96%97%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandom": 5000,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Mistral_-_Combat_Attacker",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "mistral",
+    "field": "hp",
+    "old": 5000,
+    "bwiki": 5400,
+    "fandom": 5000,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%B1%B3%E6%96%AF%E7%89%B9%E6%8B%89-%E6%88%98%E6%96%97%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Mistral_-_Combat_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "mistral",
+    "field": "antiShip",
+    "old": 553,
+    "bwiki": 220,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%B1%B3%E6%96%AF%E7%89%B9%E6%8B%89-%E6%88%98%E6%96%97%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Mistral_-_Combat_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "mistral",
+    "field": "antiAir",
+    "old": 885,
+    "bwiki": 2124,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%B1%B3%E6%96%AF%E7%89%B9%E6%8B%89-%E6%88%98%E6%96%97%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Mistral_-_Combat_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "spore-a404",
+    "field": "hp",
+    "seed": 3250,
+    "bwiki": 3550,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%AD%A2%E5%AD%90A404-%E8%BD%BB%E5%9E%8B%E6%88%98%E6%96%97%E6%9C%BA",
+    "fandom": 3250,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Spore_A404_-_Light_Fighter",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "spore-a404",
+    "field": "hp",
+    "old": 3250,
+    "bwiki": 3550,
+    "fandom": 3250,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%AD%A2%E5%AD%90A404-%E8%BD%BB%E5%9E%8B%E6%88%98%E6%96%97%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Spore_A404_-_Light_Fighter",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "spore-a404",
+    "field": "antiShip",
+    "old": 276,
+    "bwiki": 135,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%AD%A2%E5%AD%90A404-%E8%BD%BB%E5%9E%8B%E6%88%98%E6%96%97%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Spore_A404_-_Light_Fighter",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "spore-a404",
+    "field": "antiAir",
+    "old": 664,
+    "bwiki": 1990,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%AD%A2%E5%AD%90A404-%E8%BD%BB%E5%9E%8B%E6%88%98%E6%96%97%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Spore_A404_-_Light_Fighter",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "sandrake",
+    "field": "hp",
+    "seed": 3900,
+    "bwiki": 4200,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%A0%82%E9%BE%99-%E5%A4%A7%E6%B0%94%E5%B1%82%E6%8B%A6%E6%88%AA%E6%9C%BA",
+    "fandom": 3900,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Sandrake_-_Atmospheric_Interceptor",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "sandrake",
+    "field": "hp",
+    "old": 3900,
+    "bwiki": 4200,
+    "fandom": 3900,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%A0%82%E9%BE%99-%E5%A4%A7%E6%B0%94%E5%B1%82%E6%8B%A6%E6%88%AA%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Sandrake_-_Atmospheric_Interceptor",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "sandrake",
+    "field": "antiShip",
+    "old": 246,
+    "bwiki": 120,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%A0%82%E9%BE%99-%E5%A4%A7%E6%B0%94%E5%B1%82%E6%8B%A6%E6%88%AA%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Sandrake_-_Atmospheric_Interceptor",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "sandrake",
+    "field": "antiAir",
+    "old": 895,
+    "bwiki": 2685,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%A0%82%E9%BE%99-%E5%A4%A7%E6%B0%94%E5%B1%82%E6%8B%A6%E6%88%AA%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Sandrake_-_Atmospheric_Interceptor",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "strix-a100",
+    "field": "hp",
+    "seed": 4500,
+    "bwiki": 4920,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%97%E9%B8%AEA100%E5%9E%8B-%E8%81%94%E5%90%88%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandom": 4500,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Strix_A100_-_Joint_Attacker",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "strix-a100",
+    "field": "hp",
+    "old": 4500,
+    "bwiki": 4920,
+    "fandom": 4500,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%97%E9%B8%AEA100%E5%9E%8B-%E8%81%94%E5%90%88%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Strix_A100_-_Joint_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "strix-a100",
+    "field": "antiShip",
+    "old": 663,
+    "bwiki": 1989,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%97%E9%B8%AEA100%E5%9E%8B-%E8%81%94%E5%90%88%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Strix_A100_-_Joint_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "strix-a100",
+    "field": "antiAir",
+    "old": 763,
+    "bwiki": 1377,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%97%E9%B8%AEA100%E5%9E%8B-%E8%81%94%E5%90%88%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Strix_A100_-_Joint_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "strix-a100",
+    "field": "siege",
+    "old": 132,
+    "bwiki": 396,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%9E%97%E9%B8%AEA100%E5%9E%8B-%E8%81%94%E5%90%88%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Strix_A100_-_Joint_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "b192-newland",
+    "field": "hp",
+    "old": 4290,
+    "bwiki": 4680,
+    "fandom": 4680,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/B192%E6%96%B0%E5%A4%A7%E5%9C%B0-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/B192_Newland_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "b192-newland",
+    "field": "cruise",
+    "old": 3000,
+    "bwiki": null,
+    "fandom": 3300,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/B192%E6%96%B0%E5%A4%A7%E5%9C%B0-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/B192_Newland_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "b192-newland",
+    "field": "antiShip",
+    "old": 600,
+    "bwiki": 1284,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/B192%E6%96%B0%E5%A4%A7%E5%9C%B0-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/B192_Newland_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "b192-newland",
+    "field": "antiAir",
+    "old": 600,
+    "bwiki": 1080,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/B192%E6%96%B0%E5%A4%A7%E5%9C%B0-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/B192_Newland_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "b192-newland",
+    "field": "siege",
+    "old": 90,
+    "bwiki": 270,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/B192%E6%96%B0%E5%A4%A7%E5%9C%B0-%E9%87%8D%E5%9E%8B%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/B192_Newland_-_Heavy_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "janbiya-aer410",
+    "field": "hp",
+    "seed": 3750,
+    "bwiki": 4050,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%BD%A9%E5%88%80Aer410-%E5%BC%BA%E5%87%BB%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandom": 3750,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Janbiya_Aer410_-_Assault_Attacker",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "janbiya-aer410",
+    "field": "hp",
+    "old": 3750,
+    "bwiki": 4050,
+    "fandom": 3750,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%BD%A9%E5%88%80Aer410-%E5%BC%BA%E5%87%BB%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Janbiya_Aer410_-_Assault_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "janbiya-aer410",
+    "field": "antiShip",
+    "old": 790,
+    "bwiki": 1416,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%BD%A9%E5%88%80Aer410-%E5%BC%BA%E5%87%BB%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Janbiya_Aer410_-_Assault_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "janbiya-aer410",
+    "field": "antiAir",
+    "old": 664,
+    "bwiki": 1194,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%BD%A9%E5%88%80Aer410-%E5%BC%BA%E5%87%BB%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Janbiya_Aer410_-_Assault_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "janbiya-aer410",
+    "field": "siege",
+    "old": 82,
+    "bwiki": 246,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%BD%A9%E5%88%80Aer410-%E5%BC%BA%E5%87%BB%E6%94%BB%E5%87%BB%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Janbiya_Aer410_-_Assault_Attacker",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "bullfrog",
+    "field": "hp",
+    "seed": 4240,
+    "bwiki": 4740,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%89%9B%E8%9B%99%E5%9E%8B-%E4%B8%A4%E6%A0%96%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandom": 4240,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Bullfrog_-_Dual-Purpose_Bomber",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "bullfrog",
+    "field": "hp",
+    "old": 4240,
+    "bwiki": 4740,
+    "fandom": 4240,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%89%9B%E8%9B%99%E5%9E%8B-%E4%B8%A4%E6%A0%96%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Bullfrog_-_Dual-Purpose_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "bullfrog",
+    "field": "antiShip",
+    "old": 1000,
+    "bwiki": 1920,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%89%9B%E8%9B%99%E5%9E%8B-%E4%B8%A4%E6%A0%96%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Bullfrog_-_Dual-Purpose_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "bullfrog",
+    "field": "siege",
+    "old": 440,
+    "bwiki": 880,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%89%9B%E8%9B%99%E5%9E%8B-%E4%B8%A4%E6%A0%96%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Bullfrog_-_Dual-Purpose_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "stingray",
+    "field": "hp",
+    "seed": 4780,
+    "bwiki": 5200,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%88%BA%E9%B3%90-%E9%B1%BC%E9%9B%B7%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandom": 4780,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Stingray_-_Torpedo_Bomber",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "stingray",
+    "field": "hp",
+    "old": 4780,
+    "bwiki": 5200,
+    "fandom": 4780,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%88%BA%E9%B3%90-%E9%B1%BC%E9%9B%B7%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Stingray_-_Torpedo_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "stingray",
+    "field": "antiShip",
+    "old": 1600,
+    "bwiki": 3120,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%88%BA%E9%B3%90-%E9%B1%BC%E9%9B%B7%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Stingray_-_Torpedo_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "stingray",
+    "field": "siege",
+    "old": 496,
+    "bwiki": 992,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%88%BA%E9%B3%90-%E9%B1%BC%E9%9B%B7%E8%BD%B0%E7%82%B8%E6%9C%BA",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Stingray_-_Torpedo_Bomber",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "cellular-defender",
+    "field": "hp",
+    "seed": 6100,
+    "bwiki": 6650,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%9C%82%E5%B7%A2%E5%AE%88%E5%8D%AB%E8%80%85-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%89%87",
+    "fandom": 6100,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Cellular_Defender",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "cellular-defender",
+    "field": "hp",
+    "old": 6100,
+    "bwiki": 6650,
+    "fandom": 6100,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%9C%82%E5%B7%A2%E5%AE%88%E5%8D%AB%E8%80%85-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Cellular_Defender",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "cellular-defender",
+    "field": "antiShip",
+    "old": 4980,
+    "bwiki": 4740,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%9C%82%E5%B7%A2%E5%AE%88%E5%8D%AB%E8%80%85-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Cellular_Defender",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "cellular-defender",
+    "field": "antiAir",
+    "old": 1803,
+    "bwiki": 1159,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%9C%82%E5%B7%A2%E5%AE%88%E5%8D%AB%E8%80%85-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Cellular_Defender",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "cv-t800",
+    "field": "hp",
+    "old": 6900,
+    "bwiki": 7500,
+    "fandom": 7500,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/CV-T800%E5%9E%8B-%E8%84%89%E5%86%B2%E7%82%AE%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/CV-T800_-_Pulsar_Corvette",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "cv-t800",
+    "field": "antiAir",
+    "old": 3192,
+    "bwiki": 1920,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/CV-T800%E5%9E%8B-%E8%84%89%E5%86%B2%E7%82%AE%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/CV-T800_-_Pulsar_Corvette",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "nebula-chaser-ballistic",
+    "field": "hp",
+    "seed": 5650,
+    "bwiki": 6300,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%98%9F%E4%BA%91%E8%BF%BD%E9%80%90%E8%80%85-%E9%87%8D%E5%9E%8B%E6%8A%A4%E8%88%AA%E8%89%87",
+    "fandom": 5650,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "nebula-chaser-ballistic",
+    "field": "hp",
+    "old": 5650,
+    "bwiki": 6300,
+    "fandom": 5650,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%98%9F%E4%BA%91%E8%BF%BD%E9%80%90%E8%80%85-%E9%87%8D%E5%9E%8B%E6%8A%A4%E8%88%AA%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "nebula-chaser-ballistic",
+    "field": "antiShip",
+    "old": 3120,
+    "bwiki": 2400,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%98%9F%E4%BA%91%E8%BF%BD%E9%80%90%E8%80%85-%E9%87%8D%E5%9E%8B%E6%8A%A4%E8%88%AA%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "nebula-chaser-ballistic",
+    "field": "antiAir",
+    "old": 667,
+    "bwiki": 547,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%98%9F%E4%BA%91%E8%BF%BD%E9%80%90%E8%80%85-%E9%87%8D%E5%9E%8B%E6%8A%A4%E8%88%AA%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "nebula-chaser-pulse",
+    "field": "hp",
+    "seed": 4950,
+    "bwiki": 5400,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%98%9F%E4%BA%91%E8%BF%BD%E9%80%90%E8%80%85-%E8%84%89%E5%86%B2%E7%82%AE%E8%89%87",
+    "fandom": 5650,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "nebula-chaser-pulse",
+    "field": "hp",
+    "old": 4950,
+    "bwiki": 5400,
+    "fandom": 5650,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%98%9F%E4%BA%91%E8%BF%BD%E9%80%90%E8%80%85-%E8%84%89%E5%86%B2%E7%82%AE%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "nebula-chaser-pulse",
+    "field": "antiAir",
+    "old": 3200,
+    "bwiki": 1920,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%98%9F%E4%BA%91%E8%BF%BD%E9%80%90%E8%80%85-%E8%84%89%E5%86%B2%E7%82%AE%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "void-elfin",
+    "field": "hp",
+    "seed": 4750,
+    "bwiki": 5200,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%99%9A%E7%81%B5-%E9%9A%90%E8%BA%AB%E5%AF%BC%E5%BC%B9%E8%89%87",
+    "fandom": 4750,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Void_Elfin",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "void-elfin",
+    "field": "hp",
+    "old": 4750,
+    "bwiki": 5200,
+    "fandom": 4750,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%99%9A%E7%81%B5-%E9%9A%90%E8%BA%AB%E5%AF%BC%E5%BC%B9%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Void_Elfin",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "void-elfin",
+    "field": "antiShip",
+    "old": 3980,
+    "bwiki": 3593,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%99%9A%E7%81%B5-%E9%9A%90%E8%BA%AB%E5%AF%BC%E5%BC%B9%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Void_Elfin",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "void-elfin",
+    "field": "antiAir",
+    "old": 655,
+    "bwiki": 468,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E8%99%9A%E7%81%B5-%E9%9A%90%E8%BA%AB%E5%AF%BC%E5%BC%B9%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Void_Elfin",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "s-levy9",
+    "field": "hp",
+    "old": 4050,
+    "bwiki": 6000,
+    "fandom": 6000,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/S-%E5%88%97%E7%BB%B49%E5%8F%B7-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/S-Levy9-_Heavy_Torpedo_Escort_Corvette",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "s-levy9",
+    "field": "cruise",
+    "old": 2500,
+    "bwiki": 2400,
+    "fandom": 2400,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/S-%E5%88%97%E7%BB%B49%E5%8F%B7-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/S-Levy9-_Heavy_Torpedo_Escort_Corvette",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "s-levy9",
+    "field": "antiShip",
+    "old": 3792,
+    "bwiki": 3760,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/S-%E5%88%97%E7%BB%B49%E5%8F%B7-%E9%87%8D%E5%9E%8B%E9%B1%BC%E9%9B%B7%E8%89%87",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/S-Levy9-_Heavy_Torpedo_Escort_Corvette",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "silent-assassin",
+    "field": "hp",
+    "old": 4900,
+    "bwiki": 7700,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%B3%90-%E7%89%B9%E7%A7%8D%E6%8A%A4%E8%88%AA%E8%89%87",
+    "fandomUrl": null,
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "silent-assassin",
+    "field": "armor",
+    "old": 6,
+    "bwiki": 8,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%B3%90-%E7%89%B9%E7%A7%8D%E6%8A%A4%E8%88%AA%E8%89%87",
+    "fandomUrl": null,
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "silent-assassin",
+    "field": "antiShip",
+    "old": 2250,
+    "bwiki": 1800,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E9%B3%90-%E7%89%B9%E7%A7%8D%E6%8A%A4%E8%88%AA%E8%89%87",
+    "fandomUrl": null,
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "constantine-the-great",
+    "field": "hp",
+    "seed": 141550,
+    "bwiki": 141550,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%B0%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D%E7%BA%A7-%E7%BB%BC%E5%90%88%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 125840,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Constantine_the_Great_-_Multi-Role_Battlecruiser",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "constantine-the-great",
+    "field": "energyResistancePct",
+    "seed": 0,
+    "bwiki": 25,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%B0%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D%E7%BA%A7-%E7%BB%BC%E5%90%88%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 10,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Constantine_the_Great_-_Multi-Role_Battlecruiser",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "constantine-the-great",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 25,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%B0%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D%E7%BA%A7-%E7%BB%BC%E5%90%88%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Constantine_the_Great_-_Multi-Role_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "spear-of-uranus",
+    "field": "hp",
+    "seed": 180470,
+    "bwiki": 180470,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%B9%8C%E6%8B%89%E8%AF%BA%E6%96%AF%E4%B9%8B%E7%9F%9B%E7%BA%A7-%E9%87%8D%E5%9E%8B%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 160450,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Spear_of_Uranus_-_Heavy_Battlecruiser",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "spear-of-uranus",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 5,
+    "fandom": 5,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%B9%8C%E6%8B%89%E8%AF%BA%E6%96%AF%E4%B9%8B%E7%9F%9B%E7%BA%A7-%E9%87%8D%E5%9E%8B%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Spear_of_Uranus_-_Heavy_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "spear-of-uranus",
+    "field": "antiAir",
+    "old": 636,
+    "bwiki": 2100,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%B9%8C%E6%8B%89%E8%AF%BA%E6%96%AF%E4%B9%8B%E7%9F%9B%E7%BA%A7-%E9%87%8D%E5%9E%8B%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Spear_of_Uranus_-_Heavy_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "shield-of-plutus",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 5,
+    "fandom": 5,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%99%AE%E9%B2%81%E5%9B%BE%E6%96%AF%E4%B9%8B%E7%9B%BE%E7%BA%A7-%E9%98%B2%E6%8A%A4%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Shield_of_Plutus_-_Defense_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "shield-of-plutus",
+    "field": "antiAir",
+    "old": 384,
+    "bwiki": 720,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%99%AE%E9%B2%81%E5%9B%BE%E6%96%AF%E4%B9%8B%E7%9B%BE%E7%BA%A7-%E9%98%B2%E6%8A%A4%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Shield_of_Plutus_-_Defense_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "antontas-swordbearer",
+    "field": "hp",
+    "seed": 173600,
+    "bwiki": 173600,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%AE%89%E4%B8%9C%E5%A1%94%E6%96%AF%E6%8C%81%E5%89%91%E8%80%85%E7%BA%A7-%E6%8C%87%E6%8C%A5%E8%88%B0",
+    "fandom": 185720,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Antontas_Swordbearer_-_Command_Ship",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "antontas-swordbearer",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 5,
+    "fandom": 5,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%AE%89%E4%B8%9C%E5%A1%94%E6%96%AF%E6%8C%81%E5%89%91%E8%80%85%E7%BA%A7-%E6%8C%87%E6%8C%A5%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Antontas_Swordbearer_-_Command_Ship",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "antontas-swordbearer",
+    "field": "antiAir",
+    "old": 1464,
+    "bwiki": 2745,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%AE%89%E4%B8%9C%E5%A1%94%E6%96%AF%E6%8C%81%E5%89%91%E8%80%85%E7%BA%A7-%E6%8C%87%E6%8C%A5%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Antontas_Swordbearer_-_Command_Ship",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "indefatigable",
+    "field": "hp",
+    "seed": 136510,
+    "bwiki": 136510,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%B8%8D%E5%B1%88%E7%BA%A7-TE-%E5%AF%BC%E5%BC%B9%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 185720,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Indefatigable_-_Missile_Battlecruiser",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "indefatigable",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 15,
+    "fandom": 15,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%B8%8D%E5%B1%88%E7%BA%A7-TE-%E5%AF%BC%E5%BC%B9%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Indefatigable_-_Missile_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "indefatigable",
+    "field": "antiAir",
+    "old": 1514,
+    "bwiki": 3973,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E4%B8%8D%E5%B1%88%E7%BA%A7-TE-%E5%AF%BC%E5%BC%B9%E6%88%98%E5%88%97%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Indefatigable_-_Missile_Battlecruiser",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ruby-ion",
+    "field": "cp",
+    "seed": 8,
+    "bwiki": 8,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E5%AE%9E%E9%AA%8C%E5%9E%8B%E7%A6%BB%E5%AD%90%E7%82%AE%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 5,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ruby-ion",
+    "field": "hp",
+    "seed": 14970,
+    "bwiki": 14970,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E5%AE%9E%E9%AA%8C%E5%9E%8B%E7%A6%BB%E5%AD%90%E7%82%AE%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 15120,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ruby-ion",
+    "field": "antiShip",
+    "old": 4125,
+    "bwiki": 4743,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E5%AE%9E%E9%AA%8C%E5%9E%8B%E7%A6%BB%E5%AD%90%E7%82%AE%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ruby-ion",
+    "field": "antiAir",
+    "old": 496,
+    "bwiki": 1070,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E5%AE%9E%E9%AA%8C%E5%9E%8B%E7%A6%BB%E5%AD%90%E7%82%AE%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ruby-ion",
+    "field": "siege",
+    "old": 618,
+    "bwiki": 711,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E5%AE%9E%E9%AA%8C%E5%9E%8B%E7%A6%BB%E5%AD%90%E7%82%AE%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "ruby-defensive",
+    "field": "hp",
+    "seed": 17550,
+    "bwiki": 17550,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E9%87%8D%E5%9E%8B%E9%98%B2%E5%BE%A1%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 15120,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "ruby-defensive",
+    "field": "armor",
+    "seed": 40,
+    "bwiki": 40,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%BA%A2%E5%AE%9D%E7%9F%B3%E7%BA%A7-%E9%87%8D%E5%9E%8B%E9%98%B2%E5%BE%A1%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "fandom": 5,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "taurus-pulse",
+    "field": "hp",
+    "seed": 36040,
+    "bwiki": 36040,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E8%84%89%E5%86%B2%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 32980,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "taurus-pulse",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E8%84%89%E5%86%B2%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "taurus-pulse",
+    "field": "antiShip",
+    "old": 5400,
+    "bwiki": 6210,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E8%84%89%E5%86%B2%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "taurus-pulse",
+    "field": "antiAir",
+    "old": 1405,
+    "bwiki": 2547,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E8%84%89%E5%86%B2%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "taurus-pulse",
+    "field": "siege",
+    "old": 294,
+    "bwiki": 338,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E8%84%89%E5%86%B2%E7%82%AE%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "taurus-assault",
+    "field": "hp",
+    "seed": 48036,
+    "bwiki": 40030,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E7%AA%81%E5%87%BB%E6%94%BB%E5%87%BB%E8%88%B0",
+    "fandom": 36040,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "taurus-assault",
+    "field": "armor",
+    "seed": 30,
+    "bwiki": 30,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E7%AA%81%E5%87%BB%E6%94%BB%E5%87%BB%E8%88%B0",
+    "fandom": 20,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "taurus-assault",
+    "field": "energyResistancePct",
+    "seed": 0,
+    "bwiki": 4,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E7%AA%81%E5%87%BB%E6%94%BB%E5%87%BB%E8%88%B0",
+    "fandom": 2,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "taurus-assault",
+    "field": "hp",
+    "old": 48036,
+    "bwiki": 40030,
+    "fandom": 36040,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E7%AA%81%E5%87%BB%E6%94%BB%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "taurus-assault",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 4,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E7%AA%81%E5%87%BB%E6%94%BB%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "taurus-assault",
+    "field": "antiShip",
+    "old": 5700,
+    "bwiki": 6555,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E7%AA%81%E5%87%BB%E6%94%BB%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "taurus-assault",
+    "field": "antiAir",
+    "old": 436,
+    "bwiki": 1433,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E7%AA%81%E5%87%BB%E6%94%BB%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "taurus-assault",
+    "field": "siege",
+    "old": 1350,
+    "bwiki": 1552,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%96%97%E7%89%9B%E7%BA%A7-%E7%AA%81%E5%87%BB%E6%94%BB%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "guardian-support",
+    "field": "hp",
+    "seed": 25650,
+    "bwiki": 25650,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%AB%E5%A3%AB-%E6%94%AF%E6%8F%B4%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandom": 25470,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "guardian-support",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%AB%E5%A3%AB-%E6%94%AF%E6%8F%B4%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "guardian-support",
+    "field": "antiAir",
+    "old": 3500,
+    "bwiki": 4548,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%AB%E5%A3%AB-%E6%94%AF%E6%8F%B4%E9%A9%B1%E9%80%90%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "guardian-dual",
+    "field": "cp",
+    "seed": 14,
+    "bwiki": 14,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%AB%E5%A3%AB-%E4%B8%A4%E6%A0%96%E7%AA%81%E5%87%BB%E8%88%B0",
+    "fandom": 9,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "guardian-dual",
+    "field": "hp",
+    "seed": 25650,
+    "bwiki": 25650,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%AB%E5%A3%AB-%E4%B8%A4%E6%A0%96%E7%AA%81%E5%87%BB%E8%88%B0",
+    "fandom": 25470,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "guardian-dual",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 2,
+    "fandom": 2,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%AB%E5%A3%AB-%E4%B8%A4%E6%A0%96%E7%AA%81%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "guardian-dual",
+    "field": "antiAir",
+    "old": 1196,
+    "bwiki": 2244,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E5%8D%AB%E5%A3%AB-%E4%B8%A4%E6%A0%96%E7%AA%81%E5%87%BB%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "jaeger-antiship",
+    "field": "cp",
+    "old": 18,
+    "bwiki": 20,
+    "fandom": 20,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8C%8E%E5%85%B5%E7%BA%A7-%E9%87%8D%E5%9E%8B%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Jaeger",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "jaeger-antiship",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8C%8E%E5%85%B5%E7%BA%A7-%E9%87%8D%E5%9E%8B%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Jaeger",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "jaeger-antiship",
+    "field": "antiShip",
+    "old": 11700,
+    "bwiki": 3000,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8C%8E%E5%85%B5%E7%BA%A7-%E9%87%8D%E5%9E%8B%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Jaeger",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "jaeger-antiship",
+    "field": "antiAir",
+    "old": 535,
+    "bwiki": 1500,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8C%8E%E5%85%B5%E7%BA%A7-%E9%87%8D%E5%9E%8B%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Jaeger",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "jaeger-antiship",
+    "field": "siege",
+    "old": 1803,
+    "bwiki": 273,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8C%8E%E5%85%B5%E7%BA%A7-%E9%87%8D%E5%9E%8B%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Jaeger",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "predator-aa",
+    "field": "hp",
+    "seed": 67730,
+    "bwiki": 76190,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8B%A9%E7%8C%8E%E8%80%85%E7%BA%A7-%E9%98%B2%E7%A9%BA%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 67730,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Predator",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "predator-aa",
+    "field": "hp",
+    "old": 67730,
+    "bwiki": 76190,
+    "fandom": 67730,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8B%A9%E7%8C%8E%E8%80%85%E7%BA%A7-%E9%98%B2%E7%A9%BA%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Predator",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "predator-aa",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8B%A9%E7%8C%8E%E8%80%85%E7%BA%A7-%E9%98%B2%E7%A9%BA%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Predator",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "predator-aa",
+    "field": "antiShip",
+    "old": 1200,
+    "bwiki": 600,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8B%A9%E7%8C%8E%E8%80%85%E7%BA%A7-%E9%98%B2%E7%A9%BA%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Predator",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "predator-aa",
+    "field": "antiAir",
+    "old": 4232,
+    "bwiki": 1988,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E7%8B%A9%E7%8C%8E%E8%80%85%E7%BA%A7-%E9%98%B2%E7%A9%BA%E8%BD%BD%E6%9C%BA%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Predator",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "kccpv2-railgun",
+    "field": "hp",
+    "seed": 46260,
+    "bwiki": 52040,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/KCCPV2.0-%E8%BD%BB%E5%9E%8B%E8%BD%A8%E9%81%93%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 46260,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "kccpv2-railgun",
+    "field": "hp",
+    "old": 46260,
+    "bwiki": 52040,
+    "fandom": 46260,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/KCCPV2.0-%E8%BD%BB%E5%9E%8B%E8%BD%A8%E9%81%93%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "kccpv2-railgun",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/KCCPV2.0-%E8%BD%BB%E5%9E%8B%E8%BD%A8%E9%81%93%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "kccpv2-railgun",
+    "field": "antiShip",
+    "old": 10285,
+    "bwiki": 9604,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/KCCPV2.0-%E8%BD%BB%E5%9E%8B%E8%BD%A8%E9%81%93%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "kccpv2-railgun",
+    "field": "antiAir",
+    "old": 1860,
+    "bwiki": 1020,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/KCCPV2.0-%E8%BD%BB%E5%9E%8B%E8%BD%A8%E9%81%93%E7%82%AE%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "xt20-support",
+    "field": "cp",
+    "seed": 14,
+    "bwiki": 14,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/XT-20%E7%BA%A7-TE-%E6%94%AF%E6%8F%B4%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 18,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/XT-20",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "xt20-support",
+    "field": "hp",
+    "seed": 57510,
+    "bwiki": 57510,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/XT-20%E7%BA%A7-TE-%E6%94%AF%E6%8F%B4%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandom": 51120,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/XT-20",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "xt20-support",
+    "field": "energyResistancePct",
+    "old": 0,
+    "bwiki": 10,
+    "fandom": 10,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/XT-20%E7%BA%A7-TE-%E6%94%AF%E6%8F%B4%E5%B7%A1%E6%B4%8B%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/XT-20",
+    "status": "repaired_in_db"
+  },
+  {
+    "slug": "warspite",
+    "field": "hp",
+    "seed": null,
+    "bwiki": 284970,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%AD%A2%E6%88%98%E7%BA%A7-%E6%94%BB%E5%9D%9A%E6%88%98%E5%88%97%E8%88%B0",
+    "fandom": 277200,
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Warspite",
+    "status": "wiki_diff_prefer_bwiki"
+  },
+  {
+    "slug": "warspite",
+    "field": "antiAir",
+    "old": 1530,
+    "bwiki": 3825,
+    "fandom": null,
+    "bwikiUrl": "https://wiki.biligame.com/wjdlglr/%E6%AD%A2%E6%88%98%E7%BA%A7-%E6%94%BB%E5%9D%9A%E6%88%98%E5%88%97%E8%88%B0",
+    "fandomUrl": "https://infinite-lagrange.fandom.com/wiki/Warspite",
+    "status": "repaired_in_db"
+  }
+]

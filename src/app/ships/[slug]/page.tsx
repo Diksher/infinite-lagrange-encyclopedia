@@ -287,7 +287,7 @@ export default async function ShipDetailPage({
               { label: 'Очки командования (CP)', value: ship.cp !== null ? String(ship.cp) : 'Н/Д' },
               { label: 'Прочность корпуса (HP)', value: ship.hp !== null ? ship.hp.toLocaleString('ru-RU') : 'Н/Д' },
               { label: 'Физическая броня', value: ship.armor !== null ? String(ship.armor) : 'Н/Д' },
-              { label: 'Энергощит', value: ship.energyShield !== null ? `${ship.energyShield}%` : 'Н/Д' },
+              { label: 'Сопрот. энергии (%)', value: ship.energyResistancePct !== null ? `${ship.energyResistancePct}%` : 'Н/Д' },
               { label: 'Скорость круиза', value: ship.cruise != null ? String(ship.cruise) : 'Н/Д' },
               { label: 'Скорость варпа', value: ship.warp != null ? String(ship.warp) : 'Н/Д' },
               { label: 'Ряд построения', value: ROW_LABEL[ship.row] ?? ship.row },

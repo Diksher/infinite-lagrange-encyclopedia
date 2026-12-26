@@ -1,0 +1,80 @@
+{
+  "source": "Moegirlpedia",
+  "baseUrl": "https://zh.moegirl.org.cn/%E6%98%9F%E9%99%85%E7%8C%8E%E4%BA%BA",
+  "categoryUrl": "https://zh.moegirl.org.cn/Category:%E6%98%9F%E9%99%85%E7%8C%8E%E4%BA%BA",
+  "accessMethod": "HTML (fetch_page); MediaWiki API returned action-notallowed",
+  "fetchedAt": "2026-12-26",
+  "pages": [
+    {
+      "key": "main",
+      "url": "https://zh.moegirl.org.cn/%E6%98%9F%E9%99%85%E7%8C%8E%E4%BA%BA",
+      "notes": "Game overview, 6 major corporations (Hayreddin, Antonios, Jupiter, NOMA, Thunderbolt, Pangu), agreements, base levels 1-10, currencies; warns lists may be outdated (81 permanent blueprints cited)."
+    },
+    {
+      "key": "ship-guide",
+      "url": "https://zh.moegirl.org.cn/%E6%98%9F%E9%99%85%E7%8C%8E%E4%BA%BA/%E8%88%B0%E8%88%B9%E6%8C%87%E5%8D%97",
+      "lastEdited": "2026-08-28",
+      "notes": "Fleet meta guide (845 speed fleet, tank fleet), class recommendations."
+    },
+    {
+      "key": "fg300",
+      "url": "https://zh.moegirl.org.cn/FG300%E5%9E%8B",
+      "lastEdited": "2026-08-28",
+      "notes": "FG300 A=10530 HP (5 arm), B=12540 HP (15 arm), C=12540 HP (5 arm); missing infobox template warning."
+    },
+    {
+      "key": "xenostinger",
+      "url": "https://zh.moegirl.org.cn/%E5%88%BA%E6%B0%B4%E6%AF%8D%E7%BA%A7",
+      "notes": "XenoStinger A-variant only (10530 HP, 5 arm, 8 CP); incomplete (missing B/C)."
+    }
+  ],
+  "shipMentions": [
+    "fg300",
+    "xenostinger",
+    "reliat",
+    "eris",
+    "tundra",
+    "ceres",
+    "aldabra",
+    "cas066",
+    "chimera",
+    "callisto",
+    "io",
+    "light-cone",
+    "conamara-chaos",
+    "spear-of-uranus",
+    "constantine-the-great",
+    "shield-of-plutus",
+    "cv3000",
+    "marshal-crux",
+    "solar-whale",
+    "fsv830",
+    "ediacaran",
+    "mistral",
+    "vitas-a021",
+    "vitas-b010",
+    "strix-a100",
+    "nebula-chaser",
+    "cv-t800",
+    "void-elfin",
+    "shadow-of-the-somme",
+    "noma-m470",
+    "taurus",
+    "guardian",
+    "jaeger",
+    "dubhe",
+    "thunderous-radiance",
+    "mare-imbrium",
+    "mare-tranquillitatis",
+    "carilion",
+    "winged-hussar",
+    "balancer-anderson-sc020",
+    "thunderbolt-v022",
+    "rb7-13",
+    "cellular-defender",
+    "skylance",
+    "mizar",
+    "predator",
+    "kccpv2"
+  ]
+}

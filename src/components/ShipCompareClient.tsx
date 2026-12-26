@@ -68,7 +68,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
     { label: 'CP (актуальный)', getVal: (s) => s.cp, higherBetter: false },
     { label: 'Прочность (HP)', getVal: (s) => s.hp, higherBetter: true },
     { label: 'Броня (физ.)', getVal: (s) => s.armor, higherBetter: true },
-    { label: 'Энергощит (%)', getVal: (s) => s.energyShield, higherBetter: true },
+    { label: 'Сопрот. энергии (%)', getVal: (s) => s.energyResistancePct, higherBetter: true },
     { label: 'HP на 1 CP', getVal: (s) => (s.hp && s.cp ? Math.round(s.hp / s.cp) : null), higherBetter: true },
     { label: 'Скорость круиза', getVal: (s) => s.cruise ?? null, higherBetter: true },
     { label: 'Скорость варпа', getVal: (s) => s.warp ?? null, higherBetter: true },

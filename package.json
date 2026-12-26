@@ -9,6 +9,7 @@
     "start": "next start -H 0.0.0.0 -p 3000",
     "validate": "node scripts/validate-data.mjs",
     "test:validate": "node --test scripts/validate-data.test.mjs",
+    "build:catalog": "node scripts/build-ship-catalog.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

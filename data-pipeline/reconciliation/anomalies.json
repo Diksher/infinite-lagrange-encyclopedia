@@ -1,0 +1,123 @@
+[
+  {
+    "type": "bwiki_copy_paste_typo_fixed",
+    "source": "bwiki",
+    "page": "FG300型-侦察护卫舰",
+    "url": "https://wiki.biligame.com/wjdlglr/FG300%E5%9E%8B-%E4%BE%A6%E5%AF%9F%E6%8A%A4%E5%8D%AB%E8%88%B0",
+    "detail": "BWIKI EN field erroneously read \"FG300 - Multi-Role Type\", normalized to \"FG300 - Recon Frigate\"."
+  },
+  {
+    "type": "skipped_blank_page",
+    "source": "bwiki",
+    "title": "灼热级",
+    "reason": "Empty hull placeholder/redirect"
+  },
+  {
+    "type": "fandom_copy_paste_hp",
+    "source": "fandom",
+    "slug": "indefatigable",
+    "detail": "Fandom infobox lists 185,720 HP (actually Shield of Plutus HP); BWIKI, NamuWiki, and Fandom /wiki/Battlecruiser summary agree on 136,510 HP."
+  },
+  {
+    "type": "fandom_version_mixup_hp",
+    "source": "fandom",
+    "slug": "warspite",
+    "detail": "Fandom infobox puts Modified Version HP (277,200) onto Base Warspite (270 armor, 45 CP, 5% eRes, 220 cruise). BWIKI confirms Base = 284,970 HP and Modified = 277,200 HP."
+  },
+  {
+    "type": "fandom_merged_infobox_outdated_hp",
+    "source": "fandom",
+    "slug": "xt20-support",
+    "detail": "Fandom merges 3 XT-20 variants and lists outdated 51,120 HP; BWIKI confirms 57,510 HP and 14 CP for Support (Variant C)."
+  },
+  {
+    "type": "seed_variant_cross_contamination",
+    "source": "seed",
+    "slug": "jaeger-antiship",
+    "detail": "Original seed mixed Variant A (Heavy Aircraft, 20 CP) role/name with Variant B (Heavy Cannon, 18 CP, 11,700 AS, 535 AA, 1,803 siege) stats."
+  },
+  {
+    "type": "buff_multiplier_signature",
+    "slug": "taurus-assault",
+    "field": "hp",
+    "seedValue": 48036,
+    "bwikiValue": 40030,
+    "ratio": 1.2,
+    "matchedMultiplier": 1.2
+  },
+  {
+    "type": "skipped_duplicate_page",
+    "source": "bwiki",
+    "title": "凛冽级-TE-导弹驱逐舰（1）",
+    "nameEn": "Boreas - Missile Destroyer (TE)"
+  },
+  {
+    "type": "skipped_duplicate_page",
+    "source": "bwiki",
+    "title": "全能级-TE-离子炮巡洋舰（1）",
+    "nameEn": "Star Sweeper - Ion Cannon Cruiser (TE)"
+  },
+  {
+    "type": "skipped_duplicate_page",
+    "source": "bwiki",
+    "title": "XT-20级-护航巡洋舰（1）",
+    "nameEn": "XT-20 - Escort Cruiser"
+  },
+  {
+    "type": "skipped_duplicate_page",
+    "source": "bwiki",
+    "title": "XT-20级-载机巡洋舰（1）",
+    "nameEn": "XT-20 - Aircraft Cruiser"
+  },
+  {
+    "type": "skipped_duplicate_page",
+    "source": "bwiki",
+    "title": "灼热级-TE-重型火炮突击舰（1）",
+    "nameEn": "Helios - Heavy Cannon Assault Ship (TE)"
+  },
+  {
+    "type": "duplicate_bwiki_en_name",
+    "hullKey": "boreas",
+    "nameEn": "Boreas - Missile Destroyer (TE)",
+    "pages": [
+      "凛冽级-TE-导弹驱逐舰",
+      "凛冽级-TE-导弹驱逐舰（1）"
+    ]
+  },
+  {
+    "type": "duplicate_bwiki_en_name",
+    "hullKey": "star-sweeper",
+    "nameEn": "Star Sweeper - Ion Cannon Cruiser (TE)",
+    "pages": [
+      "全能级-TE-离子炮巡洋舰",
+      "全能级-TE-离子炮巡洋舰（1）"
+    ]
+  },
+  {
+    "type": "duplicate_bwiki_en_name",
+    "hullKey": "xt-20",
+    "nameEn": "XT-20 - Escort Cruiser",
+    "pages": [
+      "XT-20级-护航巡洋舰",
+      "XT-20级-护航巡洋舰（1）"
+    ]
+  },
+  {
+    "type": "duplicate_bwiki_en_name",
+    "hullKey": "xt-20",
+    "nameEn": "XT-20 - Aircraft Cruiser",
+    "pages": [
+      "XT-20级-载机巡洋舰",
+      "XT-20级-载机巡洋舰（1）"
+    ]
+  },
+  {
+    "type": "duplicate_bwiki_en_name",
+    "hullKey": "helios",
+    "nameEn": "Helios - Heavy Cannon Assault Ship",
+    "pages": [
+      "灼热级-重型火炮突击舰",
+      "灼热级-重炮突击舰"
+    ]
+  }
+]

@@ -64,6 +64,27 @@ const metaSchema = z.object({
     .optional(),
 });
 
+const CJK_RE = /[\u4e00-\u9fff\u3040-\u30ff]/;
+const catalogStatusEnum = z.enum(['active', 'temporary_te', 'beta_archived', 'npc', 'unreleased']);
+const shipPoolEnum = z.enum(['starter', 'permanent', 're', 'te', 'sp', 'beta', 'civilian', 'npc']);
+const nameRuStatusEnum = z.enum(['verified', 'needs_verification']);
+const confidenceEnum = z.enum(['high', 'medium_prefer_newer', 'conflict', 'single_source']);
+
+const provenanceSchema = z.object({
+  confidence: confidenceEnum,
+  verifiedAt: isoDate,
+  sources: z
+    .array(
+      z.object({
+        wiki: z.enum(['bwiki', 'fandom', 'moegirlpedia', 'official']),
+        url: z.string().refine(isValidHttpUrl, 'Expected valid provenance URL'),
+        revisionDate: isoDate,
+        fields: z.array(z.string().min(1)).min(1),
+      }),
+    )
+    .min(1),
+});
+
 const shipSchema = z.object({
   id: z.string().min(1),
   slug: z.string().regex(slugRe),
@@ -77,7 +98,7 @@ const shipSchema = z.object({
   cp: nonNegNullable,
   hp: nonNegNullable,
   armor: nonNegNullable,
-  energyShield: z.number().finite().min(0).max(100).nullable(),
+  energyResistancePct: z.number().finite().min(0).max(100).nullable(),
   storage: z.number().finite().min(0),
   cruise: nonNegNullable.optional(),
   warp: nonNegNullable.optional(),
@@ -87,6 +108,12 @@ const shipSchema = z.object({
   f2pRating: z.enum(['S', 'A', 'B', 'C']),
   starterGuaranteed: z.boolean(),
   variantCode: z.enum(['A', 'B', 'C']).optional(),
+  hullKey: z.string().min(1),
+  catalogStatus: catalogStatusEnum,
+  pool: shipPoolEnum,
+  releaseDate: isoDate.nullable().optional(),
+  nameRuStatus: nameRuStatusEnum,
+  provenance: provenanceSchema,
   meta: metaSchema,
 });
 
@@ -142,9 +169,13 @@ export function loadWorkspaceDataset(rootDir = process.cwd()) {
   const readText = (rel) => fs.readFileSync(`${rootDir}/${rel}`, 'utf8');
   return {
     ships: readJson('src/data/ships.json'),
+    unreleased: fs.existsSync(`${rootDir}/src/data/unreleased-ships.json`)
+      ? readJson('src/data/unreleased-ships.json')
+      : null,
     guides: readJson('src/data/guides.json'),
     glossary: readJson('src/data/glossary.json'),
     checklist: readJson('src/data/checklist.json'),
+    sourcesRawText: readText('src/data/sources.ts'),
     sources: parseSourcesTs(readText('src/data/sources.ts')),
     factionsText: readText('src/data/factions.ts'),
     modulesText: readText('src/data/modules.ts'),
@@ -311,16 +342,51 @@ export function validateDataset(ds) {
     }
   }
 
+  // CJK prohibition gate across all data payloads
+  for (const [label, content] of [
+    ['ships.json', JSON.stringify(ds.ships)],
+    ['unreleased-ships.json', ds.unreleased ? JSON.stringify(ds.unreleased) : ''],
+    ['guides.json', JSON.stringify(ds.guides)],
+    ['glossary.json', JSON.stringify(ds.glossary)],
+    ['sources.ts', ds.sourcesRawText ?? ''],
+    ['factions.ts', ds.factionsText],
+  ]) {
+    if (CJK_RE.test(content)) err('CJK_FORBIDDEN', `Forbidden CJK character detected in ${label}`);
+  }
+
+  // Unreleased separation gate
+  if (ds.unreleased?.items) {
+    for (const u of ds.unreleased.items) {
+      if (u.status !== 'unreleased') err('UNRELEASED_STATUS', `Unreleased entry "${u.slug}" must have status "unreleased"`);
+      if (shipSlugs.has(u.slug)) warn('UNRELEASED_SLUG_OVERLAP', `Unreleased slug "${u.slug}" also appears in ships.json`);
+    }
+  }
+
   // Domain regression guards
   if (ds.ships.length > 5) {
     for (const id of ['taurus-pulse', 'taurus-assault']) {
       const s = ds.ships.find((x) => x.id === id);
       if (s && s.cp !== 11) err('REGRESSION_TAURUS_CP', `${id} CP must be 11 (official 2024-06-25), got ${s.cp}`);
     }
-    for (const id of ['fsv830', 'ediacaran', 'warspite']) {
-      const s = ds.ships.find((x) => x.id === id);
-      if (s && (s.hp !== null || s.armor !== null || s.cp !== null)) {
-        err('REGRESSION_NULL_GUARD', `${id} has unverified numeric CP/HP/Armor`);
+    const taurusB = ds.ships.find((x) => x.id === 'taurus-assault');
+    if (taurusB && taurusB.hp !== 40030) err('REGRESSION_TAURUS_B_HP', `taurus-assault base HP must be 40030 (not buffed 48036), got ${taurusB.hp}`);
+    const slevy = ds.ships.find((x) => x.id === 's-levy9');
+    if (slevy && slevy.hp !== 6000) err('REGRESSION_SLEVY9_HP', `s-levy9 HP must be 6000 (BWIKI + Fandom), got ${slevy.hp}`);
+    const jaeger = ds.ships.find((x) => x.id === 'jaeger-antiship');
+    if (jaeger && jaeger.cp !== 20) err('REGRESSION_JAEGER_CP', `jaeger-antiship CP must be 20 (BWIKI + Fandom), got ${jaeger.cp}`);
+    const callistoB = ds.ships.find((x) => x.id === 'callisto-antiship');
+    if (callistoB && callistoB.cp !== 18) err('REGRESSION_CALLISTO_B_CP', `callisto-antiship CP must be 18 (BWIKI), got ${callistoB.cp}`);
+    const chimeraB = ds.ships.find((x) => x.id === 'chimera-heavy');
+    if (chimeraB && chimeraB.cp !== 18) err('REGRESSION_CHIMERA_B_CP', `chimera-heavy CP must be 18 (BWIKI + Fandom), got ${chimeraB.cp}`);
+    const tb = ds.ships.find((x) => x.id === 'thunderbolt-star');
+    if (tb && tb.cp !== 32) err('REGRESSION_THUNDERBOLT_CP', `thunderbolt-star CP must be 32 (BWIKI), got ${tb.cp}`);
+    const warspite = ds.ships.find((x) => x.id === 'warspite');
+    if (warspite && warspite.catalogStatus !== 'beta_archived') {
+      err('REGRESSION_WARSPITE_STATUS', `warspite must remain catalogStatus="beta_archived", got ${warspite.catalogStatus}`);
+    }
+    for (const s of ds.ships) {
+      if (s.catalogStatus === 'active' && (s.pool === 'npc' || s.pool === 'beta')) {
+        err('POOL_STATUS_MISMATCH', `Ship "${s.slug}" cannot be active with pool="${s.pool}"`);
       }
     }
     for (const dup of ['spear-uranus', 'constantine-great']) {

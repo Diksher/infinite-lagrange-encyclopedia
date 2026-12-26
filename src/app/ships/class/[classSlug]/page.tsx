@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
@@ -61,7 +62,9 @@ export default async function ShipClassPage({
           ← Все классы
         </Link>
       </div>
-      <ShipCatalogClient ships={classShips} initialClass={shipClass} />
+      <Suspense fallback={<div className="portal-card rounded-xl p-8 text-sm text-slate-400">Загрузка...</div>}>
+        <ShipCatalogClient ships={classShips} initialClass={shipClass} />
+      </Suspense>
     </div>
   );
 }

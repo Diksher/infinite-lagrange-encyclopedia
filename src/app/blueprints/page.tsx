@@ -4,6 +4,7 @@ import { ArrowRight, Layers, Sparkles } from 'lucide-react';
 import { SHIPS } from '@/data';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { StatusBadge } from '@/components/StatusBadge';
+import { ShipVisual } from '@/components/ShipVisual';
 
 export const metadata: Metadata = {
   title: 'Чертежи, модификации и система Apex в Infinite Lagrange',
@@ -36,7 +37,7 @@ export default function BlueprintsPage() {
           },
           {
             title: '2. Техноочки (TP) и приоритеты',
-            body: 'Не распыляйте TP на все подряд. Для комфортного применения второго линейного крейсера сообщество рекомендует набрать 200+ TP на основном корпусе.',
+            body: 'Не распыляйте TP на всё подряд. Для комфортного применения второго линейного крейсера сообщество рекомендует набрать 200+ TP на основном корпусе.',
           },
           {
             title: '3. Система уровней Apex',
@@ -72,19 +73,20 @@ export default function BlueprintsPage() {
         <h2 className="text-xl font-bold text-white">Приоритетные корпуса для развития чертежей</h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {apexSpotlight.map((s) => (
-            <Link key={s.slug} href={`/ships/${s.slug}/`} className="portal-card rounded-xl p-4">
-              <div className="flex items-start justify-between gap-2">
-                <div>
-                  <div className="text-sm font-semibold text-white">{s.nameRu}</div>
-                  <div className="font-mono text-[11px] text-slate-400">
+            <Link key={s.slug} href={`/ships/${s.slug}/`} className="portal-card group rounded-xl p-4">
+              <ShipVisual imageUrl={s.imageUrl} alt={s.nameRu} shipClass={s.shipClass} size="card" />
+              <div className="mt-2.5 flex items-start justify-between gap-2">
+                <div className="min-w-0">
+                  <div className="truncate text-sm font-semibold text-white group-hover:text-sky-300">{s.nameRu}</div>
+                  <div className="truncate font-mono text-[11px] text-slate-400">
                     {s.nameEn} · CP {s.cp ?? 'Н/Д'}
                   </div>
                 </div>
-                <span className="rounded border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
+                <span className="shrink-0 rounded border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
                   {s.f2pRating}
                 </span>
               </div>
-              <p className="mt-2 text-xs text-slate-300">{s.role}</p>
+              <p className="mt-1.5 text-xs text-slate-300">{s.role}</p>
               <div className="mt-2.5">
                 <StatusBadge status={s.meta.status} compact />
               </div>

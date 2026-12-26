@@ -68,3 +68,48 @@ export const VERIFICATION_META: Record<
     desc: 'Сохранено для истории изменений; не использовать для актуальной сборки.',
   },
 };
+
+export const FACTION_LABELS: Record<string, string> = {
+  'dawn-accord': 'Соглашение Рассвета',
+  'jupiter-industries': 'Юпитер Индастриз',
+  'noma-shipping': 'НОМА Шиппинг',
+  'antonios-consortium': 'Консорциум Антониос',
+  'hayreddin-clan': 'Клан Хайреддина',
+  'sacrum-chu': 'Империум Сакрум Чу',
+};
+
+export const FLEET_CATEGORY_LABELS: Record<string, string> = {
+  pvp: 'PvP',
+  pve: 'PvE / фарм',
+  'anti-capital': 'Против БК и тяж. кораблей',
+  'anti-air': 'Противовоздушный (ПВО)',
+  'anti-small': 'Против малых целей',
+  defense: 'Оборона',
+  siege: 'Осада',
+  support: 'Поддержка / ремонт',
+  economy: 'Экономика и добыча',
+};
+
+export const GUIDE_CATEGORY_LABELS: Record<string, string> = {
+  start: 'Старт',
+  economy: 'Экономика',
+  combat: 'Бой и флот',
+  systems: 'Системы игры',
+  equipment: 'Снаряжение',
+  template: 'Шаблон',
+};
+
+export const GUIDE_LEVEL_LABELS: Record<string, string> = {
+  beginner: 'Для новичка',
+  intermediate: 'Средний уровень',
+  advanced: 'Продвинутый',
+};
+
+export const GLOSSARY_CATEGORY_LABELS: Record<string, string> = {
+  mechanics: 'Механики',
+  combat: 'Бой',
+  economy: 'Экономика',
+  ships: 'Корабли',
+  seasons: 'Сезоны',
+};
+

@@ -3,7 +3,7 @@
 Русскоязычный портал-энциклопедия по **Infinite Lagrange (Star Hunter)** на **Next.js 15 App Router + TypeScript + Tailwind CSS** (131 статическая SSG-страница).
 
 ## Основные разделы и инструменты
-- **База кораблей (`/ships/`)** — 74 уникальных корабля и модификации со статусами достоверности (`official`, `community_tested`, `needs_verification`, `outdated`), историей изменений (`Taurus CP: 8 → 11` после `2024-06-25`), честными `Н/Д` для отсутствующих данных (`FSV830`, `Ediacaran`, `Warspite`) и 10 страницами классов.
+- **База кораблей (`/ships/`)** — 72 уникальных корабля и модификации со статусами достоверности (`official`, `community_tested`, `needs_verification`, `outdated`), сравнением типов `A / B / C`, историей изменений (`Taurus CP: 8 → 11` после `2024-06-25`), честными `Н/Д` для отсутствующих данных (`FSV830`, `Ediacaran`, `Warspite`) и 10 страницами классов.
 - **Инструменты:** Конструктор флота (`/tools/builder/`), Сравнение кораблей (`/tools/compare/`), Калькулятор брони и TP (`/tools/tp-calc/`), Поиск контрмер (`/tools/counters/`).
 - **Энциклопедия:** Модули и Core Parts (`/modules/`), Чертежи и Apex (`/blueprints/`), Готовые сборки (`/fleet/`), Механики (`/mechanics/`), Гайды (`/guides/`), Фракции (`/factions/`), Обновления 2023–2026 (`/updates/`), Чек-лист (`/checklist/`), Глоссарий (`/glossary/`), Глобальный поиск (`Ctrl+K` / `/search/`).
 - **Панель аудита данных (`/admin/`, `noindex, nofollow`)** — очередь проверок, экспорт CSV/JSON и валидация черновиков JSON.

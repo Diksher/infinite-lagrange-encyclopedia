@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight, Check, GitCompare, Wrench, X } from 'lucide-react';
 import { FLEET_BUILDS, MODULES, PATCH_UPDATES, SHIPS, getFactionById, getShipBySlug } from '@/data';
-import { CLASS_META, FACTION_LABELS, SITE_URL } from '@/lib/site';
+import { CLASS_META, FACTION_LABELS, SITE_URL, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EntityMetaPanel, StatusBadge } from '@/components/StatusBadge';
 import { ShipVisual } from '@/components/ShipVisual';
@@ -52,7 +52,13 @@ export default async function ShipDetailPage({
   );
   const relatedModules = MODULES.filter((m) => m.compatibleShips.includes(ship.slug));
   const relatedUpdates = PATCH_UPDATES.filter((u) => u.affectedShipSlugs.includes(ship.slug));
-  const peerShips = SHIPS.filter((s) => s.shipClass === ship.shipClass && s.slug !== ship.slug).slice(0, 4);
+  const peerShips = SHIPS.filter((s) => s.shipClass === ship.shipClass && s.slug !== ship.slug && (!ship.hullKey || s.hullKey !== ship.hullKey)).slice(0, 4);
+  const variantOrder: Record<string, number> = { A: 0, B: 1, C: 2 };
+  const siblingVariants = ship.hullKey
+    ? SHIPS.filter((s) => s.hullKey === ship.hullKey).sort(
+        (a, b) => (variantOrder[a.variantCode ?? ''] ?? 9) - (variantOrder[b.variantCode ?? ''] ?? 9),
+      )
+    : [];
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -94,6 +100,13 @@ export default async function ShipDetailPage({
               <span className="rounded border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
                 F2P {ship.f2pRating}
               </span>
+              {ship.variantCode && (
+                <span
+                  className={`rounded border px-2 py-0.5 font-mono text-[11px] font-bold ${VARIANT_BADGE_STYLES[ship.variantCode] ?? 'border-slate-700 bg-slate-800 text-slate-300'}`}
+                >
+                  Тип {ship.variantCode}
+                </span>
+              )}
               {ship.starterGuaranteed && (
                 <span className="rounded border border-cyan-400/40 bg-cyan-500/15 px-2 py-0.5 font-mono text-[11px] font-semibold text-cyan-200">
                   Стартовый корабль
@@ -135,6 +148,134 @@ export default async function ShipDetailPage({
           </div>
         </div>
       </section>
+
+      {/* Variant Switcher & Side-by-Side Comparison (A / B / C) */}
+      {siblingVariants.length >= 2 && (
+        <section className="portal-card space-y-5 rounded-2xl border-sky-400/25 p-5 sm:p-6">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="text-lg font-bold text-white sm:text-xl">
+                Типы и различия этого корпуса ({siblingVariants.length})
+              </h2>
+              <p className="mt-1 text-xs text-slate-400">
+                Выберите вариант или сравните, чем один тип лучше другого. Лучший показатель в строке выделен зелёным.
+              </p>
+            </div>
+            <Link
+              href={`/tools/compare/?ships=${siblingVariants.map((v) => v.slug).join(',')}`}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-sky-400/40 bg-sky-500/15 px-3 py-1.5 text-xs font-semibold text-sky-300 hover:bg-sky-500 hover:text-slate-950"
+            >
+              <GitCompare className="h-3.5 w-3.5" />
+              Сравнить все типы
+            </Link>
+          </div>
+
+          {/* Switcher Pills */}
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {siblingVariants.map((v) => {
+              const isCurrent = v.slug === ship.slug;
+              return (
+                <Link
+                  key={v.slug}
+                  href={`/ships/${v.slug}/`}
+                  className={`rounded-xl border p-3.5 transition ${
+                    isCurrent
+                      ? 'border-sky-400 bg-sky-500/15 ring-1 ring-sky-400/40'
+                      : 'border-slate-800 bg-slate-950/60 hover:border-sky-400/45'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span
+                      className={`rounded border px-2 py-0.5 font-mono text-[11px] font-bold ${VARIANT_BADGE_STYLES[v.variantCode ?? 'A'] ?? ''}`}
+                    >
+                      Тип {v.variantCode ?? '—'}
+                    </span>
+                    <span className="font-mono text-[11px] text-amber-300">
+                      {v.cp ?? 'Н/Д'} CP
+                    </span>
+                  </div>
+                  <div className="mt-2 text-sm font-semibold text-white">
+                    {v.variantRu}
+                    {isCurrent && <span className="ml-1.5 text-[11px] font-normal text-sky-300">(открыт)</span>}
+                  </div>
+                  <div className="mt-1 text-[11px] text-slate-400">{v.role}</div>
+                  {v.variantAdvice && (
+                    <p className="mt-2 border-t border-slate-800/80 pt-2 text-[11px] leading-relaxed text-slate-300">
+                      <strong className="text-emerald-300">Чем лучше:</strong> {v.variantAdvice}
+                    </p>
+                  )}
+                </Link>
+              );
+            })}
+          </div>
+
+          {/* Side-by-Side Stats Table */}
+          <div className="overflow-x-auto rounded-xl border border-slate-800/90">
+            <table className="w-full min-w-[520px] border-collapse text-left text-xs">
+              <thead>
+                <tr className="border-b border-slate-800 bg-slate-950/80">
+                  <th className="p-3 font-mono text-[11px] uppercase text-slate-400">Параметр</th>
+                  {siblingVariants.map((v) => (
+                    <th key={v.slug} className={`p-3 ${v.slug === ship.slug ? 'text-sky-300' : 'text-white'}`}>
+                      Тип {v.variantCode} · {v.variantRu}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { label: 'Очки командования (CP)', fn: (v: typeof ship) => v.cp, higherBetter: false },
+                  { label: 'Прочность (HP)', fn: (v: typeof ship) => v.hp, higherBetter: true },
+                  { label: 'Физическая броня', fn: (v: typeof ship) => v.armor, higherBetter: true },
+                  { label: 'HP на 1 CP', fn: (v: typeof ship) => (v.hp && v.cp ? Math.round(v.hp / v.cp) : null), higherBetter: true },
+                  { label: 'Скорость круиза', fn: (v: typeof ship) => v.cruise ?? null, higherBetter: true },
+                  { label: 'Скорость варпа', fn: (v: typeof ship) => v.warp ?? null, higherBetter: true },
+                  { label: 'Анти-корабль (огн. мощь)', fn: (v: typeof ship) => v.antiShip ?? null, higherBetter: true },
+                  { label: 'ПВО (Anti-Air)', fn: (v: typeof ship) => v.antiAir ?? null, higherBetter: true },
+                  { label: 'Осада (Siege)', fn: (v: typeof ship) => v.siege ?? null, higherBetter: true },
+                  { label: 'Ряд построения', fn: (v: typeof ship) => ROW_LABEL[v.row] ?? v.row },
+                ].map((row) => {
+                  const nums = siblingVariants
+                    .map((v) => row.fn(v))
+                    .filter((x): x is number => typeof x === 'number');
+                  const allSame = nums.length >= 2 && nums.every((x) => x === nums[0]);
+                  const best =
+                    nums.length >= 2 && !allSame && row.higherBetter !== undefined
+                      ? row.higherBetter
+                        ? Math.max(...nums)
+                        : Math.min(...nums)
+                      : null;
+                  return (
+                    <tr key={row.label} className="border-b border-slate-800/60 hover:bg-slate-900/40">
+                      <td className="p-3 font-medium text-slate-300">{row.label}</td>
+                      {siblingVariants.map((v) => {
+                        const val = row.fn(v);
+                        const isBest = best !== null && typeof val === 'number' && val === best;
+                        return (
+                          <td
+                            key={v.slug}
+                            className={`p-3 font-mono tabular-nums ${
+                              isBest ? 'font-bold text-emerald-300' : 'text-slate-200'
+                            }`}
+                          >
+                            {val === null ? (
+                              <span className="text-slate-500">Н/Д</span>
+                            ) : typeof val === 'number' ? (
+                              val.toLocaleString('ru-RU')
+                            ) : (
+                              val
+                            )}
+                          </td>
+                        );
+                      })}
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
 
       {/* Core Stats Table */}
       <section className="grid gap-6 lg:grid-cols-3">

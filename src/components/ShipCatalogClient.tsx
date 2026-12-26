@@ -5,7 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { Filter, GitCompare, Search, Sparkles } from 'lucide-react';
 import type { ShipClass, ShipRecord, VerificationStatus } from '@/lib/schema';
-import { CLASS_META, FACTION_LABELS } from '@/lib/site';
+import { CLASS_META, FACTION_LABELS, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
 import { ShipVisual } from './ShipVisual';
 
@@ -34,6 +34,7 @@ export function ShipCatalogClient({
   const [query, setQuery] = useState('');
   const [classFilter, setClassFilter] = useState<string>(initialClass ?? 'all');
   const [tierFilter, setTierFilter] = useState<string>('all');
+  const [variantFilter, setVariantFilter] = useState<string>('all');
   const [statusFilter, setStatusFilter] = useState<VerificationStatus | 'all'>('all');
   const [starterOnly, setStarterOnly] = useState(false);
   const [sortBy, setSortBy] = useState<'tier' | 'cp' | 'hp' | 'name'>('tier');
@@ -43,6 +44,13 @@ export function ShipCatalogClient({
   }, [searchParams]);
 
   const starterCount = useMemo(() => ships.filter((s) => s.starterGuaranteed).length, [ships]);
+  const hullCounts = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const s of ships) {
+      if (s.hullKey) map.set(s.hullKey, (map.get(s.hullKey) ?? 0) + 1);
+    }
+    return map;
+  }, [ships]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -50,10 +58,11 @@ export function ShipCatalogClient({
       if (starterOnly && !s.starterGuaranteed) return false;
       if (classFilter !== 'all' && s.shipClass !== classFilter) return false;
       if (tierFilter !== 'all' && s.f2pRating !== tierFilter) return false;
+      if (variantFilter !== 'all' && s.variantCode !== variantFilter) return false;
       if (statusFilter !== 'all' && s.meta.status !== statusFilter) return false;
       if (q) {
         const factionRu = FACTION_LABELS[s.factionId] ?? s.factionId;
-        const hay = `${s.nameRu} ${s.nameEn} ${s.role} ${s.factionId} ${factionRu} ${s.aliases.join(' ')}`.toLowerCase();
+        const hay = `${s.nameRu} ${s.nameEn} ${s.variantRu} ${s.role} ${s.factionId} ${factionRu} ${s.aliases.join(' ')}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -66,7 +75,7 @@ export function ShipCatalogClient({
       if (sortBy === 'hp') return (b.hp ?? -1) - (a.hp ?? -1);
       return a.nameRu.localeCompare(b.nameRu, 'ru');
     });
-  }, [ships, query, classFilter, tierFilter, statusFilter, starterOnly, sortBy]);
+  }, [ships, query, classFilter, tierFilter, variantFilter, statusFilter, starterOnly, sortBy]);
 
   return (
     <div className="space-y-5">
@@ -121,6 +130,16 @@ export function ShipCatalogClient({
               <option value="A">Тир A</option>
               <option value="B">Тир B</option>
               <option value="C">Тир C</option>
+            </select>
+            <select
+              value={variantFilter}
+              onChange={(e) => setVariantFilter(e.target.value)}
+              className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 outline-none focus:border-sky-400"
+            >
+              <option value="all">Все типы (A/B/C)</option>
+              <option value="A">Только тип A</option>
+              <option value="B">Только тип B</option>
+              <option value="C">Только тип C</option>
             </select>
             <select
               value={statusFilter}
@@ -183,11 +202,20 @@ export function ShipCatalogClient({
                     <div className="truncate font-mono text-[11px] text-slate-400">{s.nameEn}</div>
                   </div>
                   <div className="flex shrink-0 flex-col items-end gap-1">
-                    <span
-                      className={`rounded border px-2 py-0.5 font-mono text-xs font-bold ${TIER_STYLES[s.f2pRating] ?? TIER_STYLES.B}`}
-                    >
-                      {s.f2pRating}
-                    </span>
+                    <div className="flex items-center gap-1">
+                      {s.variantCode && (
+                        <span
+                          className={`rounded border px-1.5 py-0.5 font-mono text-[10px] font-bold ${VARIANT_BADGE_STYLES[s.variantCode] ?? 'border-slate-700 bg-slate-800 text-slate-300'}`}
+                        >
+                          Тип {s.variantCode}
+                        </span>
+                      )}
+                      <span
+                        className={`rounded border px-2 py-0.5 font-mono text-xs font-bold ${TIER_STYLES[s.f2pRating] ?? TIER_STYLES.B}`}
+                      >
+                        {s.f2pRating}
+                      </span>
+                    </div>
                     {s.starterGuaranteed && (
                       <span className="rounded bg-cyan-500/15 px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase text-cyan-300">
                         Старт
@@ -201,6 +229,11 @@ export function ShipCatalogClient({
                 </div>
 
                 <p className="text-xs text-slate-300">{s.role}</p>
+                {s.hullKey && (hullCounts.get(s.hullKey) ?? 0) >= 2 && (
+                  <div className="mt-1 font-mono text-[10px] text-sky-400">
+                    Есть сравнение {hullCounts.get(s.hullKey)} типов внутри карточки →
+                  </div>
+                )}
 
                 <div className="mt-3 grid grid-cols-3 gap-2 rounded-lg border border-slate-800/80 bg-slate-950/60 p-2 text-center font-mono text-[11px]">
                   <div>

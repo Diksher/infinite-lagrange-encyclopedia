@@ -13,7 +13,12 @@ export interface LocalizedText {
   en: string;
 }
 
-export type GuideCategory = 'start' | 'economy' | 'combat' | 'systems' | 'template';
+export interface SourceLink {
+  label: string;
+  url: string;
+}
+
+export type GuideCategory = 'start' | 'economy' | 'combat' | 'systems' | 'equipment' | 'template';
 export type GuideLevel = 'beginner' | 'intermediate' | 'advanced';
 export type GuideStatus = 'sample' | 'verified' | 'template';
 
@@ -49,10 +54,17 @@ export interface GuideArticle {
   title: LocalizedText;
   summary: LocalizedText;
   tags: string[];
+  sources?: SourceLink[];
   sections: GuideSection[];
 }
 
-export type ShipClass = 'utility' | 'frigate' | 'destroyer' | 'cruiser' | 'battlecruiser';
+export type ShipClass =
+  | 'utility'
+  | 'frigate'
+  | 'destroyer'
+  | 'cruiser'
+  | 'battlecruiser'
+  | 'carrier';
 export type ShipRow = 'front' | 'mid' | 'back' | 'utility';
 export type F2PRating = 'S' | 'A' | 'B' | 'C';
 
@@ -69,6 +81,8 @@ export interface ShipCardData {
   armor: number | null;
   energyShield: number;
   storage: number;
+  cruise?: number;
+  warp?: number;
   storageNote?: LocalizedText;
   f2pRating: F2PRating;
   starterGuaranteed: boolean;

@@ -22,8 +22,8 @@ export const UI_TEXT = {
     en: 'Search guides, ships, terms, or checklist tasks...',
   },
   searchEmpty: {
-    ru: 'Ничего не найдено. Попробуйте другой запрос (например: FG300, броня, варп).',
-    en: 'No matches found. Try another query (e.g. FG300, armor, warp).',
+    ru: 'Ничего не найдено. Попробуйте другой запрос (например: ST59, броня, платформа).',
+    en: 'No matches found. Try another query (e.g. ST59, armor, platform).',
   },
   searchGroups: {
     guides: { ru: 'Гайды', en: 'Guides' },
@@ -33,24 +33,24 @@ export const UI_TEXT = {
   },
   hero: {
     badge: {
-      ru: 'КАРКАС БАЗЫ ЗНАНИЙ · v0.1 · RU / EN',
-      en: 'KNOWLEDGE BASE SKELETON · v0.1 · RU / EN',
+      ru: 'АКТУАЛЬНАЯ БАЗА 2025–2026 · RU / EN',
+      en: 'UPDATED 2025–2026 KB · RU / EN',
     },
     title: {
       ru: 'Понятный старт в Infinite Lagrange',
       en: 'Clear Start Guide for Infinite Lagrange',
     },
     subtitle: {
-      ru: 'Структурированный каркас сайта с примерами гайдов, базовыми кораблями, сборщиком флота, чек-листом новичка и интерактивным глоссарием. Готов к наполнению вашими материалами.',
-      en: 'A structured website skeleton featuring sample guides, starter ships, a fleet builder, beginner checklist, and interactive glossary. Ready for your own content.',
+      ru: 'Переведённая и проверенная по официальным патчам и Wiki база знаний: гайды, соглашения, оборудование, платформы добычи, корабли, сборщик флота и глоссарий.',
+      en: 'Translated and verified against current patch notes & Wiki: starter guides, agreements, strategic equipment, mining platforms, ships, fleet builder, and glossary.',
     },
     ctaStart: {
       ru: 'Открыть чек-лист старта',
       en: 'Open Starter Checklist',
     },
     ctaGuides: {
-      ru: 'Смотреть примеры гайдов',
-      en: 'Browse Sample Guides',
+      ru: 'Читать гайды',
+      en: 'Browse Guides',
     },
     ctaFleet: {
       ru: 'Собрать флот',
@@ -58,26 +58,26 @@ export const UI_TEXT = {
     },
   },
   overview: {
-    telemetryTitle: { ru: 'Статус каркаса базы', en: 'Knowledge Base Snapshot' },
+    telemetryTitle: { ru: 'Сводка базы знаний', en: 'Knowledge Base Snapshot' },
     metrics: {
-      guides: { ru: 'Примеров гайдов', en: 'Sample Guides' },
+      guides: { ru: 'Актуальных гайдов', en: 'Verified Guides' },
       ships: { ru: 'Карточек кораблей', en: 'Ship Cards' },
       terms: { ru: 'Терминов в словаре', en: 'Glossary Terms' },
       checklist: { ru: 'Ваш прогресс', en: 'Checklist Progress' },
     },
     roadmapTitle: { ru: 'Маршрут новичка', en: 'Beginner Roadmap' },
     roadmapSub: {
-      ru: 'Навигация построена по шагам игрока — от первых минут в системе до осознанного флота.',
-      en: 'Structured around the real player journey — from minute one to your first effective fleet.',
+      ru: 'Навигация построена по шагам игрока — от первых минут в системе до осознанного флота и перехода в хаб.',
+      en: 'Structured around the real player journey — from minute one to your first fleet and entering the hub.',
     },
     modulesTitle: { ru: 'Интерактивные модули', en: 'Interactive Modules' },
     skeletonNoteTitle: {
-      ru: 'Как мы будем наполнять сайт',
-      en: 'How Content Will Be Added',
+      ru: 'Источники и актуальность данных (волна 1)',
+      en: 'Sources & Update Status (Wave 1)',
     },
     skeletonNoteText: {
-      ru: 'Сейчас в разделах размещены выверенные стартовые примеры и один готовый шаблон статьи. Присылайте свои тексты, заметки или правки — я буду сразу добавлять их в оба языка (RU/EN), обновлять карточки кораблей и расширять чек-листы.',
-      en: 'Current sections contain verified starter examples and a ready-to-use article template. Send your notes, drafts, or corrections and they can be plugged right into both RU and EN datasets.',
+      ru: 'Разделы переведены и адаптированы с Infinite Lagrange Fandom Wiki и официальных патч-ноутов (включая обновления 2025–2026: переименование Explorer/Interlocutor/Prospector, удаление Research Agreement 11.06.2025 и обновление интерфейса улучшений от 25.03.2025). Далее можно добавлять оставшиеся корабли, авиацию и ваши авторские гайды.',
+      en: 'Sections are translated and adapted from the Infinite Lagrange Fandom Wiki and official patch notes (covering 2025–2026 updates: Explorer/Interlocutor/Prospector renaming, Research Agreement retirement on 2025-06-11, and the 2025-03-25 Enhancement overhaul). Ready for Wave 2 ships, aircraft, and your custom guides.',
     },
   },
   guides: {
@@ -91,7 +91,8 @@ export const UI_TEXT = {
       start: { ru: 'Старт', en: 'Starter' },
       economy: { ru: 'Экономика', en: 'Economy' },
       combat: { ru: 'Бой и флот', en: 'Combat' },
-      systems: { ru: 'Сезоны', en: 'Seasons' },
+      systems: { ru: 'Сезоны и соглашения', en: 'Seasons & Agreements' },
+      equipment: { ru: 'Оборудование', en: 'Equipment' },
       template: { ru: 'Шаблон', en: 'Template' },
     },
     levels: {
@@ -101,23 +102,24 @@ export const UI_TEXT = {
     },
     statuses: {
       sample: { ru: 'Пример', en: 'Sample' },
-      verified: { ru: 'База', en: 'Core' },
+      verified: { ru: 'Проверено (Wiki)', en: 'Verified (Wiki)' },
       template: { ru: 'Шаблон автора', en: 'Author Template' },
     },
     minRead: { ru: 'мин чтения', en: 'min read' },
-    updated: { ru: 'Обновлено', en: 'Updated' },
+    updated: { ru: 'Проверено', en: 'Verified' },
     toc: { ru: 'Содержание', en: 'Contents' },
+    sourcesTitle: { ru: 'Источники (Wiki / патчи)', en: 'Sources (Wiki / patches)' },
     backToList: { ru: 'К списку гайдов', en: 'All Guides' },
     placeholderTag: {
-      ru: 'Пример структуры — можно заменить вашим текстом',
-      en: 'Sample structure — ready to replace with your text',
+      ru: 'Перевод и адаптация с открытых источников',
+      en: 'Translated & adapted from community Wiki sources',
     },
   },
   ships: {
-    title: { ru: 'Каталог кораблей (примеры)', en: 'Ship Catalog (Examples)' },
+    title: { ru: 'Каталог кораблей', en: 'Ship Catalog' },
     subtitle: {
-      ru: 'Подборка базовых кораблей из старта с проверенными характеристиками. Позже сюда добавится полный список чертежей.',
-      en: 'Core starter ships with verified base stats. Ready to scale up to the full blueprint roster.',
+      ru: 'Проверенные характеристики базовых и топовых кораблей (утилити, фрегаты, эсминцы, крейсеры, лин. крейсеры и авианосцы).',
+      en: 'Verified stats across starter and flagship hulls (utility, frigates, destroyers, cruisers, battlecruisers, and carriers).',
     },
     filterClass: { ru: 'Класс', en: 'Class' },
     filterRow: { ru: 'Ряд', en: 'Row' },
@@ -130,6 +132,7 @@ export const UI_TEXT = {
       destroyer: { ru: 'Эсминец', en: 'Destroyer' },
       cruiser: { ru: 'Крейсер', en: 'Cruiser' },
       battlecruiser: { ru: 'Лин. крейсер', en: 'Battlecruiser' },
+      carrier: { ru: 'Авианосец', en: 'Carrier' },
     },
     rows: {
       front: { ru: 'Передний', en: 'Front' },
@@ -143,11 +146,12 @@ export const UI_TEXT = {
       armor: { ru: 'Броня', en: 'Armor' },
       shield: { ru: 'Энергощит', en: 'Energy Resist' },
       storage: { ru: 'Трюм', en: 'Storage' },
+      speed: { ru: 'Круиз / Варп', en: 'Cruise / Warp' },
     },
     guaranteedBadge: { ru: 'Стартовый', en: 'Starter' },
     addToFleet: { ru: 'Во флот', en: 'Add to Fleet' },
     details: { ru: 'Подробнее', en: 'Inspect' },
-    tpTitle: { ru: 'Куда вкладывать тех-очки (пример)', en: 'TP Priority (Example)' },
+    tpTitle: { ru: 'Приоритет тех-очков', en: 'TP Upgrade Priority' },
     pros: { ru: 'Плюсы', en: 'Strengths' },
     cons: { ru: 'Минусы', en: 'Limitations' },
     emptyShips: { ru: 'По выбранным фильтрам кораблей нет.', en: 'No ships match the selected filters.' },
@@ -155,8 +159,8 @@ export const UI_TEXT = {
   fleet: {
     title: { ru: 'Сборщик флота', en: 'Fleet Builder' },
     subtitle: {
-      ru: 'Прототип калькулятора очков командования (ОК) и распределения кораблей по рядам. Состав сохраняется автоматически.',
-      en: 'Prototype Command Point (CP) and row-distribution planner. Your composition saves automatically.',
+      ru: 'Калькулятор очков командования (ОК) и распределения кораблей по рядам. Состав сохраняется автоматически.',
+      en: 'Command Point (CP) and row-distribution planner. Your composition saves automatically.',
     },
     capLabel: { ru: 'Лимит очков командования', en: 'Command Point Cap' },
     usedLabel: { ru: 'Использовано', en: 'Used' },
@@ -213,8 +217,8 @@ export const UI_TEXT = {
   },
   footer: {
     note: {
-      ru: 'Неофициальный фанатский каркас базы знаний по Infinite Lagrange. Не связан с NetEase Games.',
-      en: 'Unofficial fan knowledge base skeleton for Infinite Lagrange. Not affiliated with NetEase Games.',
+      ru: 'Неофициальная фанатская база знаний по Infinite Lagrange (данные переведены с открытых источников Wiki). Не связана с NetEase Games.',
+      en: 'Unofficial fan knowledge base for Infinite Lagrange (adapted from public Wiki sources). Not affiliated with NetEase Games.',
     },
     savedNotice: {
       ru: 'Прогресс чек-листа, флот и язык сохраняются в localStorage браузера.',

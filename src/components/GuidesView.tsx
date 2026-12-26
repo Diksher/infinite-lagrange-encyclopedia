@@ -3,6 +3,7 @@ import {
   AlertTriangle,
   ArrowLeft,
   Clock,
+  ExternalLink,
   Info,
   Lightbulb,
   Tag,
@@ -23,6 +24,8 @@ const CATEGORY_ORDER: ('all' | GuideCategory)[] = [
   'start',
   'economy',
   'combat',
+  'systems',
+  'equipment',
   'template',
 ];
 
@@ -176,7 +179,13 @@ export function GuidesView({
               <span className="rounded border border-emerald-400/30 bg-emerald-500/10 px-2 py-0.5 text-emerald-300">
                 {t(UI_TEXT.guides.levels[selectedGuide.level], locale)}
               </span>
-              <span className="rounded border border-amber-400/30 bg-amber-500/10 px-2 py-0.5 text-amber-300">
+              <span
+                className={`rounded border px-2 py-0.5 ${
+                  selectedGuide.status === 'verified'
+                    ? 'border-emerald-400/35 bg-emerald-500/10 text-emerald-300'
+                    : 'border-amber-400/30 bg-amber-500/10 text-amber-300'
+                }`}
+              >
                 {t(UI_TEXT.guides.statuses[selectedGuide.status], locale)}
               </span>
               <span className="ml-auto inline-flex items-center gap-1 text-slate-400">
@@ -217,6 +226,28 @@ export function GuidesView({
                 </span>
               ))}
             </div>
+
+            {selectedGuide.sources && selectedGuide.sources.length > 0 && (
+              <div className="mt-5 rounded-lg border border-sky-200/10 bg-slate-950/60 p-4">
+                <div className="mb-2 font-mono text-[11px] uppercase tracking-widest text-slate-400">
+                  {t(UI_TEXT.guides.sourcesTitle, locale)}
+                </div>
+                <div className="flex flex-wrap gap-x-5 gap-y-2">
+                  {selectedGuide.sources.map((src) => (
+                    <a
+                      key={src.url}
+                      href={src.url}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="inline-flex items-center gap-1.5 text-xs font-medium text-sky-400 transition hover:text-sky-300 hover:underline"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5" />
+                      {src.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
           </article>
 
           <aside className="hidden lg:block">
@@ -290,6 +321,8 @@ export function GuidesView({
                   className={`ml-auto rounded border px-2 py-0.5 ${
                     guide.status === 'template'
                       ? 'border-amber-400/35 bg-amber-500/10 text-amber-300'
+                      : guide.status === 'verified'
+                      ? 'border-emerald-400/35 bg-emerald-500/10 text-emerald-300'
                       : 'border-sky-400/25 bg-sky-500/10 text-sky-300'
                   }`}
                 >

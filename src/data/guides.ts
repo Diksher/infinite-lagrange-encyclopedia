@@ -6,7 +6,7 @@ export const GUIDES: GuideArticle[] = [
     code: 'G-01',
     category: 'start',
     level: 'beginner',
-    status: 'sample',
+    status: 'verified',
     readMinutes: 4,
     updated: '2026-12',
     title: {
@@ -14,23 +14,33 @@ export const GUIDES: GuideArticle[] = [
       en: 'First 2 Hours in a System: Fast Start',
     },
     summary: {
-      ru: 'Пример стартового гайда: приоритеты первых уровней базы, запуск добычи и безопасный фарм каперов.',
-      en: 'Sample starter guide covering early base upgrades, mining setup, and safe privateer farming.',
+      ru: 'Оптимальный порядок апгрейдов базы до 2–3 уровня, запуск шахтёров, отключение автовозврата и важные патчи.',
+      en: 'Optimal base upgrade rush toward Lv.2–3, miner setup, auto-return tip, and recent QoL patches.',
     },
     tags: ['start', 'base', 'mining', 'privateers'],
+    sources: [
+      {
+        label: 'Early game strategy — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Early_game_strategy',
+      },
+      {
+        label: 'Official Patch Notes',
+        url: 'https://www.infinitelagrange.com/news/en/',
+      },
+    ],
     sections: [
       {
         id: 'base-rush',
         heading: {
-          ru: '1. Что качать на базе в первую очередь',
+          ru: '1. Приоритеты первых уровней базы',
           en: '1. First Base Upgrade Priorities',
         },
         blocks: [
           {
             type: 'paragraph',
             text: {
-              ru: 'На старте игры ресурсы почти полностью идут из сюжетных миссий, поэтому главная задача — не распыляться на лишние здания и быстрее открыть расширение базы. Как только появятся первые [[utility|служебные корабли]], сразу отправляйте их на ближайшие астероиды с металлом.',
-              en: 'Early resources come mostly from starter missions, so avoid unnecessary buildings and rush base expansion unlocks. As soon as your first [[utility|utility ships]] finish, deploy them on nearby metal nodes immediately.',
+              ru: 'На старте ресурсы почти полностью идут из сюжетных миссий, поэтому не тратьте их на лишние постройки — ускоряйте ключевые условия расширения. Как только появятся первые [[utility|служебные корабли]], сразу ставьте их на ближайшие астероиды.',
+              en: 'Early resources come mainly from starter missions, so avoid distractions and rush base expansion requirements. Deploy your first [[utility|utility ships]] on nearby nodes right away.',
             },
           },
           {
@@ -38,30 +48,30 @@ export const GUIDES: GuideArticle[] = [
             ordered: true,
             items: [
               {
-                ru: 'Для перехода на 2 уровень базы сфокусируйтесь на верфи (Capital Shipyard I до 4 ур.), складе (Warehouse I до 4 ур.) и порте (Generic Port I до 3 ур.).',
-                en: 'To reach Base Level 2, prioritize Capital Shipyard I (Lv.4), Warehouse I (Lv.4), and Generic Port I (Lv.3).',
+                ru: 'Для 2 уровня базы: Capital Shipyard I (4 ур.), Warehouse I (4 ур.), Generic Port I (3 ур.) — открывает 2-ю зону примерно за 40 минут.',
+                en: 'For Base Lv.2: Capital Shipyard I (Lv.4), Warehouse I (Lv.4), Generic Port I (Lv.3) — unlocks Zone 2 in ~40 minutes.',
               },
               {
-                ru: 'Постройте док служебных кораблей 1 уровня — больше 1 уровня на старте не требуется.',
-                en: 'Build a Utility Ship Dockyard Lv.1 — you do not need to push it past Lv.1 right away.',
+                ru: 'Постройте док служебных кораблей 1 уровня (выше 1 ур. на старте не нужно) и сразу выведите 2 шахтёра X8 (1 на пыль, 1 на металл).',
+                en: 'Build Utility Ship Dockyard Lv.1 (no need to push past Lv.1 early) and place 2 X8 miners (1 dust, 1 metal).',
               },
               {
-                ru: 'Отправьте 2 первых шахтёра (при желании добавьте FG300 Recon для быстрого [[warp|варпа]]) на пыль и металл.',
-                en: 'Deploy your first 2 utility ships (optionally paired with FG300 Recon for faster [[warp|warp]]) on dust and metal.',
+                ru: 'Приоритет ресурсов: Металл → Пыль → Кристалл → Дейтерий. Тех-очки шахтёров: Скорость добычи → Варп → Трюм.',
+                en: 'Resource priority: Metal → Dust → Crystal → Deuterium. Utility TP: Mining Speed → Warp → Cargo Space.',
               },
               {
-                ru: 'Приоритет ресурсов на старте: Металл → Пыль → Кристалл → Дейтерий.',
-                en: 'Early resource priority: Metal → Dust → Crystal → Deuterium.',
+                ru: 'Для 3 уровня базы: ускорьте Generic Port II с 1 до 5 уровня остатками инженерных префабов.',
+                en: 'For Base Lv.3: rush Generic Port II (Lv.1→5) with leftover engineering prefabs.',
               },
             ],
           },
           {
             type: 'callout',
             variant: 'tip',
-            title: { ru: 'Лайфхак новичка', en: 'Beginner Tip' },
+            title: { ru: 'Актуальные QoL-улучшения (2024–2026)', en: 'QoL Updates You Should Know' },
             text: {
-              ru: 'Когда фармите [[privateer|каперов]] рядом с базой, отключайте автовозврат флота (Auto-Return). Флот останется на точке, и вы сэкономите кучу времени на перелётах.',
-              en: 'When clearing nearby [[privateer|privateers]], turn off Auto-Return. Your fleet stays on site and saves significant travel time.',
+              ru: 'После патча 18.12.2024 шахтёры автоматически возвращаются на добычу после ремонта! А с 25.12.2024 в модуле управления есть пресеты автораспределения (Balanced / Metal / Crystal / Deuterium) и сохранение списка любимых чертежей (Star Blueprint) между сезонами.',
+              en: 'Since the 2024-12-18 patch, utility ships automatically resume mining after repair! Since 2024-12-25, smart pre-allocation presets (Balanced / Metal / Crystal / Deuterium) and cross-season Star Blueprint lists are also built in.',
             },
           },
         ],
@@ -69,24 +79,15 @@ export const GUIDES: GuideArticle[] = [
       {
         id: 'shield-and-pve',
         heading: {
-          ru: '2. Мирный щит и первые бои',
-          en: '2. Peace Shield & First Battles',
+          ru: '2. Фарм каперов и мирный щит',
+          en: '2. Privateers & Peace Shield',
         },
         blocks: [
           {
             type: 'paragraph',
             text: {
-              ru: 'После завершения обучения вы получите базовый [[peace-shield|мирный щит]]. Помните: ручной щит (3 часа работы / 5 часов откат) блокирует любые ваши атаки, включая нападение на ИИ-каперов. Не включайте его перед фармом.',
-              en: 'Once the tutorial shield expires, remember that the manual [[peace-shield|Peace Shield]] (3h duration / 5h cooldown) prevents launching any attacks — even against AI privateers.',
-            },
-          },
-          {
-            type: 'callout',
-            variant: 'info',
-            title: { ru: 'Заметка к каркасу', en: 'Skeleton Note' },
-            text: {
-              ru: 'Этот раздел служит примером. Здесь можно позже добавить ваши собственные скриншоты, таблицы времени постройки и советы вашего союза.',
-              en: 'This guide is a starter example. Later we can enrich it with your own screenshots, build timers, and squad recommendations.',
+              ru: 'При фарме [[privateer|каперов]] рядом с базой обязательно отключайте автовозврат (Auto-Return) — флот останется на точке между боями. Помните про ручной [[peace-shield|мирный щит]] (3 ч действия / 5 ч откат): он полностью запрещает запускать атаки даже против ИИ-пиратов.',
+              en: 'When farming nearby [[privateer|privateers]], turn off Auto-Return so your fleet stays on site. Remember the manual [[peace-shield|Peace Shield]] (3h active / 5h cooldown) blocks launching any attacks — even against AI pirates.',
             },
           },
         ],
@@ -98,81 +99,89 @@ export const GUIDES: GuideArticle[] = [
     code: 'G-02',
     category: 'economy',
     level: 'beginner',
-    status: 'sample',
-    readMinutes: 3,
+    status: 'verified',
+    readMinutes: 4,
     updated: '2026-12',
     title: {
-      ru: 'Проксима, техфайлы и F2P-стратегия',
-      en: 'Proxima, Tech Files & F2P Strategy',
+      ru: 'Экономика F2P, Проксима и техфайлы (2025–2026)',
+      en: 'F2P Economy, Proxima & Tech Files (2025–2026)',
     },
     summary: {
-      ru: 'На что тратить премиум-валюту без доната, как работают дубликаты чертежей и сброс тех-очков раз в сезон.',
-      en: 'Where free-to-play players should spend Proxima Coin, how blueprint duplicates work, and the seasonal TP reset.',
+      ru: 'Актуальные способы получения чертежей после удаления Research Agreement (июнь 2025), траты Проксима и сброс тех-очков.',
+      en: 'Current blueprint sources after Research Agreement retirement (June 2025), Proxima spending, and TP resets.',
     },
     tags: ['economy', 'proxima', 'f2p', 'tech-files'],
+    sources: [
+      {
+        label: 'Tech files — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Tech_files',
+      },
+      {
+        label: 'Research Agreement (retired 2025-06-11)',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Research_Agreement',
+      },
+    ],
     sections: [
       {
-        id: 'proxima-spending',
+        id: 'ra-retired',
         heading: {
-          ru: 'Куда тратить Проксима-монеты',
-          en: 'Best Ways to Spend Proxima Coin',
+          ru: 'Важное изменение: старое Research Agreement удалено',
+          en: 'Important Update: Research Agreement Retired',
         },
         blocks: [
           {
-            type: 'paragraph',
-            text: {
-              ru: 'Главная цель новичка без доната — стабильно собирать новые [[tech-file|техфайлы]], не сливая [[proxima|Проксима-монеты]] на дорогие ускорения или случайные разовые покупки.',
-              en: 'For free-to-play accounts, steady access to [[tech-file|tech files]] matters far more than spending [[proxima|Proxima Coin]] on impatience speedups.',
-            },
-          },
-          {
-            type: 'table',
-            headers: [
-              { ru: 'Покупка', en: 'Item' },
-              { ru: 'Цена', en: 'Cost' },
-              { ru: 'Совет для новичка', en: 'F2P Verdict' },
-            ],
-            rows: [
-              [
-                { ru: 'Скидочный Black Market Tech File', en: 'Discounted Black Market Tech File' },
-                { ru: '150 Proxima', en: '150 Proxima' },
-                { ru: 'Лучшая ежедневная покупка', en: 'Best recurring daily value' },
-              ],
-              [
-                { ru: 'Tech Point Restoration', en: 'Tech Point Restoration' },
-                { ru: '500 Proxima', en: '500 Proxima' },
-                { ru: '1 раз за сезон, если нужно перенести TP', en: '1 per season for resetting permanent TP' },
-              ],
-              [
-                { ru: 'Dawn Financial Plan', en: 'Dawn Financial Plan' },
-                { ru: '1000 Proxima (возврат >)', en: 'Investment plan' },
-                { ru: 'Окупается при регулярной игре', en: 'High return if playing actively' },
-              ],
-            ],
-          },
-          {
             type: 'callout',
             variant: 'warning',
-            title: { ru: 'Важно про Phase I (стартовый сервер)', en: 'Important Phase I Notice' },
+            title: { ru: 'Патч 11.06.2025', en: '2025-06-11 Patch Notice' },
             text: {
-              ru: 'Не забудьте забрать бесплатный чертёж [[bc|ST59]] на 50-м уровне Partnership Agreement в стартовой системе [[dawn|Dawn]] — этот гарантированный ящик выдаётся только в первом сезоне!',
-              en: 'Be sure to claim the guaranteed [[bc|ST59]] blueprint at Level 50 of the Partnership Agreement during your [[dawn|Beginner System]] — it is Phase I exclusive!',
+              ru: 'Во многих старых гайдах в интернете советуют крутить «Исследовательское соглашение» (Research Agreement за 25 очков). Это устарело — механизм был выведен из игры патчем 11 июня 2025 года! Основной путь получения чертежей — [[tech-file|техфайлы]].',
+              en: 'Older online guides still recommend the 25-point Research Agreement. That advice is outdated — it was retired from the game on 2025-06-11. Randomized [[tech-file|Tech Files]] are now the primary blueprint source.',
             },
           },
         ],
       },
       {
-        id: 'tp-reset-guide',
+        id: 'proxima-spending',
         heading: {
-          ru: 'Временные и постоянные тех-очки',
-          en: 'Temporary vs Permanent Tech Points',
+          ru: 'Куда тратить Проксима-монеты без доната',
+          en: 'Best F2P Proxima Coin Purchases',
         },
         blocks: [
           {
+            type: 'table',
+            headers: [
+              { ru: 'Покупка', en: 'Item' },
+              { ru: 'Цена', en: 'Cost' },
+              { ru: 'Ценность', en: 'Verdict' },
+            ],
+            rows: [
+              [
+                { ru: 'Скидочный Black Market Tech File', en: 'Discounted Black Market Tech File' },
+                { ru: '150 Proxima', en: '150 Proxima' },
+                { ru: 'Лучшая ежедневная покупка (1 раз в день)', en: 'Best recurring daily value (1/day)' },
+              ],
+              [
+                { ru: 'Компанейский ящик (в начале Phase II)', en: 'Star System Limited File (first 3 days)' },
+                { ru: '450 Proxima', en: '450 Proxima' },
+                { ru: 'Даёт 2 TP + 10% шанс чертежа (ограниченные корабли)', en: '2 TP + 10% BP chance for limited hulls' },
+              ],
+              [
+                { ru: 'Tech Point Restoration', en: 'Tech Point Restoration' },
+                { ru: '500 Proxima', en: '500 Proxima' },
+                { ru: 'Сброс постоянных TP (1 шт. за сезон)', en: 'Refunds permanent TP within class (1/season)' },
+              ],
+              [
+                { ru: 'Generic Tech File 2.0 (за uEcoins)', en: 'Generic Tech File 2.0 (uEcoins)' },
+                { ru: '10 000 uEcoins', en: '10,000 uEcoins' },
+                { ru: '10% шанс тех-очка, 3% шанс generic-чертежа', en: '10% generic TP, 3% generic BP chance' },
+              ],
+            ],
+          },
+          {
             type: 'paragraph',
             text: {
-              ru: 'Ошибки с [[tp|тех-очками]] не страшны: опыт из боёв (временные очки) всегда можно перераспределить, а постоянные очки из дубликатов можно сбросить через [[tp-reset|Tech Point Restoration]] в магазине Dawn Point (строго 1 раз за сезон, перенос только внутри одного класса кораблей).',
-              en: 'Early [[tp|Tech Point]] mistakes are recoverable: combat XP points can be reallocated, and permanent points can be refunded with [[tp-reset|Tech Point Restoration]] once per season within the same ship class.',
+              ru: 'Не забудьте также в стартовой системе [[dawn|Dawn (Phase I)]] закрыть 50-й уровень Partnership Agreement и забрать бесплатный гарантированный [[bc|ST59]] до закрытия сервера!',
+              en: 'Also remember to reach Level 50 of the Partnership Agreement in your [[dawn|Dawn (Phase I)]] server to claim your guaranteed free [[bc|ST59]] before migration!',
             },
           },
         ],
@@ -184,77 +193,468 @@ export const GUIDES: GuideArticle[] = [
     code: 'G-03',
     category: 'combat',
     level: 'beginner',
-    status: 'sample',
-    readMinutes: 4,
+    status: 'verified',
+    readMinutes: 5,
     updated: '2026-12',
     title: {
-      ru: 'Ряды, броня и почему «большой ДПМ» обманывает',
-      en: 'Rows, Armor & Why Raw DPM Misleads',
+      ru: 'Ряды, броня, энергощит и корректировка оружия',
+      en: 'Rows, Armor, Energy Shield & Adjustment',
     },
     summary: {
-      ru: 'Базовая математика боя: передний/средний/задний ряд, плоская физическая броня против процентного энергощита и эвазия.',
-      en: 'Core combat math: front/mid/back rows, flat armor vs percentage energy resist, and emergency evasion.',
+      ru: 'Полная базовая математика боя: плоская броня против 10% порога, разница между Enhancement и Adjustment, и актуальная броня по классам.',
+      en: 'Core combat math: flat armor reduction and the 10% floor, Enhancement vs Adjustment, and base armor by class.',
     },
-    tags: ['combat', 'armor', 'rows', 'dph'],
+    tags: ['combat', 'armor', 'rows', 'adjustment'],
+    sources: [
+      {
+        label: 'Armor — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Armor',
+      },
+      {
+        label: 'Enhancement — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Enhancement',
+      },
+    ],
     sections: [
       {
         id: 'armor-math',
         heading: {
-          ru: 'Почему пушки FG300 почти не пробивают крейсеры',
-          en: 'Why FG300 Cannons Barely Scratch Cruisers',
+          ru: '1. Плоская броня и минимальный порог 10%',
+          en: '1. Flat Armor & the 10% Damage Floor',
         },
         blocks: [
           {
             type: 'paragraph',
             text: {
-              ru: 'Физическая [[armor|броня]] вычитается из каждого отдельного выстрела. Например, пушка FG300 наносит 30 [[alpha|разового урона (DPH)]], а у крейсера CAS066 броня равна 50. Из-за этого урон падает до минимального порога 10% (всего 3 урона за выстрел!).',
-              en: 'Physical [[armor|armor]] reduces every hit by a flat amount. FG300 cannons deal 30 [[alpha|alpha damage (DPH)]], while a CAS066 cruiser has 50 armor — clamping hits straight down to the 10% minimum floor (just 3 damage per shot!).',
+              ru: 'Физическая [[armor|броня]] вычитается из каждого отдельного выстрела, ракеты или торпеды. Например, FG300 бьёт по 30 [[alpha|разового урона]], а броня крейсера CAS066 равна 50 — поэтому урон падает до минимума 10% (всего 3 ед. за попадание!).',
+              en: 'Physical [[armor|armor]] subtracts from every single round, missile, or torpedo. FG300 deals 30 [[alpha|alpha damage]], while CAS066 has 50 armor — clamping hits down to the 10% minimum floor (only 3 damage per hit!).',
             },
           },
           {
             type: 'table',
             headers: [
               { ru: 'Класс корабля', en: 'Ship Class' },
-              { ru: 'Типичная база брони', en: 'Typical Base Armor' },
-              { ru: 'Что лучше пробивает', en: 'Effective Counter' },
+              { ru: 'Средняя база брони', en: 'Base Armor Avg' },
+              { ru: 'Примеры исключений', en: 'Notable Examples' },
             ],
             rows: [
               [
                 { ru: 'Фрегат', en: 'Frigate' },
-                { ru: '~5', en: '~5' },
-                { ru: 'Скорострельные пушки', en: 'Rapid-fire weapons' },
+                { ru: '5', en: '5' },
+                { ru: 'FG300 Armored — 15 брони', en: 'FG300 Armored — 15 armor' },
               ],
               [
                 { ru: 'Эсминец', en: 'Destroyer' },
-                { ru: '~20', en: '~20' },
-                { ru: 'Средний калибр / ракеты', en: 'Medium guns / missiles' },
+                { ru: '20', en: '20' },
+                { ru: 'AC721 Logistics — 5 брони', en: 'AC721 Logistics — 5 armor' },
               ],
               [
                 { ru: 'Крейсер', en: 'Cruiser' },
-                { ru: '~50', en: '~50' },
-                { ru: 'Торпеды, рельсотроны, энергия', en: 'Torpedoes, railguns, energy' },
+                { ru: '50', en: '50' },
+                { ru: 'Callisto — 40 брони', en: 'Callisto — 40 armor' },
+              ],
+              [
+                { ru: 'Авианосец', en: 'Carrier' },
+                { ru: '120', en: '120' },
+                { ru: 'Marshal Crux — 90 брони', en: 'Marshal Crux — 90 armor' },
               ],
               [
                 { ru: 'Лин. крейсер', en: 'Battlecruiser' },
-                { ru: '160–240', en: '160–240' },
-                { ru: 'Высокий DPH и [[energy-shield|энергооружие]]', en: 'High DPH & energy weapons' },
+                { ru: '190 (90–240)', en: '190 (90–240)' },
+                { ru: 'Spear of Uranus — 240, ST59 — 180', en: 'Spear of Uranus — 240, ST59 — 180' },
               ],
             ],
           },
         ],
       },
       {
-        id: 'rows-and-evasion',
+        id: 'enhancement-vs-adjustment',
         heading: {
-          ru: 'Ряды построения и аварийное уклонение',
-          en: 'Formation Rows & Emergency Evasion',
+          ru: '2. Enhancement vs Adjustment (и патч 25.03.2025)',
+          en: '2. Enhancement vs Adjustment (2025 Overhaul)',
         },
         blocks: [
           {
             type: 'paragraph',
             text: {
-              ru: 'Все корабли занимают фиксированный [[row|ряд]]: передний, средний или задний. Корабли переднего ряда принимают прямой огонь на себя, защищая хрупкий урон позади. При падении здоровья до критического уровня может сработать [[evasion|аварийное уклонение]] — корабль вернётся на базу под ремонт.',
-              en: 'Ships occupy fixed [[row|combat rows]]. Frontline hulls shield mid- and back-row damage dealers from direct fire. When critically damaged, [[evasion|emergency evasion]] can save a ship for repair instead of full destruction.',
+              ru: 'Улучшения [[tp|тех-очками]] (Enhancement) меняют перезарядку, броню, HP и точность, и работают только после возврата корабля на базу (или к платформе AMP). [[adjustment|Корректировка (Adjustment)]] повышает именно разовый урон орудия и **перемножается** поверх TP: +20% × +30% = +56% итогового урона.',
+              en: '[[tp|TP Enhancements]] upgrade cooldowns, armor, HP, and hit rate, applying only after a ship docks at your base (or an AMP). [[adjustment|Weapon Adjustment]] boosts raw DPH **multiplicatively** on top: +20% × +30% = +56% total.',
+            },
+          },
+          {
+            type: 'callout',
+            variant: 'info',
+            title: { ru: 'Обновление дерева улучшений (25.03.2025)', en: '2025-03-25 Enhancement UI Update' },
+            text: {
+              ru: 'После патча 25 марта 2025 года интерфейс улучшений переработан, а у некоторых узлов появились обязательные предварительные условия (prerequisites). Также помните: сброс TP снимает бонусы мгновенно со всех кораблей, даже если они вдали от базы!',
+              en: 'Since 2025-03-25, the Enhancement UI has been redesigned and certain upgrades now require prerequisite nodes first. Resetting TP strips bonuses immediately from every active ship — even mid-battle!',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'mining-platforms-outposts',
+    code: 'G-04',
+    category: 'economy',
+    level: 'intermediate',
+    status: 'verified',
+    readMinutes: 4,
+    updated: '2026-12',
+    title: {
+      ru: 'Платформы добычи (BMP/IMP/AMP) и аванпосты',
+      en: 'Mining Platforms (BMP/IMP/AMP) & Outposts',
+    },
+    summary: {
+      ru: 'Точная таблица бонусов, цен, времени стройки и очков инженерии (3 100 для мин. времени). Все 4 типа аванпостов.',
+      en: 'Verified table of mining bonuses, build costs, engineering caps (3,100 min time), and all 4 outpost types.',
+    },
+    tags: ['mining', 'platform', 'amp', 'outpost'],
+    sources: [
+      {
+        label: 'Mining Platforms — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Mining_Platforms',
+      },
+      {
+        label: 'Outpost — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Outpost',
+      },
+    ],
+    sections: [
+      {
+        id: 'platforms-table',
+        heading: {
+          ru: '1. Сравнение платформ добычи',
+          en: '1. Mining Platform Comparison',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: 'Каждая [[mining-platform|платформа добычи]] даёт личную операцию 20×20 Gm и точку [[warp|варпа]] для союза. Минимальное время постройки достигается при сумме **3 100 очков инженерии** (один X20 даёт 3 500 и строит за минимальное время в одиночку; X10 = 1 000, X8 = 300).',
+              en: 'Each [[mining-platform|mining platform]] provides a free 20×20 Gm operation and a [[warp|warp]] anchor for your squad. Minimum build time hits at **3,100 engineering points** (a single X20 has 3,500; X10 = 1,000, X8 = 300).',
+            },
+          },
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Тип платформы', en: 'Platform Type' },
+              { ru: 'Бонус', en: 'Bonus' },
+              { ru: 'Цена (М / К)', en: 'Cost (M / C)' },
+              { ru: 'Время (мин–макс)', en: 'Build Time' },
+              { ru: 'Особые эффекты', en: 'Key Perks' },
+            ],
+            rows: [
+              [
+                { ru: 'Basic (BMP) · Зона 6', en: 'Basic (BMP) · Zone 6' },
+                { ru: '+4%', en: '+4%' },
+                { ru: '150k / 10k', en: '150k / 10k' },
+                { ru: '0:45 – 2:18', en: '0:45 – 2:18' },
+                { ru: 'Точка варпа и зона 20×20 Gm', en: 'Warp anchor & 20×20 Gm zone' },
+              ],
+              [
+                { ru: 'Intermediate (IMP) · Зона 7', en: 'Intermediate (IMP) · Zone 7' },
+                { ru: '+10%', en: '+10%' },
+                { ru: '500k / 20k', en: '500k / 20k' },
+                { ru: '1:00 – 3:04', en: '1:00 – 3:04' },
+                { ru: '2 флота на руду, −1 ур. узла', en: '2 fleets/node, −1 node level' },
+              ],
+              [
+                { ru: 'Advanced (AMP) · Зона 8', en: 'Advanced (AMP) · Zone 8' },
+                { ru: '+30%', en: '+30%' },
+                { ru: '1M / 50k', en: '1M / 50k' },
+                { ru: '1:15 – 3:50', en: '1:15 – 3:50' },
+                { ru: '2 флота, −2 ур., сдача и TP на месте', en: '2 fleets, −2 lvl, local dropoff & TP' },
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        id: 'outposts',
+        heading: {
+          ru: '2. Типы аванпостов и стыковка',
+          en: '2. Outpost Types & Docking',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: 'Обычный [[outpost|аванпост]] (10×10 Gm) открывается в зоне 4 базы. Стыковка к рудным узлам 1–2 ур. доступна сразу, 3–4 ур. — с 5 уровня Outpost Command Center, 5–6 ур. — с Docking Command Center (зона 8).',
+              en: 'Regular [[outpost|outposts]] (10×10 Gm) unlock in Zone 4. Docking to Lv.1–2 nodes has no extra requirement; Lv.3–4 needs Outpost Command Center Lv.5; Lv.5–6 needs Docking Command Center (Zone 8).',
+            },
+          },
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Тип аванпоста', en: 'Type' },
+              { ru: 'Металл', en: 'Metal' },
+              { ru: 'Кристалл', en: 'Crystal' },
+              { ru: 'Дейтерий', en: 'Deuterium' },
+            ],
+            rows: [
+              [
+                { ru: 'Обычный (Regular)', en: 'Regular Outpost' },
+                { ru: '50k', en: '50k' },
+                { ru: '1.5k', en: '1.5k' },
+                { ru: '0', en: '0' },
+              ],
+              [
+                { ru: 'Большой (Large, SE)', en: 'Large Outpost (SE)' },
+                { ru: '150k', en: '150k' },
+                { ru: '1.5k', en: '1.5k' },
+                { ru: '0', en: '0' },
+              ],
+              [
+                { ru: 'Вооружённый (Armed, SE)', en: 'Armed Outpost (SE)' },
+                { ru: '100k', en: '100k' },
+                { ru: '3k', en: '3k' },
+                { ru: '0', en: '0' },
+              ],
+              [
+                { ru: 'Быстрый (Quick, SE)', en: 'Quick Outpost (SE)' },
+                { ru: '75k', en: '75k' },
+                { ru: '2k', en: '2k' },
+                { ru: '800', en: '800' },
+              ],
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'seasons-agreements',
+    code: 'G-05',
+    category: 'systems',
+    level: 'intermediate',
+    status: 'verified',
+    readMinutes: 5,
+    updated: '2026-12',
+    title: {
+      ru: 'Сезоны, серверы и соглашения идентичности (2025)',
+      en: 'Seasons, Star Systems & Identity Agreements (2025)',
+    },
+    summary: {
+      ru: 'Как устроен цикл Dawn → Хаб Pioneers → стандартные системы, что сохраняется при переходе и переименование соглашений от 02.01.2025.',
+      en: 'Full loop from Dawn → Pioneers Hub → standard systems, what carries over, and the 2025-01-02 identity overhaul.',
+    },
+    tags: ['seasons', 'hub', 'agreements', 'explorer', 'interlocutor', 'prospector'],
+    sources: [
+      {
+        label: 'Star System Development Agreements — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Star_System_Development_Agreements',
+      },
+      {
+        label: 'Identity Agreements — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Identity_Agreements',
+      },
+    ],
+    sections: [
+      {
+        id: 'server-types',
+        heading: {
+          ru: '1. Типы звёздных систем (режимы серверов)',
+          en: '1. Star System Development Agreements',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: 'После завершения стартового сервера [[dawn|Dawn Exploration (Phase I)]] (48+ дней) аккаунт перелетает в [[hub|хаб Pioneers]] (~2 часа). Оттуда вы подписываете соглашение на стандартный сервер:',
+              en: 'After your [[dawn|Dawn Exploration (Phase I)]] server closes (48+ days), your faction moves to the [[hub|Pioneers Hub]] (~2h transition) to sign your next server agreement:',
+            },
+          },
+          {
+            type: 'list',
+            items: [
+              { ru: 'Dawn Exploration 2.0 — аналог старта, но с более агрессивными ИИ-пиратами и городами.', en: 'Dawn Exploration 2.0 — Phase I format with more aggressive NPC factions.' },
+              { ru: 'Node Recovery / GMC — классический контроль городов 6–10 ур. и Врат Лагранжа.', en: 'Node Recovery / GMC — classic occupancy rating (Lv.6–10 cities) and Lagrange Gate.' },
+              { ru: 'Trojite Mining Agreement — соревнование по добыче трожита и контролю Врат.', en: 'Trojite Mining Agreement — rating based on Trojite crystal collection + Gate.' },
+              { ru: 'Data Rescue Agreement — сбор данных из руин (корабли вроде ST59/D20 особенно полезны).', en: 'Data Rescue Agreement — focused on collecting fragile data from ruins.' },
+              { ru: 'Star System Rescue — кооперативная защита Врат Лагранжа и уничтожение волн ИИ.', en: 'Star System Rescue — focused on defending the Gate against NPC threats.' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'identity-2025',
+        heading: {
+          ru: '2. Соглашения идентичности (обновление 02.01.2025)',
+          en: '2. Identity Agreements (2025-01-02 Update)',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: 'В первые 48 часов стандартной системы выбирается личное [[agreement|соглашение идентичности]] (иначе автоматически подпишется Explorer). Чтобы получить награды Dawn Points, нужно открыть **6-ю зону базы**.',
+              en: 'Within 48 hours of entering a standard system, choose one [[agreement|Identity Agreement]] (or Explorer auto-signs). Earning Dawn Point rewards requires unlocking **Base Expansion Zone 6**.',
+            },
+          },
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Соглашение', en: 'Agreement' },
+              { ru: 'Старое название', en: 'Former Name' },
+              { ru: 'Эксклюзивное оборудование (2025)', en: 'Exclusive Core Parts (2025)' },
+            ],
+            rows: [
+              [
+                { ru: 'Explorer Agreement', en: 'Explorer Agreement' },
+                { ru: 'Individual Rating', en: 'Individual Rating' },
+                { ru: '«Shuttle» — Explorer Core Parts (префабы)', en: '“Shuttle” — Explorer Core Parts' },
+              ],
+              [
+                { ru: 'Interlocutor Agreement', en: 'Interlocutor Agreement' },
+                { ru: 'Neutrals’ Agreement', en: 'Neutrals’ Agreement' },
+                { ru: '«Friendship» — Core Parts (дипломатия с ИИ)', en: '“Friendship” — Interlocutor Core Parts' },
+              ],
+              [
+                { ru: 'Prospector Agreement', en: 'Prospector Agreement' },
+                { ru: 'Prospector (без изм.)', en: 'Prospector (unchanged)' },
+                { ru: '«Voyage» — Core Parts (бонус геологоразведки)', en: '“Voyage” — Prospector Core Parts' },
+              ],
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'strategic-equipment',
+    code: 'G-06',
+    category: 'equipment',
+    level: 'advanced',
+    status: 'verified',
+    readMinutes: 3,
+    updated: '2026-12',
+    title: {
+      ru: 'Стратегическое оборудование (SE) и подготовка в хабе',
+      en: 'Strategic Equipment (SE) & Hub Preparation',
+    },
+    summary: {
+      ru: 'Грейды LGLR / A / B / C, лимит 3 слота на сезон, 30 ед. транспортировки и идентификация ящиков в хабе.',
+      en: 'LGLR / A / B / C grades, 3-slot seasonal limit, 30 transport capacity, and Hub asset identification.',
+    },
+    tags: ['equipment', 'se', 'lglr', 'angulum', 'hub'],
+    sources: [
+      {
+        label: 'Strategic Equipment — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Strategic_Equipment',
+      },
+    ],
+    sections: [
+      {
+        id: 'se-basics',
+        heading: {
+          ru: 'Как работает Strategic Equipment',
+          en: 'How Strategic Equipment Works',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: '[[strategic-eq|Стратегическое оборудование]] делится на 5 категорий (логистика, эффективность, инженерия, бой, информация) и 4 грейда: **C → B → A → LGLR** (высший, добывается в кластере Angulum). На аккаунт доступно до 50 шт.',
+              en: '[[strategic-eq|Strategic Equipment]] spans 5 categories (logistics, efficiency, engineering, combat, information) and 4 grades: **C → B → A → LGLR** (highest, mainly from the Angulum Cluster). Account cap is 50 pieces.',
+            },
+          },
+          {
+            type: 'list',
+            items: [
+              {
+                ru: 'Неопознанные ящики активов открываются **только в хабе Pioneers** и только в первые 2 недели после входа.',
+                en: 'Unidentified asset boxes can only be identified **in the Pioneers Hub** within the first 2 weeks of entering.',
+              },
+              {
+                ru: 'Перед вылетом в новую систему можно надеть **ровно 3 модуля SE** (общий лимит транспортировки — 30 ед.).',
+                en: 'Load **up to 3 SE modules** via Exploration Preparation before entering your next system (30 total transport storage).',
+              },
+              {
+                ru: 'Постоянные SE прокачиваются тех-опытом (+1/день + 20 за уровень настройки + 150 за макс. уровень) и поглощением дубликатов (C=+1, B=+2, A=+5 TP).',
+                en: 'Permanent SE earns tech XP (+1/day, +20 per main level adjust, +150 at max) and upgrades by consuming duplicates (C=+1, B=+2, A=+5 TP).',
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'carriers-aircraft',
+    code: 'G-07',
+    category: 'combat',
+    level: 'intermediate',
+    status: 'verified',
+    readMinutes: 3,
+    updated: '2026-12',
+    title: {
+      ru: 'Авианосцы, авиация и флагманский удар',
+      en: 'Carriers, Aircraft Loading & Flagship Strikes',
+    },
+    summary: {
+      ru: 'Сравнение CV3000, Marshal Crux и Solar Whale, правила размеров ангаров и механика Strategic Strike.',
+      en: 'Comparing CV3000, Marshal Crux, and Solar Whale, hangar size rules, and Strategic Strike mechanics.',
+    },
+    tags: ['carriers', 'aircraft', 'flagship', 'cv3000', 'solar-whale'],
+    sources: [
+      {
+        label: 'Carrier — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Carrier',
+      },
+      {
+        label: 'Transporting Fighters & Corvettes — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Transporting_Fighters_and_Corvettes',
+      },
+    ],
+    sections: [
+      {
+        id: 'carrier-compare',
+        heading: {
+          ru: '1. Сравнение основных авианосцев',
+          en: '1. Main Carrier Comparison',
+        },
+        blocks: [
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Авианосец', en: 'Carrier' },
+              { ru: 'ОК', en: 'CP' },
+              { ru: 'HP / Броня / EM%', en: 'HP / Armor / EM%' },
+              { ru: 'Скорость', en: 'Cruise / Warp' },
+              { ru: 'Особенность', en: 'Strength' },
+            ],
+            rows: [
+              [
+                { ru: 'CV3000', en: 'CV3000' },
+                { ru: '40', en: '40' },
+                { ru: '278 340 / 120 / 15%', en: '278,340 / 120 / 15%' },
+                { ru: '400 / 2 000', en: '400 / 2,000' },
+                { ru: 'Generic пул, 5 истр. + 3 корв. база', en: 'Generic pool, 5 fighters + 3 corv. base' },
+              ],
+              [
+                { ru: 'Marshal Crux', en: 'Marshal Crux' },
+                { ru: '40', en: '40' },
+                { ru: '278 340 / 90 / 15%', en: '278,340 / 90 / 15%' },
+                { ru: '400 / 2 000', en: '400 / 2,000' },
+                { ru: 'Бафф энерго-авиации, урон 16 080', en: 'Buffs energy aircraft, 16,080 firepower' },
+              ],
+              [
+                { ru: 'Solar Whale', en: 'Solar Whale' },
+                { ru: '55', en: '55' },
+                { ru: '329 430 / 120 / 15%', en: '329,430 / 120 / 15%' },
+                { ru: '250 / 1 250', en: '250 / 1,250' },
+                { ru: 'До 16 авиации с модулями (топ-1)', en: 'Up to 16 aircraft with modules (#1)' },
+              ],
+            ],
+          },
+          {
+            type: 'callout',
+            variant: 'tip',
+            title: { ru: 'Важно про флагман (Strategic Strike)', en: 'Flagship Strategic Strike Rule' },
+            text: {
+              ru: '[[flagship|Корабль из подкрепления]] **не может** быть флагманом флота! Чтобы запускать дальние стратегические удары авиацией, поставьте хотя бы один авианосец в основной состав флота и назначьте его флагманом.',
+              en: 'A reinforced ship **cannot** become Fleet Flagship! Place at least one carrier in your main fleet roster and assign it Flagship to unlock remote Strategic Strikes.',
             },
           },
         ],
@@ -270,14 +670,14 @@ export const GUIDES: GuideArticle[] = [
     readMinutes: 2,
     updated: '2026-12',
     title: {
-      ru: 'Шаблон новой статьи (для ваших будущих гайдов)',
-      en: 'Article Template (For Your Future Guides)',
+      ru: 'Шаблон новой статьи (для ваших авторских гайдов)',
+      en: 'Article Template (For Your Custom Guides)',
     },
     summary: {
       ru: 'Демонстрация всех блоков оформления: списков, таблиц, предупреждений, подсказок и ссылок на словарь.',
       en: 'Showcases all available article components: lists, tables, callouts, warnings, and inline glossary chips.',
     },
-    tags: ['template', 'author', 'wip'],
+    tags: ['template', 'author'],
     sections: [
       {
         id: 'intro',
@@ -289,8 +689,8 @@ export const GUIDES: GuideArticle[] = [
           {
             type: 'paragraph',
             text: {
-              ru: 'Здесь пишется 2–3 простых предложения без воды. Любой термин из словаря (например, [[cp]], [[tp]], [[hub]], [[agreement]]) автоматически превращается во всплывающую подсказку.',
-              en: 'Write 2–3 clear sentences here. Any glossary ID (e.g., [[cp]], [[tp]], [[hub]], [[agreement]]) automatically becomes an interactive inline tooltip.',
+              ru: 'Любой термин из словаря — например [[cp]], [[adjustment]], [[mining-platform]], [[strategic-eq]] или [[org]] — автоматически превращается в интерактивную подсказку прямо внутри текста.',
+              en: 'Any glossary ID — e.g. [[cp]], [[adjustment]], [[mining-platform]], [[strategic-eq]], or [[org]] — automatically renders as an inline clickable tooltip.',
             },
           },
         ],
@@ -307,8 +707,8 @@ export const GUIDES: GuideArticle[] = [
             variant: 'tip',
             title: { ru: 'Совет (tip)', en: 'Tip Callout' },
             text: {
-              ru: 'Зелёный блок для полезных приёмов и рекомендаций от опытных игроков.',
-              en: 'Emerald callout used for pro tips and practical shortcuts.',
+              ru: 'Зелёный блок для полезных приёмов и рекомендаций вашего союза.',
+              en: 'Emerald callout used for pro tips and squad shortcuts.',
             },
           },
           {
@@ -316,16 +716,9 @@ export const GUIDES: GuideArticle[] = [
             variant: 'warning',
             title: { ru: 'Частая ошибка (warning)', en: 'Warning Callout' },
             text: {
-              ru: 'Янтарный блок для вещей, на которых новички чаще всего теряют ресурсы или время.',
-              en: 'Amber callout highlighting common traps where new players waste resources.',
+              ru: 'Янтарный блок для ловушек, на которых новички чаще всего теряют ресурсы.',
+              en: 'Amber callout highlighting common resource traps.',
             },
-          },
-          {
-            type: 'list',
-            items: [
-              { ru: 'Обычный маркированный пункт с ключевой мыслью', en: 'Bullet item with a concise takeaway' },
-              { ru: 'Пункт, который позже легко перевести или дополнить', en: 'Easy to translate, edit, or reorder later' },
-            ],
           },
         ],
       },

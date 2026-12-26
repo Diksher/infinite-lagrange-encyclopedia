@@ -107,7 +107,7 @@ export function ShipsView({ locale, initialShipId, onAddToFleet }: ShipsViewProp
           <span className="font-mono text-[11px] uppercase tracking-wider text-slate-500">
             {t(UI_TEXT.ships.filterClass, locale)}:
           </span>
-          {(['all', 'utility', 'frigate', 'destroyer', 'cruiser', 'battlecruiser'] as const).map(
+          {(['all', 'utility', 'frigate', 'destroyer', 'cruiser', 'battlecruiser', 'carrier'] as const).map(
             (cls) => (
               <button
                 key={cls}
@@ -287,7 +287,7 @@ export function ShipsView({ locale, initialShipId, onAddToFleet }: ShipsViewProp
             </p>
 
             {/* Full stats */}
-            <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-5">
+            <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {[
                 { label: t(UI_TEXT.ships.stats.cp, locale), value: `${selectedShip.cp}` },
                 {
@@ -305,6 +305,13 @@ export function ShipsView({ locale, initialShipId, onAddToFleet }: ShipsViewProp
                 {
                   label: t(UI_TEXT.ships.stats.storage, locale),
                   value: selectedShip.storage ? selectedShip.storage.toLocaleString() : '—',
+                },
+                {
+                  label: t(UI_TEXT.ships.stats.speed, locale),
+                  value:
+                    selectedShip.cruise && selectedShip.warp
+                      ? `${selectedShip.cruise} / ${selectedShip.warp}`
+                      : '—',
                 },
               ].map((stat) => (
                 <div

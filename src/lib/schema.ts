@@ -52,6 +52,47 @@ export type ShipClass =
 
 export type ShipRow = 'front' | 'mid' | 'back' | 'utility';
 
+export type CatalogStatus = 'active' | 'temporary_te' | 'beta_archived' | 'npc' | 'unreleased';
+
+export type ShipPool =
+  | 'starter'
+  | 'permanent'
+  | 're'
+  | 'te'
+  | 'sp'
+  | 'beta'
+  | 'civilian'
+  | 'npc';
+
+export type NameRuStatus = 'verified' | 'needs_verification';
+
+export type ConfidenceLevel = 'high' | 'medium_prefer_newer' | 'conflict' | 'single_source';
+
+export interface ShipProvenanceSource {
+  wiki: 'bwiki' | 'fandom' | 'moegirlpedia' | 'official';
+  url: string;
+  revisionDate: string;
+  fields: string[];
+}
+
+export interface ShipProvenance {
+  confidence: ConfidenceLevel;
+  verifiedAt: string;
+  sources: ShipProvenanceSource[];
+}
+
+export interface UnreleasedShipRecord {
+  slug: string;
+  nameEn: string;
+  nameRuStatus: NameRuStatus;
+  shipClass: ShipClass;
+  factionId: string;
+  status: 'unreleased';
+  sourceNote: string;
+  sourceUrl: string;
+  verifiedAt: string;
+}
+
 export interface ShipRecord {
   id: string;
   slug: string;
@@ -69,7 +110,7 @@ export interface ShipRecord {
   cp: number | null;
   hp: number | null;
   armor: number | null;
-  energyShield: number | null;
+  energyResistancePct: number | null;
   storage: number;
   cruise?: number | null;
   warp?: number | null;
@@ -90,6 +131,11 @@ export interface ShipRecord {
   variantAdvice?: string;
   imageUrl?: string;
   imageSourceUrl?: string;
+  catalogStatus: CatalogStatus;
+  pool: ShipPool;
+  releaseDate?: string | null;
+  nameRuStatus: NameRuStatus;
+  provenance: ShipProvenance;
   meta: EntityMeta;
 }
 

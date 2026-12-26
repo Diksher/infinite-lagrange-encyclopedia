@@ -1,4 +1,5 @@
 import shipsRaw from './ships.json';
+import unreleasedRaw from './unreleased-ships.json';
 import guidesRaw from './guides.json';
 import glossaryRaw from './glossary.json';
 import checklistRaw from './checklist.json';
@@ -13,9 +14,12 @@ import type {
   GlossaryTerm,
   GuideArticle,
   ShipRecord,
+  UnreleasedShipRecord,
 } from '@/lib/schema';
 
 export const SHIPS = shipsRaw as ShipRecord[];
+export const UNRELEASED_SHIPS = (unreleasedRaw as { items: UnreleasedShipRecord[] }).items;
+export const UNRELEASED_META = unreleasedRaw as { sourceUrl: string; sourceUpdatedAt: string; fetchedAt: string; count: number; note: string };
 export const GUIDES = guidesRaw as GuideArticle[];
 export const GLOSSARY = glossaryRaw as GlossaryTerm[];
 export const CHECKLIST_PHASES = checklistRaw as ChecklistPhase[];

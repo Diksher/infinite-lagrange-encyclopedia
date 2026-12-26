@@ -23,13 +23,24 @@ function makeBaseDataset() {
         cp: 6,
         hp: 10000,
         armor: 20,
-        energyShield: 5,
+        energyResistancePct: 5,
         storage: 100,
         antiShip: null,
         antiAir: null,
         siege: null,
         f2pRating: 'A',
         starterGuaranteed: false,
+        hullKey: 'test-ship',
+        catalogStatus: 'active',
+        pool: 'permanent',
+        nameRuStatus: 'verified',
+        provenance: {
+          confidence: 'high',
+          verifiedAt: '2026-12-26',
+          sources: [
+            { wiki: 'official', url: 'https://www.infinitelagrange.com/news/', revisionDate: '2026-12-26', fields: ['cp', 'hp'] },
+          ],
+        },
         meta: { status: 'official', lastVerifiedAt: '2026-12-26', sourceIds: ['official-1'] },
       },
     ],
@@ -105,4 +116,12 @@ test('single fandom-wiki community_tested ship yields WARNING, not ERROR', () =>
   const res = validateDataset(ds);
   assert.equal(res.ok, true);
   assert.ok(res.findings.some((f) => f.level === 'WARNING' && f.code === 'TESTED_WIKI_ONLY'));
+});
+
+test('CJK character in ships.json triggers blocking ERROR', () => {
+  const ds = makeBaseDataset();
+  ds.ships[0].nameRu = 'Тест 舰船';
+  const res = validateDataset(ds);
+  assert.equal(res.ok, false);
+  assert.ok(res.findings.some((f) => f.level === 'ERROR' && f.code === 'CJK_FORBIDDEN'));
 });

@@ -91,7 +91,11 @@ export function ShipCatalogClient({
               className="w-full rounded-lg border border-slate-700 bg-slate-950/80 py-2 pl-9 pr-3 text-sm text-white placeholder-slate-500 outline-none focus:border-sky-400"
             />
           </div>
-          <div className="flex flex-wrap items-center gap-2">
+          <details className="ship-filter-details">
+            <summary className="md:hidden mb-2 cursor-pointer list-none rounded-lg border border-slate-700 bg-slate-950 px-3 py-2.5 text-sm font-semibold text-sky-300">
+              Фильтры и сортировка
+            </summary>
+            <div className="flex flex-wrap items-center gap-2">
             {starterCount > 0 && (
               <button
                 type="button"
@@ -162,7 +166,8 @@ export function ShipCatalogClient({
               <option value="hp">Сортировка: прочность</option>
               <option value="name">Сортировка: А–Я</option>
             </select>
-          </div>
+            </div>
+          </details>
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
           <span className="inline-flex items-center gap-1.5">

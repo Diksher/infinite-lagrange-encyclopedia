@@ -640,11 +640,18 @@ export const GUIDES: GuideArticle[] = [
                 { ru: 'Бафф энерго-авиации, урон 16 080', en: 'Buffs energy aircraft, 16,080 firepower' },
               ],
               [
-                { ru: 'Solar Whale', en: 'Solar Whale' },
+                { ru: 'Solar Whale («Солнечный кит»)', en: 'Solar Whale' },
                 { ru: '55', en: '55' },
                 { ru: '329 430 / 120 / 15%', en: '329,430 / 120 / 15%' },
                 { ru: '250 / 1 250', en: '250 / 1,250' },
                 { ru: 'До 16 авиации с модулями (топ-1)', en: 'Up to 16 aircraft with modules (#1)' },
+              ],
+              [
+                { ru: 'Eternal Heavens («Вечные небеса»)', en: 'Eternal Heavens' },
+                { ru: '40', en: '40' },
+                { ru: '298 690 / 105 / 15%', en: '298,690 / 105 / 15%' },
+                { ru: '350 / 1 750', en: '350 / 1,750' },
+                { ru: 'Лучшее своё вооружение (18 002 / 3 130 AA)', en: 'Strongest built-in guns (18,002 / 3,130 AA)' },
               ],
             ],
           },
@@ -656,6 +663,109 @@ export const GUIDES: GuideArticle[] = [
               ru: '[[flagship|Корабль из подкрепления]] **не может** быть флагманом флота! Чтобы запускать дальние стратегические удары авиацией, поставьте хотя бы один авианосец в основной состав флота и назначьте его флагманом.',
               en: 'A reinforced ship **cannot** become Fleet Flagship! Place at least one carrier in your main fleet roster and assign it Flagship to unlock remote Strategic Strikes.',
             },
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'base-zones',
+    code: 'G-08',
+    category: 'systems',
+    level: 'beginner',
+    status: 'verified',
+    readMinutes: 4,
+    updated: '2026-12',
+    title: {
+      ru: 'Зоны расширения базы (1–9): карта ключевых построек',
+      en: 'Base Expansion Zones (1–9): Key Unlocks Map',
+    },
+    summary: {
+      ru: 'Что открывается в каждой зоне базы от старта до Super Capital Shipyard, почему важна 6-я зона (дальность 3 000 Gm) и пометка о патче 30.09.2025.',
+      en: 'Every major dockyard and platform unlock across Zones 1–9, why Zone 6 doubles warp range (3,000 Gm), and the 2025-09-30 construction update.',
+    },
+    tags: ['base', 'zones', 'dockyard', 'shipyard'],
+    sources: [
+      {
+        label: 'Base — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Base',
+      },
+      {
+        label: 'Expansion zone 9 — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Expansion_zone_9',
+      },
+    ],
+    sections: [
+      {
+        id: 'zones-overview',
+        heading: {
+          ru: 'Ключевые вехи по зонам (1–9)',
+          en: 'Key Milestones by Zone (1–9)',
+        },
+        blocks: [
+          {
+            type: 'callout',
+            variant: 'info',
+            title: { ru: 'Обновление строительства (30.09.2025)', en: '2025-09-30 Construction Update' },
+            text: {
+              ru: 'На всех новых серверах, открытых с 1 октября 2025 года, стоимость и параметры части апгрейдов базы были скорректированы. Структура ключевых доков и вех по зонам остаётся главным ориентиром для планирования.',
+              en: 'Servers opened since 2025-10-01 use adjusted base construction values from the 2025-09-30 patch. Use the zone map below as your core unlock roadmap.',
+            },
+          },
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Зона', en: 'Zone' },
+              { ru: 'Главные постройки / Доки', en: 'Major Unlocks / Dockyards' },
+              { ru: 'Зачем это важно', en: 'Why It Matters' },
+            ],
+            rows: [
+              [
+                { ru: 'Зона 1', en: 'Zone 1' },
+                { ru: 'Док фрегатов, док X8, Совместная верфь', en: 'Frigate Dock, X8 Dock, Joint Shipyard' },
+                { ru: 'Старт добычи и первые FG300', en: 'First miners & FG300 frigates' },
+              ],
+              [
+                { ru: 'Зона 2', en: 'Zone 2' },
+                { ru: 'Ремонтный док, Generic Port II, Цех префабов', en: 'Repair Dock, Generic Port II, Prefab Workshop' },
+                { ru: 'Производство инженерных префабов', en: 'Prefab module production begins' },
+              ],
+              [
+                { ru: 'Зона 3', en: 'Zone 3' },
+                { ru: 'Док эсминцев, Капитальная верфь I, Торг. центр', en: 'Destroyer Dock, Capital Shipyard I, Trading Center' },
+                { ru: 'Открываются эсминцы и торговля', en: 'Unlocks destroyers & NPC trading' },
+              ],
+              [
+                { ru: 'Зона 4', en: 'Zone 4' },
+                { ru: 'Центр аванпостов, Док X10, Склад II', en: 'Outpost Command, X10 Dock, Warehouse II' },
+                { ru: '[[outpost|Аванпосты]] и средние шахтёры X10', en: 'Unlocks [[outpost|outposts]] & X10 miners' },
+              ],
+              [
+                { ru: 'Зона 5', en: 'Zone 5' },
+                { ru: 'Линия сборки авиации, Ангар I, Военный порт I', en: 'Aircraft Line, Hangar I, Military Port I' },
+                { ru: 'Старт постройки истребителей и корветов', en: 'Unlocks fighters & corvettes' },
+              ],
+              [
+                { ru: 'Зона 6 ★', en: 'Zone 6 ★' },
+                { ru: 'Док крейсеров, Док вспомог. кораблей, BMP', en: 'Cruiser Dock, Aux Dock, BMP Center' },
+                { ru: 'Дальность [[warp|варпа]] **1500 → 3000 Gm** + награды Dawn!', en: 'Doubles [[warp|warp]] range **1500→3000 Gm** + Dawn rewards!' },
+              ],
+              [
+                { ru: 'Зона 7', en: 'Zone 7' },
+                { ru: 'Super Capital Shipyard I, Док БК, IMP', en: 'Super Capital I, BC Dock, IMP Center' },
+                { ru: 'Постройка линейных крейсеров (ST59 и др.)', en: 'Battlecruiser production begins' },
+              ],
+              [
+                { ru: 'Зона 8', en: 'Zone 8' },
+                { ru: 'Док X20, Док авианосцев, AMP, Стыковка', en: 'X20 Dock, Carrier Dock, AMP, Docking Cmd' },
+                { ru: '[[mining-platform|Платформа AMP (+30%)]], X20 и авианосцы', en: '[[mining-platform|AMP (+30%)]], X20 & carriers' },
+              ],
+              [
+                { ru: 'Зона 9', en: 'Zone 9' },
+                { ru: 'Field Command, Sub-Fleet II, Super Capital II', en: 'Field Command, Sub-Fleet II, Super Capital II' },
+                { ru: 'Условие личного достижения (Glory Pioneer)', en: 'Solo victory milestone eligibility' },
+              ],
+            ],
           },
         ],
       },

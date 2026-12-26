@@ -2,7 +2,7 @@ import type { Locale } from '../types';
 
 export const UI_TEXT = {
   brandSub: {
-    ru: 'База знаний для новичков',
+    ru: 'База знаний · Русская локализация (Star Hunter)',
     en: 'New Player Knowledge Base',
   },
   nav: {
@@ -72,12 +72,12 @@ export const UI_TEXT = {
     },
     modulesTitle: { ru: 'Интерактивные модули', en: 'Interactive Modules' },
     skeletonNoteTitle: {
-      ru: 'Источники и актуальность данных (волна 1)',
-      en: 'Sources & Update Status (Wave 1)',
+      ru: 'Источники и актуальность данных (Волна 2)',
+      en: 'Sources & Update Status (Wave 2)',
     },
     skeletonNoteText: {
-      ru: 'Разделы переведены и адаптированы с Infinite Lagrange Fandom Wiki и официальных патч-ноутов (включая обновления 2025–2026: переименование Explorer/Interlocutor/Prospector, удаление Research Agreement 11.06.2025 и обновление интерфейса улучшений от 25.03.2025). Далее можно добавлять оставшиеся корабли, авиацию и ваши авторские гайды.',
-      en: 'Sections are translated and adapted from the Infinite Lagrange Fandom Wiki and official patch notes (covering 2025–2026 updates: Explorer/Interlocutor/Prospector renaming, Research Agreement retirement on 2025-06-11, and the 2025-03-25 Enhancement overhaul). Ready for Wave 2 ships, aircraft, and your custom guides.',
+      ru: 'Сайт ориентирован на русскую локализацию игры (Star Hunter — Infinite Lagrange), а данные собираются и проверяются по актуальным мировым источникам и патчам 2025–2026 (удаление Research Agreement 11.06.2025, обновление Enhancement UI 25.03.2025, переименование соглашений 02.01.2025, правки строительства базы 30.09.2025). Наполнение идёт постепенно — сейчас загружено 29 кораблей и 9 гайдов.',
+      en: 'Focused on the Russian localization terminology (Star Hunter — Infinite Lagrange) using verified global sources and 2025–2026 patch notes (RA retirement 2025-06-11, Enhancement UI 2025-03-25, Identity renaming 2025-01-02, base construction patch 2025-09-30). Currently loaded: 29 verified ships and 9 guides.',
     },
   },
   guides: {

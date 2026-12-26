@@ -302,7 +302,7 @@ export function OverviewView({
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <div className="font-mono text-[11px] uppercase tracking-widest text-emerald-400">
-              {locale === 'ru' ? 'АКТУАЛЬНОСТЬ · ВОЛНА 1 (2025–2026)' : 'UPDATED · WAVE 1 (2025–2026)'}
+              {locale === 'ru' ? 'АКТУАЛЬНОСТЬ · ВОЛНА 2 (2025–2026)' : 'UPDATED · WAVE 2 (2025–2026)'}
             </div>
             <h3 className="mt-1 text-lg font-semibold text-white">
               {t(UI_TEXT.overview.skeletonNoteTitle, locale)}

@@ -1,0 +1,3909 @@
+[
+  {
+    "id": "fg300-armored",
+    "slug": "fg300-armored",
+    "code": "FG300",
+    "nameRu": "FG300 — Бронированный фрегат",
+    "nameEn": "FG300 — Armored Frigate",
+    "variantRu": "Бронированный (B)",
+    "variantEn": "Armored Type (B)",
+    "aliases": [
+      "fg300",
+      "fg300 — armored frigate",
+      "fg300 — бронированный фрегат",
+      "fg300 armored"
+    ],
+    "shipClass": "frigate",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "front",
+    "cp": 3,
+    "hp": 11150,
+    "armor": 15,
+    "energyShield": 0,
+    "storage": 1500,
+    "cruise": 1000,
+    "warp": 5000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 10,
+    "f2pRating": "B",
+    "starterGuaranteed": true,
+    "role": "Стартовый танк переднего ряда",
+    "verdict": "Лучший дешёвый щит на первые дни системы за 3 ОК. Повышенная для фрегатов броня (15 вместо обычных 5) помогает держать урон, пока нет крейсеров.",
+    "tpPriority": [
+      "1. Прочность корпуса (HP %)",
+      "2. Физическая броня",
+      "3. Оружие не приоритетно"
+    ],
+    "pros": [
+      "Всего 3 ОК — легко заполнять лимит флота",
+      "Броня 15 (в 3 раза выше базы фрегатов!)",
+      "Гарантированный чертёж + дешёвый ремонт"
+    ],
+    "cons": [
+      "Почти не наносит урона в бою",
+      "Быстро теряет актуальность в мид-гейме"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "fg300-recon",
+    "slug": "fg300-recon",
+    "code": "FG300",
+    "nameRu": "FG300 — Разведывательный фрегат",
+    "nameEn": "FG300 — Recon Frigate",
+    "variantRu": "Разведчик (C)",
+    "variantEn": "Recon Type (C)",
+    "aliases": [
+      "fg300",
+      "fg300 — recon frigate",
+      "fg300 — разведывательный фрегат",
+      "fg300 recon"
+    ],
+    "shipClass": "frigate",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "mid",
+    "cp": 3,
+    "hp": 11150,
+    "armor": 5,
+    "energyShield": 0,
+    "storage": 2200,
+    "cruise": 1100,
+    "warp": 5000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 10,
+    "f2pRating": "B",
+    "starterGuaranteed": true,
+    "role": "Разведка, торговля и точка варпа",
+    "verdict": "Не для боя, но незаменим всю игру: летает быстрее тяжёлых кораблей, открывает точки для варпа и возит торговые задания.",
+    "tpPriority": [
+      "1. Скорость варпа (двигатели)",
+      "2. Крейсерская скорость"
+    ],
+    "pros": [
+      "Высокая скорость и минимальная цена (3 ОК)",
+      "Лучший трюм среди вариантов FG300 (2 200)"
+    ],
+    "cons": [
+      "Не подходит для серьёзных боёв"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "fg300-multirole",
+    "slug": "fg300-multirole",
+    "code": "FG300",
+    "nameRu": "FG300 — Многоцелевой фрегат",
+    "nameEn": "FG300 — Multi-Role Frigate",
+    "variantRu": "Многоцелевой (A)",
+    "variantEn": "Multi-Role Type (A)",
+    "aliases": [
+      "fg300",
+      "fg300 — multi-role frigate",
+      "fg300 — многоцелевой фрегат",
+      "fg300 multirole"
+    ],
+    "shipClass": "frigate",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "mid",
+    "cp": 3,
+    "hp": 9650,
+    "armor": 5,
+    "energyShield": 0,
+    "storage": 2000,
+    "cruise": 1000,
+    "warp": 5000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 10,
+    "f2pRating": "C",
+    "starterGuaranteed": true,
+    "role": "Стартовый урон (ранний PVE)",
+    "verdict": "Самый первый корабль в ангаре. Хорош только в первые часы против слабых каперов: разовый урон 30 плохо пробивает броню.",
+    "tpPriority": [
+      "1. Не тратьте постоянные тех-очки",
+      "2. Временные TP — в урон / перезарядку"
+    ],
+    "pros": [
+      "Доступен с первой минуты игры",
+      "Помогает закрыть первые миссии против пиратов"
+    ],
+    "cons": [
+      "Низкий разовый урон (30) режется бронёй эсминцев и выше"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "ac721-logistics",
+    "slug": "ac721-logistics",
+    "code": "AC721",
+    "nameRu": "AC721 — Тяжёлый транспорт",
+    "nameEn": "AC721 — Heavy Logistics Destroyer",
+    "variantRu": "Логистический (A)",
+    "variantEn": "Heavy Logistics (A)",
+    "aliases": [
+      "ac721",
+      "ac721 — heavy logistics destroyer",
+      "ac721 — тяжёлый транспорт",
+      "ac721 logistics"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "mid",
+    "cp": 8,
+    "hp": 34140,
+    "armor": 5,
+    "energyShield": 0,
+    "storage": 18000,
+    "cruise": 800,
+    "warp": 4000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "A",
+    "starterGuaranteed": true,
+    "role": "Усиление добычи X8 / X10 и квесты",
+    "verdict": "Плох в бою (всего 5 брони!), зато имеет огромный трюм 18 000. В паре с шахтёрами X8/X10 заметно ускоряет экономику.",
+    "tpPriority": [
+      "1. Объём грузового отсека",
+      "2. Скорость варпа (двигатели)"
+    ],
+    "pros": [
+      "Огромный базовый трюм (18 000) за 8 ОК",
+      "Меньше рейсов шахтёров туда-обратно"
+    ],
+    "cons": [
+      "Броня 5 вместо обычных 20 у эсминцев",
+      "Минимальная польза с большими X20"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "ac721-aircraft",
+    "slug": "ac721-aircraft",
+    "code": "AC721",
+    "nameRu": "AC721 — Эсминец-носитель корветов",
+    "nameEn": "AC721 — Heavy Dual-Purpose Assault",
+    "variantRu": "Авианесущий (B)",
+    "variantEn": "Heavy Dual-Purpose (B)",
+    "aliases": [
+      "ac721",
+      "ac721 — heavy dual-purpose assault",
+      "ac721 — эсминец-носитель корветов",
+      "ac721 aircraft"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "back",
+    "cp": 12,
+    "hp": 30730,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 11500,
+    "cruise": 800,
+    "warp": 4000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "C",
+    "starterGuaranteed": true,
+    "role": "Носитель корветов (задний ряд)",
+    "verdict": "Главная бесплатная платформа для запуска корветов на старте. Сам стреляет слабо — ценность зависит от ваших корветов.",
+    "tpPriority": [
+      "1. Улучшения ангара корветов (урон / перезарядка)",
+      "2. Живучесть по ситуации"
+    ],
+    "pros": [
+      "Позволяет рано использовать корветы",
+      "Стандартная эсминцевая броня (20)"
+    ],
+    "cons": [
+      "Зависит от силы доступных корветов"
+    ],
+    "meta": {
+      "status": "official",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "official-patch-2024-06-25",
+        "fandom-wiki",
+        "seesaa-jp"
+      ]
+    }
+  },
+  {
+    "id": "cas066-generic",
+    "slug": "cas066-generic",
+    "code": "CAS066",
+    "nameRu": "CAS066 — Универсальный крейсер",
+    "nameEn": "CAS066 — Generic Cruiser",
+    "variantRu": "Универсальный (A)",
+    "variantEn": "Generic Type (A)",
+    "aliases": [
+      "cas066",
+      "cas066 — generic cruiser",
+      "cas066 — универсальный крейсер",
+      "cas066 generic"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "front",
+    "cp": 18,
+    "hp": 71600,
+    "armor": 50,
+    "energyShield": 10,
+    "storage": 26000,
+    "cruise": 500,
+    "warp": 2500,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 30,
+    "f2pRating": "S",
+    "starterGuaranteed": true,
+    "role": "Лучший бесплатный танк и урон старта",
+    "verdict": "Общепризнанно лучший бесплатный корабль для новичка: крепкий передний ряд, 2 ветки брони, 2 ветки HP и весомый торпедный урон (420 DPH).",
+    "tpPriority": [
+      "1. Физическая броня и HP корпуса",
+      "2. Торпедная система (урон / перезарядка)",
+      "3. Энергощит по ситуации"
+    ],
+    "pros": [
+      "Отличный баланс живучести и урона для старта",
+      "Торпеды 420 DPH хорошо пробивают крейсеры"
+    ],
+    "cons": [
+      "Стоит 18 ОК — тяжёлый для раннего лимита",
+      "В эндгейме уступает узким специалистам"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "kccpv2-integrated",
+    "slug": "kccpv2-integrated",
+    "code": "KCCPV2.0",
+    "nameRu": "KCCPV2.0 — Лёгкий крейсер",
+    "nameEn": "KCCPV2.0 — Light Attack Cruiser",
+    "variantRu": "Интегрированный (A)",
+    "variantEn": "Integrated Type (A)",
+    "aliases": [
+      "kccpv2.0",
+      "kccpv2.0 — light attack cruiser",
+      "kccpv2.0 — лёгкий крейсер",
+      "kccpv2 integrated"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "mid",
+    "cp": 16,
+    "hp": 46260,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 30,
+    "f2pRating": "B",
+    "starterGuaranteed": true,
+    "role": "Быстрый крейсер поддержки (средний ряд)",
+    "verdict": "На 2 ОК дешевле и быстрее CAS066 (круиз 650 / варп 3250), но заметно тоньше по прочности (46 260 HP против 61 850).",
+    "tpPriority": [
+      "1. Основная пушечная система",
+      "2. HP / броня при нехватке выживаемости"
+    ],
+    "pros": [
+      "Меньше ОК (16) и высокая скорость",
+      "Есть в стартовом наборе чертежей"
+    ],
+    "cons": [
+      "Меньше запас прочности, чем у CAS066"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "st59-defensive",
+    "slug": "st59-defensive",
+    "code": "ST59",
+    "nameRu": "ST59 — Линейный крейсер",
+    "nameEn": "ST59 — Defensive Battlecruiser",
+    "variantRu": "Оборонительный БК",
+    "variantEn": "Defensive Battlecruiser",
+    "aliases": [
+      "st59",
+      "st59 — defensive battlecruiser",
+      "st59 — линейный крейсер",
+      "st59 defensive"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "mid",
+    "canSwapFront": true,
+    "cp": 28,
+    "hp": 136510,
+    "armor": 180,
+    "energyShield": 10,
+    "storage": 130000,
+    "cruise": 450,
+    "warp": 2250,
+    "antiShip": 18225,
+    "antiAir": 216,
+    "siege": 4566,
+    "evasionPct": 40,
+    "f2pRating": "A",
+    "starterGuaranteed": true,
+    "role": "Модульный супертанк (A-tier БК №2)",
+    "verdict": "В базовой сборке слаб по урону для 28 ОК, но с модулями C2 (энергощит до 85%) или C3 (броня до 730) становится лучшим танком игры! Обязательно заберите в Phase I.",
+    "tpPriority": [
+      "1. Модуль брони (C3 физ. броня / C2 энергощит)",
+      "2. Стратегия переноса в передний ряд",
+      "3. Орудия — после живучести"
+    ],
+    "pros": [
+      "Лучший танк игры при открытых модулях C2/C3",
+      "Огромный трюм 130 000 (топ для Data Rescue)",
+      "Гарантирован на 50 ур. Partnership в Phase I"
+    ],
+    "cons": [
+      "Без тех-очков и модулей слаб в стоке"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "spear-uranus",
+    "slug": "spear-uranus",
+    "code": "SoU",
+    "nameRu": "Spear of Uranus — Копьё Урана",
+    "nameEn": "Spear of Uranus — Heavy Battlecruiser",
+    "variantRu": "Тяжёлый БК",
+    "variantEn": "Heavy Battlecruiser",
+    "aliases": [
+      "sou",
+      "spear of uranus — heavy battlecruiser",
+      "spear of uranus — копьё урана",
+      "spear uranus"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Техфайлы · Battlecruiser Table (Wiki 2026)",
+    "row": "front",
+    "cp": 35,
+    "hp": 180470,
+    "armor": 240,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 250,
+    "warp": 1250,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 40,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Топ-1 лин. крейсер / осада и танк",
+    "verdict": "Один из самых тяжёлых и прочных кораблей в игре (180 470 HP, база 240 брони, ранг S / #1 среди БК по Wiki). Медленный (круиз 250), но сокрушительный в осадах и бою.",
+    "tpPriority": [
+      "1. Основная пушечная / рельсовая система",
+      "2. Броня и запас прочности"
+    ],
+    "pros": [
+      "Огромный запас HP (180 470) и база брони 240",
+      "Мощнейший осадный урон (14 385)"
+    ],
+    "cons": [
+      "Очень медленный (250 круиз / 1 250 варп)",
+      "Дорогой (35 ОК) и редкий чертёж"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "constantine-great",
+    "slug": "constantine-great",
+    "code": "CTG",
+    "nameRu": "Constantine the Great — Константин",
+    "nameEn": "Constantine the Great — Battlecruiser",
+    "variantRu": "Многоцелевой БК",
+    "variantEn": "Multi-Role Battlecruiser",
+    "aliases": [
+      "ctg",
+      "constantine the great — battlecruiser",
+      "constantine the great — константин",
+      "constantine great"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Техфайлы · Battlecruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 35,
+    "hp": 141550,
+    "armor": 160,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 40,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Мощный дамагер среднего ряда",
+    "verdict": "Высокий базовый анти-корабельный урон (32 717) при хорошей скорости (400 / 2 000). Не такой толстый, как ST59/SoU, но отлично вырезает цели.",
+    "tpPriority": [
+      "1. Энергетические / основные орудия",
+      "2. Защита корпуса / приоритет целей"
+    ],
+    "pros": [
+      "Очень высокий базовый урон (32 717)",
+      "Хорошая мобильность для БК (400 / 2 000)"
+    ],
+    "cons": [
+      "Нет базового ПВО (AA: —)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "eternal-storm",
+    "slug": "eternal-storm",
+    "code": "ES",
+    "nameRu": "Eternal Storm — Вечный шторм",
+    "nameEn": "Eternal Storm — Attack Battlecruiser",
+    "variantRu": "Ударный БК",
+    "variantEn": "Attack Battlecruiser",
+    "aliases": [
+      "es",
+      "eternal storm — attack battlecruiser",
+      "eternal storm — вечный шторм",
+      "eternal storm"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Техфайлы · Battlecruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 32,
+    "hp": 146740,
+    "armor": 180,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 450,
+    "warp": 2250,
+    "antiShip": 28240,
+    "antiAir": 396,
+    "siege": 4899,
+    "evasionPct": 40,
+    "f2pRating": "B",
+    "starterGuaranteed": false,
+    "role": "Быстрый ударный БК (32 ОК)",
+    "verdict": "Один из самых быстрых линейных крейсеров (450 / 2 250) с хорошим базовым уроном (28 240) за 32 ОК. Уступает топ-3 БК в поздней мете, но хорош в быстрых флотах.",
+    "tpPriority": [
+      "1. Основные орудия и модули урона",
+      "2. Энергощит / броня при фокусе"
+    ],
+    "pros": [
+      "Скорость 450 / 2 250 (как у ST59)",
+      "Чуть дешевле конкурентов (32 ОК)"
+    ],
+    "cons": [
+      "Ранг B в текущей таблице Wiki"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "thunderbolt-star",
+    "slug": "thunderbolt-star",
+    "code": "TBS",
+    "nameRu": "Thunderbolt Star — Грозовая звезда",
+    "nameEn": "Thunderbolt Star — Arsenal Ship",
+    "variantRu": "Арсенальный БК",
+    "variantEn": "Multi-Role Arsenal Ship",
+    "aliases": [
+      "tbs",
+      "thunderbolt star — arsenal ship",
+      "thunderbolt star — грозовая звезда",
+      "thunderbolt star"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Техфайлы · Battlecruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 35,
+    "hp": 146740,
+    "armor": 120,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": 43236,
+    "antiAir": 1731,
+    "siege": 7151,
+    "evasionPct": 40,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Универсальный арсенальный БК (пиковый урон)",
+    "verdict": "Рекордный базовый анти-корабельный урон среди БК (43 236!) при более лёгкой броне (120). Требует защиты впереди и аккуратного выбора модулей.",
+    "tpPriority": [
+      "1. Основная арсенальная система",
+      "2. Защитные слоты при фокусе"
+    ],
+    "pros": [
+      "43 236 базового урона против кораблей",
+      "Приличное ПВО (1 731) и скорость 400"
+    ],
+    "cons": [
+      "Броня 120 — ниже среднего среди БК"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "cv3000-carrier",
+    "slug": "cv3000-carrier",
+    "code": "CV3K",
+    "nameRu": "CV3000 — Скоростной авианосец",
+    "nameEn": "CV3000 — High-Speed Carrier",
+    "variantRu": "Скоростной авианосец",
+    "variantEn": "High-Speed Carrier",
+    "aliases": [
+      "cv3k",
+      "cv3000 — high-speed carrier",
+      "cv3000 — скоростной авианосец",
+      "cv3000 carrier"
+    ],
+    "shipClass": "carrier",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Generic / Black Market · Carrier Table (Wiki 2026)",
+    "row": "back",
+    "cp": 40,
+    "hp": 278340,
+    "armor": 120,
+    "energyShield": 15,
+    "storage": 0,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Универсальный носитель авиации (до 11 ед.)",
+    "verdict": "Единственный «общий» (generic) авианосец, падающий даже из обычных файлов. Базово несёт 5 истребителей и 3 корвета, открывает флагманский Strategic Strike.",
+    "tpPriority": [
+      "1. Ангарные системы (урон / кулдаун авиации)",
+      "2. Стратегический удар (до уровня III)"
+    ],
+    "pros": [
+      "Высокая скорость для авианосца (400 / 2 000)",
+      "Доступен в Generic BP Files (278 340 HP)"
+    ],
+    "cons": [
+      "Слабое собственное вооружение (6 500)",
+      "Нет апгрейда дальности Strategic Strike"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "marshal-crux",
+    "slug": "marshal-crux",
+    "code": "MC",
+    "nameRu": "Marshal Crux — Маршал Кракс",
+    "nameEn": "Marshal Crux — Carrier",
+    "variantRu": "Авианосец Антониос",
+    "variantEn": "Antonios Carrier",
+    "aliases": [
+      "mc",
+      "marshal crux — carrier",
+      "marshal crux — маршал кракс",
+      "marshal crux"
+    ],
+    "shipClass": "carrier",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Только Phase II+ · Carrier Table (Wiki 2026)",
+    "row": "back",
+    "cp": 40,
+    "hp": 278340,
+    "armor": 90,
+    "energyShield": 15,
+    "storage": 0,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Усиление энерго-авиации (задний ряд)",
+    "verdict": "Только для стандартных серверов (Phase II+). Имеет мощную поддержку энергетических самолётов и солидное собственное вооружение (16 080).",
+    "tpPriority": [
+      "1. Система поддержки авиации",
+      "2. Дополнительные ангары (A2/B1)"
+    ],
+    "pros": [
+      "Базово 6 любых истребителей + сильный урон 16 080",
+      "Усиливает энергетическую авиацию в ангаре"
+    ],
+    "cons": [
+      "Броня 90 (ниже других авианосцев — 120)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "solar-whale",
+    "slug": "solar-whale",
+    "code": "SW",
+    "nameRu": "Solar Whale — Солнечный кит",
+    "nameEn": "Solar Whale — Armed Tactical Carrier",
+    "variantRu": "Тяжёлый авианосец",
+    "variantEn": "Armed Tactical Carrier",
+    "aliases": [
+      "sw",
+      "solar whale — armed tactical carrier",
+      "solar whale — солнечный кит",
+      "solar whale"
+    ],
+    "shipClass": "carrier",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Техфайлы · Carrier Table (Wiki 2026)",
+    "row": "back",
+    "cp": 55,
+    "hp": 329430,
+    "armor": 120,
+    "energyShield": 15,
+    "storage": 0,
+    "cruise": 250,
+    "warp": 1250,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Топ-1 авианосец (до 16 авиации)",
+    "verdict": "Флагман воздушного боя (ранг S / #1 среди авианосцев). При апгрейдах модулей вмещает рекордные 16 тяжёлых истребителей/корветов, но очень дорог (55 ОК) и медлителен.",
+    "tpPriority": [
+      "1. Модули ангаров (M2 / C1 / B2)",
+      "2. Стратегический удар II → III"
+    ],
+    "pros": [
+      "Макс. вместимость авиации в игре (до 16)",
+      "329 430 HP и 120 брони + 15% энергощита"
+    ],
+    "cons": [
+      "55 ОК и самая низкая скорость (250 / 1 250)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "x8-utility",
+    "slug": "x8-utility",
+    "code": "X8",
+    "nameRu": "X8 — Малый служебный корабль",
+    "nameEn": "X8 — Small Utility Ship",
+    "variantRu": "Малый шахтёр",
+    "variantEn": "Small Utility Ship",
+    "aliases": [
+      "x8",
+      "x8 — small utility ship",
+      "x8 — малый служебный корабль",
+      "x8 utility"
+    ],
+    "shipClass": "utility",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "utility",
+    "cp": 10,
+    "hp": 4100,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 1500,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "f2pRating": "A",
+    "starterGuaranteed": true,
+    "role": "Стартовая добыча (10k/ч · 300 инж.)",
+    "verdict": "Первый труженик вашей экономики. Собирает 10k/ч, строится за 20 минут. Обязательно ставьте в пару к AC721 Logistics для трюма.",
+    "tpPriority": [
+      "1. Скорость добычи ресурсов",
+      "2. Скорость варпа",
+      "3. Вместимость трюма"
+    ],
+    "pros": [
+      "Быстрая постройка (20 мин) и низкая цена",
+      "В отличие от X20 проходит через рассеянные поля"
+    ],
+    "cons": [
+      "Малый трюм (1 500) и низкая инженерия (300)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "x10-utility",
+    "slug": "x10-utility",
+    "code": "X10",
+    "nameRu": "X10 — Средний служебный корабль",
+    "nameEn": "X10 — Medium Utility Ship",
+    "variantRu": "Средний шахтёр",
+    "variantEn": "Medium Utility Ship",
+    "aliases": [
+      "x10",
+      "x10 — medium utility ship",
+      "x10 — средний служебный корабль",
+      "x10 utility"
+    ],
+    "shipClass": "utility",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "utility",
+    "cp": 20,
+    "hp": 11150,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 8000,
+    "cruise": 300,
+    "warp": 1500,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "f2pRating": "S",
+    "starterGuaranteed": true,
+    "role": "Основа мид-гейма (34k/ч · 1 000 инж.)",
+    "verdict": "Открывается в зоне 4 базы (Medium Utility Ship Dockyard). В 3,4 раза эффективнее X8 по добыче и даёт 1 000 очков инженерии для быстрой постройки аванпостов.",
+    "tpPriority": [
+      "1. Скорость добычи ресурсов",
+      "2. Трюм или скорость варпа"
+    ],
+    "pros": [
+      "База 34k/ч и 8 000 трюма (отлично с AC721)",
+      "1 000 очков инженерии для быстрой стройки"
+    ],
+    "cons": [
+      "Постройка 1 ч 40 мин, стоит 20 ОК"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "x20-utility",
+    "slug": "x20-utility",
+    "code": "X20",
+    "nameRu": "X20 — Большой служебный корабль",
+    "nameEn": "X20 — Large Utility Ship",
+    "variantRu": "Большой шахтёр",
+    "variantEn": "Large Utility Ship",
+    "aliases": [
+      "x20",
+      "x20 — large utility ship",
+      "x20 — большой служебный корабль",
+      "x20 utility"
+    ],
+    "shipClass": "utility",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "utility",
+    "cp": 40,
+    "hp": 27810,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 95000,
+    "cruise": 250,
+    "warp": 1250,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "f2pRating": "S",
+    "starterGuaranteed": true,
+    "role": "Топ-экономика и стройка (80k/ч · 3 500 инж.)",
+    "verdict": "Открывается в зоне 8 базы. Единственный обычный шахтёр для радиационных поясов и мгновенного достижения лимита скорости стройки (3 500 > 3 100!).",
+    "tpPriority": [
+      "1. Скорость добычи ресурсов",
+      "2. Скорость варпа (движки)"
+    ],
+    "pros": [
+      "80k/ч, трюм 95 000, 1 корабль = мин. время стройки",
+      "Проходит через радиационные пояса"
+    ],
+    "cons": [
+      "6 ч 40 мин постройки и 40 ОК",
+      "Не заходит в рассеянные астероидные поля"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "noma-m470-support",
+    "slug": "noma-m470-support",
+    "code": "NOMA",
+    "nameRu": "NOMA M470 — Фрегат поддержки",
+    "nameEn": "NOMA M470 — Support Frigate",
+    "variantRu": "M470 Поддержка (ремонт)",
+    "variantEn": "M470 Support (Healer)",
+    "aliases": [
+      "noma",
+      "noma m470 — support frigate",
+      "noma m470 — фрегат поддержки",
+      "noma m470 support"
+    ],
+    "shipClass": "frigate",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Frigate Table & Ranking (Wiki 2026)",
+    "row": "back",
+    "cp": 6,
+    "hp": 12810,
+    "armor": 5,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 800,
+    "warp": 4000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 10,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Топ-ремонт среди фрегатов (S-tier #2)",
+    "verdict": "Один из лучших фрегатов игры (ранг S / #2 по рейтингу Wiki). Ремонтирует союзные корабли БПЛА, сильно снижая потери ресурсов на ремонт.",
+    "tpPriority": [
+      "1. Система ремонтных БПЛА (лечение / кулдаун)",
+      "2. Живучесть и скорость"
+    ],
+    "pros": [
+      "Лучший дешёвый хил для флота всего за 6 ОК",
+      "Актуален с первых дней и в стандартных сезонах"
+    ],
+    "cons": [
+      "Минимальный собственный урон (600)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "reliat-stealth",
+    "slug": "reliat-stealth",
+    "code": "REL",
+    "nameRu": "«Релиат» (Reliat) — Стелс-фрегат",
+    "nameEn": "Reliat — Stealth Frigate",
+    "variantRu": "Релиат — Стелс",
+    "variantEn": "Reliat — Stealth",
+    "aliases": [
+      "rel",
+      "reliat — stealth frigate",
+      "«релиат» (reliat) — стелс-фрегат",
+      "reliat stealth"
+    ],
+    "shipClass": "frigate",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Frigate Table & Ranking (Wiki 2026)",
+    "row": "mid",
+    "cp": 4,
+    "hp": 9650,
+    "armor": 5,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 800,
+    "warp": 4000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 10,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Лёгкий урон и уклонение (S-tier #3)",
+    "verdict": "Отличный компактный дамагер всего за 4 ОК (ранг S / #3 среди фрегатов). Хорошо расправляется с мелкими кораблями противника.",
+    "tpPriority": [
+      "1. Основные торпеды / пушки (урон и перезарядка)",
+      "2. Система уклонения / двигатели"
+    ],
+    "pros": [
+      "Всего 4 ОК при высоком КПД",
+      "Отлично работает против фрегатов и эсминцев"
+    ],
+    "cons": [
+      "Нет базового ПВО (AA: —)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "ruby-railgun",
+    "slug": "ruby-railgun",
+    "code": "RBY",
+    "nameRu": "«Рубин» (Ruby) — Рельсотронный фрегат",
+    "nameEn": "Ruby — Heavy Railgun Frigate",
+    "variantRu": "Рубин — Рельсотрон",
+    "variantEn": "Ruby — Railgun",
+    "aliases": [
+      "rby",
+      "ruby — heavy railgun frigate",
+      "«рубин» (ruby) — рельсотронный фрегат",
+      "ruby railgun"
+    ],
+    "shipClass": "frigate",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Frigate Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 5,
+    "hp": 16520,
+    "armor": 5,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 900,
+    "warp": 4500,
+    "antiShip": 3172,
+    "antiAir": 75,
+    "siege": 658,
+    "evasionPct": 10,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Пробитие тяжёлой брони за 5 ОК",
+    "verdict": "Один из самых живучих фрегатов (16 520 HP!) с рельсотроном высокого альфа-урона — уверенно пробивает крупные цели за скромные 5 ОК.",
+    "tpPriority": [
+      "1. Рельсотронная система (урон / кулдаун)",
+      "2. Прочность корпуса"
+    ],
+    "pros": [
+      "16 520 HP — рекорд среди базовых фрегатов",
+      "Высокий альфа-урон рельсотрона"
+    ],
+    "cons": [
+      "Почти нулевое ПВО (75)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "eris-heavy-cannon",
+    "slug": "eris-heavy-cannon",
+    "code": "ERI",
+    "nameRu": "«Эрида I» (Eris I) — Тяжелопушечный эсминец",
+    "nameEn": "Eris I — Heavy Cannon Destroyer",
+    "variantRu": "Эрида I — Тяж. пушки",
+    "variantEn": "Eris I — Heavy Cannon",
+    "aliases": [
+      "eri",
+      "eris i — heavy cannon destroyer",
+      "«эрида i» (eris i) — тяжелопушечный эсминец",
+      "eris heavy cannon"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
+    "row": "front",
+    "cp": 9,
+    "hp": 30540,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 850,
+    "warp": 4250,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Топ-1 эсминец (S-tier #1)",
+    "verdict": "Лидер класса эсминцев в рейтинге Wiki (S-tier #1). Высокое уклонение, хорошая скорость (850 / 4 250) и мощное основное орудие за 9 ОК.",
+    "tpPriority": [
+      "1. Основная пушка (урон / перезарядка / точность)",
+      "2. Система уклонения (приоритет выживаемости)"
+    ],
+    "pros": [
+      "Ранг #1 среди всех эсминцев (2025)",
+      "Быстрый (850 / 4 250) и универсальный"
+    ],
+    "cons": [
+      "Достаётся случайно из техфайлов"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "tundra-aircraft",
+    "slug": "tundra-aircraft",
+    "code": "TND",
+    "nameRu": "«Тундра» (Tundra) — Авианесущий эсминец",
+    "nameEn": "Tundra — Aircraft Destroyer",
+    "variantRu": "Тундра — Авианесущий",
+    "variantEn": "Tundra — Aircraft",
+    "aliases": [
+      "tnd",
+      "tundra — aircraft destroyer",
+      "«тундра» (tundra) — авианесущий эсминец",
+      "tundra aircraft"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
+    "row": "back",
+    "cp": 9,
+    "hp": 36640,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 700,
+    "warp": 3500,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Носитель истребителей (S-tier #2)",
+    "verdict": "Один из лучших носителей истребителей за скромные 9 ОК (ранг S / #2 среди эсминцев). Крепкий корпус (36 640 HP) и высокая эффективность авиации.",
+    "tpPriority": [
+      "1. Ангар истребителей (урон / кулдаун / возврат)",
+      "2. Живучесть при нехватке защиты"
+    ],
+    "pros": [
+      "9 ОК и 36 640 HP — лучший компактный авианосец"
+    ],
+    "cons": [
+      "Нужны хорошие истребители для раскрытия силы"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "tundra-support",
+    "slug": "tundra-support",
+    "code": "TND",
+    "nameRu": "«Тундра» (Tundra) — Эсминец поддержки",
+    "nameEn": "Tundra — Tactical Support Destroyer",
+    "variantRu": "Тундра — Поддержка",
+    "variantEn": "Tundra — Support (Healer)",
+    "aliases": [
+      "tnd",
+      "tundra — tactical support destroyer",
+      "«тундра» (tundra) — эсминец поддержки",
+      "tundra support"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
+    "row": "back",
+    "cp": 9,
+    "hp": 36640,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 700,
+    "warp": 3500,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Ремонтные БПЛА + ПВО (4 470 AA)",
+    "verdict": "Незаменимый лекарь флота с 2 эскадрильями ПВО-БПЛА и 1 ремонтной. Заметно снижает расходы на починку тяжёлых кораблей.",
+    "tpPriority": [
+      "1. Ремонтные БПЛА (лечение / кулдаун)",
+      "2. ПВО-БПЛА"
+    ],
+    "pros": [
+      "Базовое ПВО 4 470 + мощный ремонт",
+      "36 640 HP — трудно фокусировать"
+    ],
+    "cons": [
+      "Низкий урон по кораблям (2 250)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "winged-hussar-aa",
+    "slug": "winged-hussar-aa",
+    "code": "WH",
+    "nameRu": "«Крылатый гусар» — Зональное ПВО",
+    "nameEn": "Winged Hussar — Area-Denial AA",
+    "variantRu": "Крылатый гусар — ПВО",
+    "variantEn": "Winged Hussar — Area Denial AA",
+    "aliases": [
+      "wh",
+      "winged hussar — area-denial aa",
+      "«крылатый гусар» — зональное пво",
+      "winged hussar aa"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
+    "row": "front",
+    "cp": 6,
+    "hp": 20780,
+    "armor": 30,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 850,
+    "warp": 4200,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Зональное ПВО за 6 ОК (S-tier #3)",
+    "verdict": "Компактный (6 ОК) и очень эффективный защитник от вражеской авиации (ранг S / #3 среди эсминцев) с повышенной бронёй 30.",
+    "tpPriority": [
+      "1. Система зонального ПВО",
+      "2. Прочность / броня"
+    ],
+    "pros": [
+      "Всего 6 ОК, броня 30, скорость 850",
+      "Отлично прикрывает ряд от авиации"
+    ],
+    "cons": [
+      "Невысокое HP (20 780)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "ceres-support",
+    "slug": "ceres-support",
+    "code": "CRS",
+    "nameRu": "«Церера» (Ceres) — Эсминец поддержки",
+    "nameEn": "Ceres — Support Destroyer",
+    "variantRu": "Церера — Поддержка",
+    "variantEn": "Ceres — Support (Healer)",
+    "aliases": [
+      "crs",
+      "ceres — support destroyer",
+      "«церера» (ceres) — эсминец поддержки",
+      "ceres support"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
+    "row": "back",
+    "cp": 8,
+    "hp": 29570,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 850,
+    "warp": 4250,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Топ-ремонт + ПВО 4 075 (S-tier #4)",
+    "verdict": "Быстрый (850 / 4 250) и надёжный корабль поддержки (ранг S / #4 среди эсминцев) с отличным ремонтом и базовым ПВО 4 075.",
+    "tpPriority": [
+      "1. Ремонтные БПЛА",
+      "2. ПВО / живучесть"
+    ],
+    "pros": [
+      "Дешевле и быстрее «Тундры» (8 ОК, 850 круиз)",
+      "Мощное базовое ПВО (4 075)"
+    ],
+    "cons": [
+      "Слабый прямой урон по кораблям (1 800)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "quaoar-railgun",
+    "slug": "quaoar-railgun",
+    "code": "QAO",
+    "nameRu": "«Кваоар» (Quaoar) — Рельсотронный эсминец",
+    "nameEn": "Quaoar — Railgun Destroyer",
+    "variantRu": "Кваоар — Рельсотрон",
+    "variantEn": "Quaoar — Railgun",
+    "aliases": [
+      "qao",
+      "quaoar — railgun destroyer",
+      "«кваоар» (quaoar) — рельсотронный эсминец",
+      "quaoar railgun"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
+    "row": "mid",
+    "cp": 6,
+    "hp": 27960,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 850,
+    "warp": 4250,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Высокий альфа-урон за 6 ОК (Phase II+)",
+    "verdict": "Отличный компактный дамагер для стандартных серверов (A-tier #5). За 6 ОК выдаёт 5 174 базового урона с высоким пробитием брони.",
+    "tpPriority": [
+      "1. Рельсотронная система",
+      "2. Точность / скорость"
+    ],
+    "pros": [
+      "Отличный урон на 1 ОК (5 174 за 6 ОК)",
+      "Высокая скорость (850 / 4 250)"
+    ],
+    "cons": [
+      "Доступен только со стандартных систем (Phase II+)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "aldabra-heavy-cannon",
+    "slug": "aldabra-heavy-cannon",
+    "code": "ALD",
+    "nameRu": "«Альдабра» (Aldabra) — Тяжёлый эсминец",
+    "nameEn": "Aldabra — Heavy Cannon Destroyer",
+    "variantRu": "Альдабра — Тяж. пушки",
+    "variantEn": "Aldabra — Heavy Cannon",
+    "aliases": [
+      "ald",
+      "aldabra — heavy cannon destroyer",
+      "«альдабра» (aldabra) — тяжёлый эсминец",
+      "aldabra heavy cannon"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
+    "row": "front",
+    "cp": 8,
+    "hp": 37090,
+    "armor": 30,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Крепкий фронт-лайн эсминец (Phase II+)",
+    "verdict": "Прототип крейсера «Химера» — толстый передний ряд (37 090 HP, броня 30) и высокий базовый урон (5 820) за 8 ОК.",
+    "tpPriority": [
+      "1. Основная пушка и урон по кораблям",
+      "2. Броня и запас HP"
+    ],
+    "pros": [
+      "Мощная база: 5 820 урона, 37 090 HP, 30 брони"
+    ],
+    "cons": [
+      "Медленнее многих эсминцев (650 / 3 250)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "eternal-heavens-carrier",
+    "slug": "eternal-heavens-carrier",
+    "code": "EH",
+    "nameRu": "«Вечные небеса» (Eternal Heavens) — Авианосец",
+    "nameEn": "Eternal Heavens — UAV Carrier",
+    "variantRu": "Вечные небеса — БПЛА",
+    "variantEn": "Eternal Heavens — UAV Carrier",
+    "aliases": [
+      "eh",
+      "eternal heavens — uav carrier",
+      "«вечные небеса» (eternal heavens) — авианосец",
+      "eternal heavens carrier"
+    ],
+    "shipClass": "carrier",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Carrier Table (Wiki Jul 2026)",
+    "row": "back",
+    "cp": 40,
+    "hp": 298690,
+    "armor": 105,
+    "energyShield": 15,
+    "storage": 0,
+    "cruise": 350,
+    "warp": 1750,
+    "antiShip": 18002,
+    "antiAir": 3130,
+    "siege": 4589,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Четвёртый авианосец (сильное ПВО и БПЛА)",
+    "verdict": "Четвёртый авианосец игры с лучшим собственным вооружением (18 002 анти-корабельный, 3 130 ПВО, 4 589 осада) и 298 690 HP за 40 ОК.",
+    "tpPriority": [
+      "1. Основная система БПЛА / ангар",
+      "2. Стратегический удар"
+    ],
+    "pros": [
+      "Самый высокий базовый урон и ПВО среди авианосцев",
+      "298 690 HP и 15% энергощита за 40 ОК"
+    ],
+    "cons": [
+      "Медленнее CV3000 и Marshal Crux (350 / 1 750)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "callisto-torpedo",
+    "slug": "callisto-torpedo",
+    "code": "CAL",
+    "nameRu": "«Каллисто» (Callisto) — Торпедный крейсер",
+    "nameEn": "Callisto — Heavy Torpedo Raid Ship",
+    "variantRu": "Каллисто — Торпедный",
+    "variantEn": "Callisto — Heavy Torpedo",
+    "aliases": [
+      "cal",
+      "callisto — heavy torpedo raid ship",
+      "«каллисто» (callisto) — торпедный крейсер",
+      "callisto torpedo"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Cruiser Table & Ranking (Wiki 2026)",
+    "row": "back",
+    "cp": 20,
+    "hp": 70810,
+    "armor": 40,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": 15050,
+    "antiAir": 1400,
+    "siege": 3983,
+    "evasionPct": 30,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Топ-урон по крупным целям (задний ряд)",
+    "verdict": "Один из лучших крейсеров урона в игре (ранг S по Wiki). Тяжёлые торпеды уверенно пробивают броню крейсеров, БК и авианосцев.",
+    "tpPriority": [
+      "1. Торпедная система (урон / перезарядка / стратегия)",
+      "2. Скорость / живучесть по ситуации"
+    ],
+    "pros": [
+      "Мощный базовый урон (15 050) и осада (3 983)",
+      "Стоит в заднем ряду под защитой танков"
+    ],
+    "cons": [
+      "Броня 40 (чуть ниже средней крейсерской 50)",
+      "Медленный (400 / 2 000)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "callisto-antiship",
+    "slug": "callisto-antiship",
+    "code": "CAL",
+    "nameRu": "«Каллисто» (Callisto) — Кластерный (B)",
+    "nameEn": "Callisto — Anti-Ship Variant (B)",
+    "variantRu": "Каллисто — Противокораб.",
+    "variantEn": "Callisto — Cluster / Anti-Ship",
+    "aliases": [
+      "cal",
+      "callisto — anti-ship variant (b)",
+      "«каллисто» (callisto) — кластерный (b)",
+      "callisto antiship"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "back",
+    "cp": 20,
+    "hp": 70810,
+    "armor": 40,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": 18504,
+    "antiAir": 840,
+    "siege": 3728,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Усиленный анти-корабельный урон (18 504)",
+    "verdict": "Высочайший базовый урон среди вариантов Callisto (18 504). Хорош против массовых флотов эсминцев и крейсеров.",
+    "tpPriority": [
+      "1. Основная торпедно-ракетная система",
+      "2. Защита корпуса / приоритет"
+    ],
+    "pros": [
+      "18 504 базового урона по кораблям",
+      "Сильный осадный урон (3 728)"
+    ],
+    "cons": [
+      "Слабое ПВО (840) и броня 40"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "chimera-heavy",
+    "slug": "chimera-heavy",
+    "code": "CHM",
+    "nameRu": "«Химера» (Chimera) — Тяжёлый крейсер",
+    "nameEn": "Chimera — Heavy Cannon Cruiser",
+    "variantRu": "Химера — Тяж. пушки (B)",
+    "variantEn": "Chimera — Heavy Cannon (B)",
+    "aliases": [
+      "chm",
+      "chimera — heavy cannon cruiser",
+      "«химера» (chimera) — тяжёлый крейсер",
+      "chimera heavy"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "front",
+    "cp": 20,
+    "hp": 89390,
+    "armor": 80,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 450,
+    "warp": 2250,
+    "antiShip": 17650,
+    "antiAir": 180,
+    "siege": 3342,
+    "evasionPct": 30,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Мини-«Копьё Урана» (танк + урон)",
+    "verdict": "Один из лучших танковых крейсеров переднего ряда: 89 390 HP, броня 80 (против 50 у обычных крейсеров!) и мощный урон 17 650.",
+    "tpPriority": [
+      "1. Физическая броня и запас прочности",
+      "2. Основная пушечная система"
+    ],
+    "pros": [
+      "Броня 80 и 89 390 HP в базе",
+      "Отличный урон 17 650 для танка"
+    ],
+    "cons": [
+      "Почти нулевое ПВО (180) и нет базового EM-щита"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "chimera-defensive",
+    "slug": "chimera-defensive",
+    "code": "CHM",
+    "nameRu": "«Химера» (Chimera) — Оборонительный крейсер",
+    "nameEn": "Chimera — Defensive Cruiser",
+    "variantRu": "Химера — Оборонительная (C)",
+    "variantEn": "Chimera — Defensive (C)",
+    "aliases": [
+      "chm",
+      "chimera — defensive cruiser",
+      "«химера» (chimera) — оборонительный крейсер",
+      "chimera defensive"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "front",
+    "cp": 20,
+    "hp": 97270,
+    "armor": 130,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 450,
+    "warp": 2250,
+    "antiShip": 10914,
+    "antiAir": 0,
+    "siege": 2415,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Чистый танк-стена (130 брони!)",
+    "verdict": "Рекордная среди крейсеров база живучести: 97 270 HP и 130 брони (выше многих авианосцев!). Идеально прикрывает хрупкие флоты.",
+    "tpPriority": [
+      "1. Броня и прочность корпуса",
+      "2. Сопротивление энергии по ситуации"
+    ],
+    "pros": [
+      "97 270 HP и 130 базовой брони"
+    ],
+    "cons": [
+      "Ниже урон (10 914) и полное отсутствие ПВО"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "io-ion",
+    "slug": "io-ion",
+    "code": "IO",
+    "nameRu": "«Ио» (Io) — Ионный крейсер",
+    "nameEn": "Io — Assault Ion Cannon Cruiser",
+    "variantRu": "Ио — Ионная пушка (A)",
+    "variantEn": "Io — Ion Cannon (A)",
+    "aliases": [
+      "io",
+      "io — assault ion cannon cruiser",
+      "«ио» (io) — ионный крейсер",
+      "io ion"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "front",
+    "cp": 18,
+    "hp": 53690,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": 19928,
+    "antiAir": 1260,
+    "siege": 3753,
+    "evasionPct": 30,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Энергоурон 19 928 + скорость 650",
+    "verdict": "Король энергоурона среди крейсеров за 18 ОК: 19 928 базового урона игнорируют физическую броню, а скорость 650 / 3 250 делает его самым мобильным.",
+    "tpPriority": [
+      "1. Ионное орудие (урон / перезарядка / стратегия)",
+      "2. Уклонение / живучесть (HP всего 53 690)"
+    ],
+    "pros": [
+      "19 928 базового энергоурона за 18 ОК",
+      "Самый быстрый боевой крейсер (650 / 3 250)"
+    ],
+    "cons": [
+      "Меньше HP, чем у CAS066/Chimera (53 690)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "io-siege",
+    "slug": "io-siege",
+    "code": "IO",
+    "nameRu": "«Ио» (Io) — Осадный крейсер",
+    "nameEn": "Io — Siege Ion Cruiser",
+    "variantRu": "Ио — Осадный (C)",
+    "variantEn": "Io — Siege Type (C)",
+    "aliases": [
+      "io",
+      "io — siege ion cruiser",
+      "«ио» (io) — осадный крейсер",
+      "io siege"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "front",
+    "cp": 18,
+    "hp": 53690,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": 15990,
+    "antiAir": 2085,
+    "siege": 11979,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Рекордная осада крейсеров (11 979!)",
+    "verdict": "Монстр осад городов за 18 ОК — базовый осадный урон 11 979 (почти как у БК «Копьё Урана»!), при этом сохраняет 15 990 урона по кораблям.",
+    "tpPriority": [
+      "1. Осадная и ионная системы",
+      "2. Живучесть для длинных осад"
+    ],
+    "pros": [
+      "11 979 осадного урона при скорости 650"
+    ],
+    "cons": [
+      "Хрупковат под фокусом в PvP (53 690 HP)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "light-cone-aa",
+    "slug": "light-cone-aa",
+    "code": "LC",
+    "nameRu": "«Световой конус» — Крейсер ПВО",
+    "nameEn": "Light Cone — Area-Denial AA Cruiser",
+    "variantRu": "Световой конус — ПВО (B)",
+    "variantEn": "Light Cone — Anti-Aircraft (B)",
+    "aliases": [
+      "lc",
+      "light cone — area-denial aa cruiser",
+      "«световой конус» — крейсер пво",
+      "light cone aa"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 20,
+    "hp": 61850,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 450,
+    "warp": 2250,
+    "antiShip": 7200,
+    "antiAir": 11280,
+    "siege": 570,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Зональное ПВО 11 280 (защита ряда)",
+    "verdict": "Один из лучших противовоздушных крейсеров: 11 280 базового ПВО активно перехватывает авиацию по всему ряду. Слаб по кораблям, но спасает против авианосцев.",
+    "tpPriority": [
+      "1. Система ПВО и перехвата БПЛА",
+      "2. Система предупреждения (бафф авиации)"
+    ],
+    "pros": [
+      "Рекордные 11 280 базового ПВО"
+    ],
+    "cons": [
+      "Малый урон по кораблям (7 200)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "conamara-plasma",
+    "slug": "conamara-plasma",
+    "code": "CNC",
+    "nameRu": "«Конамара Хаос» — Плазменный крейсер",
+    "nameEn": "Conamara Chaos — Plasma Cruiser",
+    "variantRu": "Конамара Хаос — Плазма (B)",
+    "variantEn": "Conamara Chaos — Plasma (B)",
+    "aliases": [
+      "cnc",
+      "conamara chaos — plasma cruiser",
+      "«конамара хаос» — плазменный крейсер",
+      "conamara plasma"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "hayreddin-clan",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 20,
+    "hp": 61850,
+    "armor": 30,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 450,
+    "warp": 2250,
+    "antiShip": 16388,
+    "antiAir": 3072,
+    "siege": 2622,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Плазменный энергоурон + ПВО 3 072 (Phase II+)",
+    "verdict": "Только для стандартных серверов (Phase II+). Выдаёт 16 388 плазменного урона в обход физ. брони и приличное ПВО (3 072), но броня лёгкая (30).",
+    "tpPriority": [
+      "1. Плазменная орудийная система",
+      "2. Живучесть корпуса"
+    ],
+    "pros": [
+      "Энергоурон 16 388 + хорошее ПВО (3 072)"
+    ],
+    "cons": [
+      "Тонкая для крейсера броня (30)",
+      "Нет в стартовых серверах Phase I"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "ranger-ion",
+    "slug": "ranger-ion",
+    "code": "RNG",
+    "nameRu": "«Рейнджер» (Ranger) — Ионный крейсер",
+    "nameEn": "Ranger — Heavy Ion Cannon Cruiser",
+    "variantRu": "Рейнджер — Ионная пушка (B)",
+    "variantEn": "Ranger — Ion Cannon (B)",
+    "aliases": [
+      "rng",
+      "ranger — heavy ion cannon cruiser",
+      "«рейнджер» (ranger) — ионный крейсер",
+      "ranger ion"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "hayreddin-clan",
+    "blueprintPool": "Cruiser Table & Ranking (Wiki 2026)",
+    "row": "mid",
+    "cp": 18,
+    "hp": 73260,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": 16837,
+    "antiAir": 0,
+    "siege": 1936,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Крепкий ионный крейсер (73 260 HP)",
+    "verdict": "Более живучая альтернатива «Ио» за те же 18 ОК: 73 260 HP и 16 837 энергоурона, но ниже скорость (400) и нет ПВО.",
+    "tpPriority": [
+      "1. Тяжёлая ионная система",
+      "2. Прочность / броня"
+    ],
+    "pros": [
+      "73 260 HP и 16 837 энергоурона за 18 ОК"
+    ],
+    "cons": [
+      "Нет базового ПВО и медленная скорость (400)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "vitas-b010",
+    "slug": "vitas-b010",
+    "code": "VB10",
+    "nameRu": "Vitas-B010 — Тяжёлый бомбардировщик",
+    "nameEn": "Vitas-B010 — Heavy Bomber",
+    "variantRu": "Витас-B010 — Бомбардировщик (L)",
+    "variantEn": "Vitas-B010 — Bomber (Large)",
+    "aliases": [
+      "vb10",
+      "vitas-b010 — heavy bomber",
+      "vitas-b010 — тяжёлый бомбардировщик",
+      "vitas b010"
+    ],
+    "shipClass": "fighter",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "back",
+    "cp": 1,
+    "hp": 5340,
+    "armor": 10,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 2294,
+    "antiAir": 0,
+    "siege": 848,
+    "evasionPct": 0,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Топ-урон авиации (Large-ангар)",
+    "verdict": "Лучший бомбардировщик против крупных целей: 2 294 анти-корабельного и 848 осадного урона при рекордной для истребителя броне 10. Требует большой ангар (Large).",
+    "tpPriority": [
+      "1. Основная бомбовая система (урон / перезарядка)",
+      "2. Скорость RTB / живучесть"
+    ],
+    "pros": [
+      "Максимальный базовый урон (2 294) и броня (10)",
+      "Высокий осадный урон (848)"
+    ],
+    "cons": [
+      "Требует Large-ангар и 0% аварийного уклонения"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "vitas-a021",
+    "slug": "vitas-a021",
+    "code": "VA21",
+    "nameRu": "Vitas-A021 — Штурмовик",
+    "nameEn": "Vitas-A021 — Heavy Attacker",
+    "variantRu": "Витас-A021 — Тяж. штурмовик (M)",
+    "variantEn": "Vitas-A021 — Heavy Attacker (Medium)",
+    "aliases": [
+      "va21",
+      "vitas-a021 — heavy attacker",
+      "vitas-a021 — штурмовик",
+      "vitas a021"
+    ],
+    "shipClass": "fighter",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 1,
+    "hp": 4920,
+    "armor": 3,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 1206,
+    "antiAir": 300,
+    "siege": 181,
+    "evasionPct": 0,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Универсальный урон (Medium-ангар)",
+    "verdict": "Мощный штурмовик для среднего ангара (4 920 HP, 1 206 анти-корабельный урон, 3 брони и 300 ПВО). Хорошо заменяет тяжёлые машины на CV3000.",
+    "tpPriority": [
+      "1. Основная пушка / энергоурон",
+      "2. Уклонение / скорость возврата"
+    ],
+    "pros": [
+      "Влезает в средний ангар (Medium)",
+      "Высокий урон (1 206) и броня 3"
+    ],
+    "cons": [
+      "Среднее ПВО (300) и 0% уклонения"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "mistral",
+    "slug": "mistral",
+    "code": "MSTR",
+    "nameRu": "Mistral — Боевой истребитель ПВО",
+    "nameEn": "Mistral — Combat Attacker",
+    "variantRu": "Мистраль — Истребитель ПВО (M)",
+    "variantEn": "Mistral — Anti-Air Fighter (Medium)",
+    "aliases": [
+      "mstr",
+      "mistral — combat attacker",
+      "mistral — боевой истребитель пво",
+      "mistral"
+    ],
+    "shipClass": "fighter",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 1,
+    "hp": 5000,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 553,
+    "antiAir": 885,
+    "siege": 0,
+    "evasionPct": 0,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Эталон господства в воздухе (Medium)",
+    "verdict": "Один из лучших истребителей ПВО: 5 000 HP, 885 ПВО и 553 анти-корабельного урона. Быстро вырезает вражескую авиацию.",
+    "tpPriority": [
+      "1. Основная система ПВО",
+      "2. Запас прочности"
+    ],
+    "pros": [
+      "Высокие HP (5 000) и ПВО (885)",
+      "Помещается в средний ангар"
+    ],
+    "cons": [
+      "0 брони и 0% аварийного уклонения"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "spore-a404",
+    "slug": "spore-a404",
+    "code": "SPR",
+    "nameRu": "Spore A404 — Лёгкий истребитель",
+    "nameEn": "Spore A404 — Light Fighter",
+    "variantRu": "Спора A404 — Лёгкий ПВО (M)",
+    "variantEn": "Spore A404 — Anti-Air (Medium)",
+    "aliases": [
+      "spr",
+      "spore a404 — light fighter",
+      "spore a404 — лёгкий истребитель",
+      "spore a404"
+    ],
+    "shipClass": "fighter",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 1,
+    "hp": 3250,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 276,
+    "antiAir": 664,
+    "siege": 0,
+    "evasionPct": 0,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Надёжный истребитель ПВО (Medium)",
+    "verdict": "Доступная классика ПВО: 664 урона по воздуху. Хрупкий корпус (3 250 HP), но хорошо справляется с вражескими бомбардировщиками.",
+    "tpPriority": [
+      "1. Система ПВО / приоритет целей",
+      "2. Выживаемость"
+    ],
+    "pros": [
+      "Чистое ПВО (664) в среднем ангаре"
+    ],
+    "cons": [
+      "Низкий HP (3 250) и слабый урон по кораблям (276)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "sandrake",
+    "slug": "sandrake",
+    "code": "SDRK",
+    "nameRu": "Sandrake — Атмосферный перехватчик",
+    "nameEn": "Sandrake — Atmospheric Interceptor",
+    "variantRu": "Сэндрейк — Перехватчик (S)",
+    "variantEn": "Sandrake — Dual-Purpose (Small)",
+    "aliases": [
+      "sdrk",
+      "sandrake — atmospheric interceptor",
+      "sandrake — атмосферный перехватчик",
+      "sandrake"
+    ],
+    "shipClass": "fighter",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 1,
+    "hp": 3900,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 246,
+    "antiAir": 895,
+    "siege": 0,
+    "evasionPct": 0,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Лучший малый истребитель ПВО (Small)",
+    "verdict": "Лидер малого ангара (Small): невероятные 895 ПВО и 3 900 HP. Идеален в любой корабль с малыми ангарами.",
+    "tpPriority": [
+      "1. Система ПВО / урон",
+      "2. Уклонение / HP"
+    ],
+    "pros": [
+      "Самое высокое базовое ПВО среди истребителей (895)",
+      "Малый размер — поместится куда угодно"
+    ],
+    "cons": [
+      "Слабый противокорабельный урон (246)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "strix-a100",
+    "slug": "strix-a100",
+    "code": "STRX",
+    "nameRu": "Strix A100 — Штурмовик",
+    "nameEn": "Strix A100 — Joint Attacker",
+    "variantRu": "Стрикс A100 — Совм. штурм. (M)",
+    "variantEn": "Strix A100 — Joint Attacker (Medium)",
+    "aliases": [
+      "strx",
+      "strix a100 — joint attacker",
+      "strix a100 — штурмовик",
+      "strix a100"
+    ],
+    "shipClass": "fighter",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 1,
+    "hp": 4500,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 663,
+    "antiAir": 763,
+    "siege": 132,
+    "evasionPct": 0,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Баланс ПВО и удара по кораблям (Medium)",
+    "verdict": "Универсальная машина для среднего ангара: 4 500 HP, 763 ПВО, 663 по кораблям и 132 осады.",
+    "tpPriority": [
+      "1. Основное вооружение",
+      "2. Прочность / скорость"
+    ],
+    "pros": [
+      "Сильное ПВО (763) + хороший анти-шип (663)"
+    ],
+    "cons": [
+      "0 брони и 0% уклонения"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "b192-newland",
+    "slug": "b192-newland",
+    "code": "B192",
+    "nameRu": "B192 Newland — Тяжёлый штурмовик",
+    "nameEn": "B192 Newland — Heavy Attacker",
+    "variantRu": "B192 Ньюленд — Универс. (M)",
+    "variantEn": "B192 Newland — Multi-Role (Medium)",
+    "aliases": [
+      "b192",
+      "b192 newland — heavy attacker",
+      "b192 newland — тяжёлый штурмовик",
+      "b192 newland"
+    ],
+    "shipClass": "fighter",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 1,
+    "hp": 4290,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 600,
+    "antiAir": 600,
+    "siege": 90,
+    "evasionPct": 0,
+    "f2pRating": "B",
+    "starterGuaranteed": false,
+    "role": "Симметричный универсал (600 / 600)",
+    "verdict": "Простая рабочая лошадка для заполнения ангаров на старте: ровно по 600 противокорабельного и ПВО урона.",
+    "tpPriority": [
+      "1. Основная пушка"
+    ],
+    "pros": [
+      "Равный урон по воздуху и кораблям (600/600)"
+    ],
+    "cons": [
+      "Проигрывает Mistral и Vitas-A021 в поздней игре"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "janbiya-aer410",
+    "slug": "janbiya-aer410",
+    "code": "JNB",
+    "nameRu": "Janbiya Aer410 — Штурмовик",
+    "nameEn": "Janbiya Aer410 — Assault Attacker",
+    "variantRu": "Джанбия Aer410 — Штурмовик (M)",
+    "variantEn": "Janbiya Aer410 — Assault (Medium)",
+    "aliases": [
+      "jnb",
+      "janbiya aer410 — assault attacker",
+      "janbiya aer410 — штурмовик",
+      "janbiya aer410"
+    ],
+    "shipClass": "fighter",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 1,
+    "hp": 3750,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 790,
+    "antiAir": 664,
+    "siege": 82,
+    "evasionPct": 0,
+    "f2pRating": "B",
+    "starterGuaranteed": false,
+    "role": "Бюджетный ударный истребитель (M)",
+    "verdict": "790 анти-корабельного и 664 ПВО урона, но низкий HP (3 750) делает его хрупким против плотного ПВО.",
+    "tpPriority": [
+      "1. Основное орудие"
+    ],
+    "pros": [
+      "Неплохой суммарный урон для среднего ангара"
+    ],
+    "cons": [
+      "Низкий запас HP (3 750)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "bullfrog",
+    "slug": "bullfrog",
+    "code": "BFRG",
+    "nameRu": "Bullfrog — Двухцелевой бомбардировщик",
+    "nameEn": "Bullfrog — Dual-Purpose Bomber",
+    "variantRu": "Буллфрог — Осадный бомб. (L)",
+    "variantEn": "Bullfrog — Siege Bomber (Large)",
+    "aliases": [
+      "bfrg",
+      "bullfrog — dual-purpose bomber",
+      "bullfrog — двухцелевой бомбардировщик",
+      "bullfrog"
+    ],
+    "shipClass": "fighter",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "back",
+    "cp": 1,
+    "hp": 4240,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 1000,
+    "antiAir": 0,
+    "siege": 440,
+    "evasionPct": 0,
+    "f2pRating": "B",
+    "starterGuaranteed": false,
+    "role": "Осадный бомбардировщик (Large)",
+    "verdict": "Специалист по городам и базам (1 000 анти-корабельный, 440 осада). В PvP заметно уступает Vitas-B010 и Stingray.",
+    "tpPriority": [
+      "1. Бомбовый отсек / осада"
+    ],
+    "pros": [
+      "Неплохая осада для поддержки сноса городов"
+    ],
+    "cons": [
+      "Занимает Large-ангар и нет ПВО"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "stingray",
+    "slug": "stingray",
+    "code": "STNG",
+    "nameRu": "Stingray — Торпедоносец",
+    "nameEn": "Stingray — Torpedo Bomber",
+    "variantRu": "Стингрей — Стелс-торпед. (L)",
+    "variantEn": "Stingray — Stealth Torpedo (Large)",
+    "aliases": [
+      "stng",
+      "stingray — torpedo bomber",
+      "stingray — торпедоносец",
+      "stingray"
+    ],
+    "shipClass": "fighter",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "back",
+    "cp": 1,
+    "hp": 4780,
+    "armor": 0,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 1600,
+    "antiAir": 0,
+    "siege": 496,
+    "evasionPct": 0,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Торпедный бомбардировщик (Large)",
+    "verdict": "1 600 анти-корабельного и 496 осадного урона при 4 780 HP. Отличная альтернатива Vitas-B010 для больших ангаров.",
+    "tpPriority": [
+      "1. Торпедная система",
+      "2. Защита / скорость"
+    ],
+    "pros": [
+      "Высокий урон по кораблям (1 600) и осада (496)"
+    ],
+    "cons": [
+      "Требует Large-ангар; нет ПВО"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "cellular-defender",
+    "slug": "cellular-defender",
+    "code": "CD",
+    "nameRu": "Cellular Defender — Универсальный корвет",
+    "nameEn": "Cellular Defender — Multi-Role Corvette",
+    "variantRu": "Клеточный защитник",
+    "variantEn": "Cellular Defender — Multi-Role",
+    "aliases": [
+      "cd",
+      "cellular defender — multi-role corvette",
+      "cellular defender — универсальный корвет",
+      "cellular defender"
+    ],
+    "shipClass": "corvette",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Corvette Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 6100,
+    "armor": 2,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 4980,
+    "antiAir": 1803,
+    "siege": 1656,
+    "evasionPct": 10,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Король урона среди корветов",
+    "verdict": "Легендарный корвет: 4 980 анти-корабельного, 1 803 ПВО и 1 656 осады при 6 100 HP. Идеален в любом Corvette Dock.",
+    "tpPriority": [
+      "1. Торпедная / ракетная батарея (урон + КД)",
+      "2. Прочность / уклонение"
+    ],
+    "pros": [
+      "Рекордный базовый урон (4 980) среди корветов",
+      "10% аварийного уклонения (если носитель жив)"
+    ],
+    "cons": [
+      "Редкий чертёж (только техфайлы)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "cv-t800",
+    "slug": "cv-t800",
+    "code": "T800",
+    "nameRu": "CV-T800 — Корвет ПВО",
+    "nameEn": "CV-T800 — Anti-Aircraft Corvette",
+    "variantRu": "CV-T800 — Корвет ПВО",
+    "variantEn": "CV-T800 — Anti-Aircraft",
+    "aliases": [
+      "t800",
+      "cv-t800 — anti-aircraft corvette",
+      "cv-t800 — корвет пво",
+      "cv t800"
+    ],
+    "shipClass": "corvette",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Corvette Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 6900,
+    "armor": 2,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 2400,
+    "antiAir": 3192,
+    "siege": 48,
+    "evasionPct": 10,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Лучший корвет ПВО (3 192 AA)",
+    "verdict": "Один из сильнейших защитников неба: 6 900 HP, 3 192 ПВО и достойные 2 400 урона по кораблям.",
+    "tpPriority": [
+      "1. Система ПВО / точность",
+      "2. Запас прочности"
+    ],
+    "pros": [
+      "Огромное ПВО (3 192) и высокая прочность (6 900)"
+    ],
+    "cons": [
+      "Минимальная осада (48)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "nebula-chaser-pulse",
+    "slug": "nebula-chaser-pulse",
+    "code": "NBCP",
+    "nameRu": "Nebula Chaser — Импульсный корвет",
+    "nameEn": "Nebula Chaser — Pulse Cannon Corvette",
+    "variantRu": "Ловец туманн. — Импульс (B)",
+    "variantEn": "Nebula Chaser — Pulse Cannon (B)",
+    "aliases": [
+      "nbcp",
+      "nebula chaser — pulse cannon corvette",
+      "nebula chaser — импульсный корвет",
+      "nebula chaser pulse"
+    ],
+    "shipClass": "corvette",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Corvette Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 4950,
+    "armor": 2,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 3200,
+    "antiAir": 3200,
+    "siege": 64,
+    "evasionPct": 10,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Энергетический топ-корвет (3 200 / 3 200)",
+    "verdict": "Редчайший вариант с энергоуроном: 3 200 по кораблям и 3 200 ПВО (обходит броню целей!).",
+    "tpPriority": [
+      "1. Импульсная пушка (урон / перезарядка)",
+      "2. Прочность / уклонение"
+    ],
+    "pros": [
+      "Энергоурон + равный топ ПВО (3 200 / 3 200)"
+    ],
+    "cons": [
+      "Средний HP (4 950) и редкий вариант B"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "nebula-chaser-ballistic",
+    "slug": "nebula-chaser-ballistic",
+    "code": "NBC",
+    "nameRu": "Nebula Chaser — Баллистический корвет",
+    "nameEn": "Nebula Chaser — Ballistic Corvette",
+    "variantRu": "Ловец туманн. — Баллистика (A)",
+    "variantEn": "Nebula Chaser — Ballistic (A)",
+    "aliases": [
+      "nbc",
+      "nebula chaser — ballistic corvette",
+      "nebula chaser — баллистический корвет",
+      "nebula chaser ballistic"
+    ],
+    "shipClass": "corvette",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Corvette Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 5650,
+    "armor": 2,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 3120,
+    "antiAir": 667,
+    "siege": 588,
+    "evasionPct": 10,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Сбалансированный корвет урона",
+    "verdict": "Уверенные 3 120 анти-корабельного и 588 осадного урона при 5 650 HP — отличная база, пока не выпадет Pulse.",
+    "tpPriority": [
+      "1. Основное баллистическое орудие"
+    ],
+    "pros": [
+      "Хороший урон (3 120) и выше HP, чем у Pulse"
+    ],
+    "cons": [
+      "ПВО скромнее (667), урон режется броней"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "void-elfin",
+    "slug": "void-elfin",
+    "code": "VELF",
+    "nameRu": "Void Elfin — Ударный корвет",
+    "nameEn": "Void Elfin — Offensive Corvette",
+    "variantRu": "Эльф пустоты — Ударный",
+    "variantEn": "Void Elfin — Offensive",
+    "aliases": [
+      "velf",
+      "void elfin — offensive corvette",
+      "void elfin — ударный корвет",
+      "void elfin"
+    ],
+    "shipClass": "corvette",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Corvette Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 4750,
+    "armor": 2,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 3980,
+    "antiAir": 655,
+    "siege": 315,
+    "evasionPct": 10,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Второй по урону корвет (3 980)",
+    "verdict": "Высокий базовый анти-корабельный урон (3 980) — уступает только Cellular Defender. Хороший выбор для ранних AC721.",
+    "tpPriority": [
+      "1. Основная ракетная/ударная система"
+    ],
+    "pros": [
+      "Высокий урон (3 980) и 655 ПВО"
+    ],
+    "cons": [
+      "Хрупкий корпус (4 750 HP)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "s-levy9",
+    "slug": "s-levy9",
+    "code": "SL9",
+    "nameRu": "S-Levy9 — Тяжёлый торпедный корвет",
+    "nameEn": "S-Levy9 — Heavy Torpedo Escort Corvette",
+    "variantRu": "S-Levy9 — Тяж. торпедный",
+    "variantEn": "S-Levy9 — Anti-Ship Torpedo",
+    "aliases": [
+      "sl9",
+      "s-levy9 — heavy torpedo escort corvette",
+      "s-levy9 — тяжёлый торпедный корвет",
+      "s levy9"
+    ],
+    "shipClass": "corvette",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Corvette Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 4050,
+    "armor": 2,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 3792,
+    "antiAir": 0,
+    "siege": 1820,
+    "evasionPct": 10,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Анти-капитальный + осада (1 820)",
+    "verdict": "Мощные торпеды (3 792 анти-корабельный) и лучший среди корветов осадный урон (1 820), но очень низкий HP (4 050).",
+    "tpPriority": [
+      "1. Торпедный залп",
+      "2. Защита / HP"
+    ],
+    "pros": [
+      "Рекордная осада среди корветов (1 820)"
+    ],
+    "cons": [
+      "Хрупкий (4 050 HP) и нет ПВО"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "silent-assassin",
+    "slug": "silent-assassin",
+    "code": "SASS",
+    "nameRu": "Silent Assassin — Скоростной корвет",
+    "nameEn": "Silent Assassin — High-Speed Corvette",
+    "variantRu": "Тихий убийца — Скоростной",
+    "variantEn": "Silent Assassin — High-Speed",
+    "aliases": [
+      "sass",
+      "silent assassin — high-speed corvette",
+      "silent assassin — скоростной корвет",
+      "silent assassin"
+    ],
+    "shipClass": "corvette",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Corvette Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 4900,
+    "armor": 6,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 2250,
+    "antiAir": 0,
+    "siege": 630,
+    "evasionPct": 10,
+    "f2pRating": "B",
+    "starterGuaranteed": false,
+    "role": "Живучий корвет (броня 6)",
+    "verdict": "Повышенная для корвета броня (6), средний урон (2 250) и осада (630). Удобный бюджетный вариант.",
+    "tpPriority": [
+      "1. Основная пушка"
+    ],
+    "pros": [
+      "Броня 6 (в 3 раза выше базы)"
+    ],
+    "cons": [
+      "Нет ПВО и скромный урон"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "shadow-of-the-somme",
+    "slug": "shadow-of-the-somme",
+    "code": "SOTS",
+    "nameRu": "Shadow of the Somme — Тяжёлый корвет",
+    "nameEn": "Shadow of the Somme — Heavy Cannon Corvette",
+    "variantRu": "Тень Соммы — Тяж. пушки",
+    "variantEn": "Shadow of the Somme — Heavy Cannon",
+    "aliases": [
+      "sots",
+      "shadow of the somme — heavy cannon corvette",
+      "shadow of the somme — тяжёлый корвет",
+      "shadow of the somme"
+    ],
+    "shipClass": "corvette",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Corvette Table (Wiki Jan 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 7100,
+    "armor": 8,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 3240,
+    "antiAir": 0,
+    "siege": 198,
+    "evasionPct": 10,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Сверхживучий корвет-танк (7 100 HP / 8 брн)",
+    "verdict": "Новейший тяжёлый корвет: рекордные 7 100 HP, 8 брони (в 4 раза выше стандарта!) и 3 240 анти-корабельного урона.",
+    "tpPriority": [
+      "1. Тяжёлая пушка",
+      "2. Броня и прочность"
+    ],
+    "pros": [
+      "Рекордная живучесть (7 100 HP, броня 8)",
+      "Высокий урон (3 240)"
+    ],
+    "cons": [
+      "Нет ПВО и слабая осада (198)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "constantine-the-great",
+    "slug": "constantine-the-great",
+    "code": "CTG",
+    "nameRu": "Constantine the Great — Многоцелевой БК",
+    "nameEn": "Constantine the Great — Multi-Role BC",
+    "variantRu": "Константин Великий",
+    "variantEn": "Constantine the Great",
+    "aliases": [
+      "ctg",
+      "constantine the great — multi-role bc",
+      "constantine the great — многоцелевой бк",
+      "constantine the great"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Battlecruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 35,
+    "hp": 141550,
+    "armor": 160,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 400,
+    "warp": 2000,
+    "antiShip": 32717,
+    "antiAir": 0,
+    "siege": 3810,
+    "evasionPct": 40,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Эталонный БК-дамагер (32 717 урон)",
+    "verdict": "Классический топ-дамагер среди БК: 32 717 анти-корабельного урона и высокая скорость (400 / 2 000). Необходим средний ангар (C2) для полного раскрытия.",
+    "tpPriority": [
+      "1. Основная ионная / гамма-система",
+      "2. Модули C2 (ангар) / усиление брони"
+    ],
+    "pros": [
+      "Огромный базовый урон (32 717) при 400/2 000 скорости",
+      "40% аварийного уклонения (база класса)"
+    ],
+    "cons": [
+      "Броня ниже, чем у ST59/SoU (160) и нет базового ПВО"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "spear-of-uranus",
+    "slug": "spear-of-uranus",
+    "code": "SoU",
+    "nameRu": "Spear of Uranus — Тяжёлый БК",
+    "nameEn": "Spear of Uranus — Heavy Battlecruiser",
+    "variantRu": "Копьё Урана",
+    "variantEn": "Spear of Uranus — Heavy BC",
+    "aliases": [
+      "sou",
+      "spear of uranus — heavy battlecruiser",
+      "spear of uranus — тяжёлый бк",
+      "spear of uranus"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Battlecruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 35,
+    "hp": 180470,
+    "armor": 240,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 250,
+    "warp": 1250,
+    "antiShip": 26070,
+    "antiAir": 636,
+    "siege": 14385,
+    "evasionPct": 40,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Бронированный танк + топ осады (14 385)",
+    "verdict": "Главная стена переднего/среднего ряда: броня 240, 180 470 HP и колоссальная осада (14 385). Модуль B2 добавляет 3 слота под корветы.",
+    "tpPriority": [
+      "1. Основная пушечная / осадная батарея",
+      "2. Броня и HP (до 240+)"
+    ],
+    "pros": [
+      "Броня 240, 180 470 HP и рекордная осада (14 385)",
+      "Ангар на 3 корвета с модулем B2"
+    ],
+    "cons": [
+      "Очень медленный (250 / 1 250)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "shield-of-plutus",
+    "slug": "shield-of-plutus",
+    "code": "SoP",
+    "nameRu": "Shield of Plutus — Оборонительный БК",
+    "nameEn": "Shield of Plutus — Defense Battlecruiser",
+    "variantRu": "Щит Плутона",
+    "variantEn": "Shield of Plutus — Defense BC",
+    "aliases": [
+      "sop",
+      "shield of plutus — defense battlecruiser",
+      "shield of plutus — оборонительный бк",
+      "shield of plutus"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Battlecruiser Table (Wiki Jan 2025)",
+    "row": "front",
+    "cp": 35,
+    "hp": 185720,
+    "armor": 240,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 250,
+    "warp": 1250,
+    "antiShip": 19908,
+    "antiAir": 384,
+    "siege": 1851,
+    "evasionPct": 40,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Рекордный запас HP среди БК (185 720)",
+    "verdict": "Максимальная базовая прочность в классе БК (185 720 HP) и броня 240 — классический щит для принятия урона в переднем ряду.",
+    "tpPriority": [
+      "1. Система брони и энергощита",
+      "2. Защитные подсистемы"
+    ],
+    "pros": [
+      "185 720 HP и 240 брони"
+    ],
+    "cons": [
+      "Низкая скорость (250/1 250) и скромный урон (19 908)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "antontas-swordbearer",
+    "slug": "antontas-swordbearer",
+    "code": "ASB",
+    "nameRu": "Antontas Swordbearer — Командный БК",
+    "nameEn": "Antontas Swordbearer — Command Ship",
+    "variantRu": "Меченосец Антонтас",
+    "variantEn": "Antontas Swordbearer — Command",
+    "aliases": [
+      "asb",
+      "antontas swordbearer — command ship",
+      "antontas swordbearer — командный бк",
+      "antontas swordbearer"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Battlecruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 35,
+    "hp": 173600,
+    "armor": 240,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 250,
+    "warp": 1250,
+    "antiShip": 23680,
+    "antiAir": 1464,
+    "siege": 1620,
+    "evasionPct": 40,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Тяжёлый командный БК (240 броня)",
+    "verdict": "Командный лин. крейсер с 173 600 HP, 240 брони, 23 680 анти-корабельного урона и хорошим ПВО (1 464).",
+    "tpPriority": [
+      "1. Командная система / модули",
+      "2. Броня и прочность"
+    ],
+    "pros": [
+      "240 брони, 173 600 HP и 1 464 ПВО"
+    ],
+    "cons": [
+      "Медленный (250 / 1 250)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "indefatigable",
+    "slug": "indefatigable",
+    "code": "IND",
+    "nameRu": "Indefatigable — Ракетный БК (временный)",
+    "nameEn": "Indefatigable — Missile BC (Temporary)",
+    "variantRu": "Неутомимый (временный GMC)",
+    "variantEn": "Indefatigable — Missile BC (TE)",
+    "aliases": [
+      "ind",
+      "indefatigable — missile bc (temporary)",
+      "indefatigable — ракетный бк (временный)",
+      "indefatigable"
+    ],
+    "shipClass": "battlecruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Battlecruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 30,
+    "hp": 136510,
+    "armor": 90,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 250,
+    "warp": 1250,
+    "antiShip": 19369,
+    "antiAir": 1514,
+    "siege": 1889,
+    "evasionPct": 40,
+    "f2pRating": "B",
+    "starterGuaranteed": false,
+    "role": "Временный БК (GMC / Node серверы)",
+    "verdict": "Не имеет постоянного чертежа и модулей — выдаётся только временно в системах GMC. 30 ОК, 136 510 HP, броня 90, 2 корвета (B1).",
+    "tpPriority": [
+      "1. Не тратьте постоянные TP — временный корабль"
+    ],
+    "pros": [
+      "Дёшево по ОК (30 ОК) и 1 514 ПВО"
+    ],
+    "cons": [
+      "Нет модулей, броня всего 90, только временный"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "ruby-ion",
+    "slug": "ruby-ion",
+    "code": "RBYI",
+    "nameRu": "Ruby — Ионный фрегат",
+    "nameEn": "Ruby — Heavy Ion Cannon Frigate",
+    "variantRu": "Рубин — Ионная пушка (B)",
+    "variantEn": "Ruby — Ion Cannon (B)",
+    "aliases": [
+      "rbyi",
+      "ruby — heavy ion cannon frigate",
+      "ruby — ионный фрегат",
+      "ruby ion"
+    ],
+    "shipClass": "frigate",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Frigate Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 8,
+    "hp": 14970,
+    "armor": 5,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 900,
+    "warp": 4500,
+    "antiShip": 4125,
+    "antiAir": 496,
+    "siege": 618,
+    "evasionPct": 10,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Элитный фрегат энергоурона",
+    "verdict": "Один из лучших фрегатов в игре: 4 125 чистого ионного урона (пробивает броню любых БК и крейсеров) и 14 970 HP за 8 ОК.",
+    "tpPriority": [
+      "1. Ионная пушка (перезарядка / урон)",
+      "2. Прочность / уклонение"
+    ],
+    "pros": [
+      "Энергоурон 4 125 — не боится толстой брони"
+    ],
+    "cons": [
+      "Дороже обычных фрегатов (8 ОК)"
+    ],
+    "meta": {
+      "status": "official",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "official-patch-2024-06-25",
+        "fandom-wiki",
+        "seesaa-jp"
+      ]
+    }
+  },
+  {
+    "id": "ruby-defensive",
+    "slug": "ruby-defensive",
+    "code": "RBYD",
+    "nameRu": "Ruby — Оборонительный фрегат",
+    "nameEn": "Ruby — Defensive Frigate",
+    "variantRu": "Рубин — Оборонительный (C)",
+    "variantEn": "Ruby — Defensive (C)",
+    "aliases": [
+      "rbyd",
+      "ruby — defensive frigate",
+      "ruby — оборонительный фрегат",
+      "ruby defensive"
+    ],
+    "shipClass": "frigate",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Frigate Table (Wiki 2026)",
+    "row": "front",
+    "cp": 5,
+    "hp": 17550,
+    "armor": 40,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 900,
+    "warp": 4500,
+    "antiShip": 1632,
+    "antiAir": 0,
+    "siege": 656,
+    "evasionPct": 10,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Бронированный мини-танк (40 брн)",
+    "verdict": "Рекордная для фрегата броня 40 и 17 550 HP за 5 ОК — отлично впитывает ранний физический огонь.",
+    "tpPriority": [
+      "1. Броня / прочность"
+    ],
+    "pros": [
+      "Броня 40 (в 8 раз выше базы фрегата!)"
+    ],
+    "cons": [
+      "Скромный урон (1 632) и нет ПВО"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "taurus-pulse",
+    "slug": "taurus-pulse",
+    "code": "TRSP",
+    "nameRu": "Taurus — Импульсный эсминец",
+    "nameEn": "Taurus — Pulse Cannon Destroyer",
+    "variantRu": "Телец — Импульсная пушка (A)",
+    "variantEn": "Taurus — Offensive Pulse (A)",
+    "aliases": [
+      "trsp",
+      "taurus — pulse cannon destroyer",
+      "taurus — импульсный эсминец",
+      "taurus pulse"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Destroyer Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 11,
+    "hp": 36040,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": 5400,
+    "antiAir": 1405,
+    "siege": 294,
+    "evasionPct": 20,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Король энергоурона среди эсминцев",
+    "verdict": "Один из сильнейших эсминцев игры: 5 400 энергоурона, 1 405 ПВО и 36 040 HP всего за 11 ОК.",
+    "tpPriority": [
+      "1. Импульсная батарея (урон / точность / КД)",
+      "2. Броня / прочность"
+    ],
+    "pros": [
+      "Высокий энергоурон (5 400) и 1 405 ПВО за 8 ОК"
+    ],
+    "cons": [
+      "Средняя скорость (650 / 3 250)"
+    ],
+    "meta": {
+      "status": "official",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "official-patch-2024-06-25",
+        "fandom-wiki",
+        "seesaa-jp"
+      ],
+      "revisions": [
+        {
+          "field": "cp",
+          "oldValue": 8,
+          "newValue": 11,
+          "effectiveDate": "2024-06-25",
+          "patchSlug": "2024-06-cp-rebalance",
+          "sourceId": "official-patch-2024-06-25",
+          "reason": "Официальный ребаланс ОК (2024-06-25): Taurus Offensive/Assault повышены с 8 до 11 ОК."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "cp",
+          "summary": "Таблица Destroyer на Fandom Wiki (обновл. март 2026) всё ещё показывает 8 ОК, однако официальный патчноут 2024-06-25 и JP Wiki подтверждают 11 ОК.",
+          "sourceIds": [
+            "official-patch-2024-06-25",
+            "fandom-wiki",
+            "seesaa-jp"
+          ],
+          "resolved": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "taurus-assault",
+    "slug": "taurus-assault",
+    "code": "TRSA",
+    "nameRu": "Taurus — Штурмовой эсминец",
+    "nameEn": "Taurus — Assault Destroyer",
+    "variantRu": "Телец — Штурмовой (B)",
+    "variantEn": "Taurus — Assault (B)",
+    "aliases": [
+      "trsa",
+      "taurus — assault destroyer",
+      "taurus — штурмовой эсминец",
+      "taurus assault"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Destroyer Table (Wiki 2026)",
+    "row": "front",
+    "cp": 11,
+    "hp": 48036,
+    "armor": 30,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": 5700,
+    "antiAir": 436,
+    "siege": 1350,
+    "evasionPct": 20,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Сверхживучий эсминец (48 036 HP)",
+    "verdict": "Рекордный для эсминца HP (48 036!), броня 30, 5 700 урона и 1 350 осады — практически мини-крейсер за 11 ОК.",
+    "tpPriority": [
+      "1. Основная пушка",
+      "2. Броня и прочность"
+    ],
+    "pros": [
+      "48 036 HP и 30 брони всего за 8 ОК"
+    ],
+    "cons": [
+      "Ниже ПВО (436), чем у версии Offensive"
+    ],
+    "meta": {
+      "status": "official",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "official-patch-2024-06-25",
+        "fandom-wiki",
+        "seesaa-jp"
+      ],
+      "revisions": [
+        {
+          "field": "cp",
+          "oldValue": 8,
+          "newValue": 11,
+          "effectiveDate": "2024-06-25",
+          "patchSlug": "2024-06-cp-rebalance",
+          "sourceId": "official-patch-2024-06-25",
+          "reason": "Официальный ребаланс ОК (2024-06-25): Taurus Offensive/Assault повышены с 8 до 11 ОК."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "cp",
+          "summary": "Таблица Destroyer на Fandom Wiki (обновл. март 2026) всё ещё показывает 8 ОК, однако официальный патчноут 2024-06-25 и JP Wiki подтверждают 11 ОК.",
+          "sourceIds": [
+            "official-patch-2024-06-25",
+            "fandom-wiki",
+            "seesaa-jp"
+          ],
+          "resolved": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "guardian-support",
+    "slug": "guardian-support",
+    "code": "GRDS",
+    "nameRu": "Guardian — Эсминец поддержки",
+    "nameEn": "Guardian — Support Destroyer",
+    "variantRu": "Страж — Поддержка (лечение)",
+    "variantEn": "Guardian — Support (Healer)",
+    "aliases": [
+      "grds",
+      "guardian — support destroyer",
+      "guardian — эсминец поддержки",
+      "guardian support"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Destroyer Table (Wiki 2026)",
+    "row": "back",
+    "cp": 9,
+    "hp": 25650,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": 3054,
+    "antiAir": 3500,
+    "siege": 349,
+    "evasionPct": 20,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Полевой ремонт + сильное ПВО (3 500)",
+    "verdict": "Один из лучших хилеров ранней и средней игры: ремонтные БПЛА, мощное ПВО (3 500) и 3 054 анти-корабельного урона за 9 ОК.",
+    "tpPriority": [
+      "1. Ремонтные БПЛА (эффективность / КД)",
+      "2. Система ПВО"
+    ],
+    "pros": [
+      "Полевой ремонт и сильное ПВО (3 500)"
+    ],
+    "cons": [
+      "Невысокий HP (25 650)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "guardian-dual",
+    "slug": "guardian-dual",
+    "code": "GRDD",
+    "nameRu": "Guardian — Авианесущий эсминец",
+    "nameEn": "Guardian — Dual-Purpose Assault",
+    "variantRu": "Страж — Двухцелевой (2 корв.)",
+    "variantEn": "Guardian — Dual-Purpose (2 Corv.)",
+    "aliases": [
+      "grdd",
+      "guardian — dual-purpose assault",
+      "guardian — авианесущий эсминец",
+      "guardian dual"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Destroyer Table (Wiki 2026)",
+    "row": "back",
+    "cp": 14,
+    "hp": 25650,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": 3054,
+    "antiAir": 1196,
+    "siege": 349,
+    "evasionPct": 20,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Носитель 2 корветов (14 ОК)",
+    "verdict": "Надёжная платформа для 2 корветов на ранних/средних серверах (3 054 анти-корабельный, 1 196 ПВО).",
+    "tpPriority": [
+      "1. Док корветов (бафф / скорость возврата)"
+    ],
+    "pros": [
+      "Везёт 2 корвета и имеет неплохое ПВО"
+    ],
+    "cons": [
+      "Дорого по ОК (14 ОК) при 25 650 HP"
+    ],
+    "meta": {
+      "status": "official",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "official-patch-2024-06-25",
+        "fandom-wiki",
+        "seesaa-jp"
+      ]
+    }
+  },
+  {
+    "id": "jaeger-antiship",
+    "slug": "jaeger-antiship",
+    "code": "JGR",
+    "nameRu": "Jaeger — Тяжёлый авианесущий крейсер",
+    "nameEn": "Jaeger — Heavy Aircraft Cruiser",
+    "variantRu": "Егерь — Противокораб. (4 корв.)",
+    "variantEn": "Jaeger — Anti-Ship (4 Corv.)",
+    "aliases": [
+      "jgr",
+      "jaeger — heavy aircraft cruiser",
+      "jaeger — тяжёлый авианесущий крейсер",
+      "jaeger antiship"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "back",
+    "cp": 18,
+    "hp": 76190,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 500,
+    "warp": 2500,
+    "antiShip": 11700,
+    "antiAir": 535,
+    "siege": 1803,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Носитель 4 корветов + 11 700 урон",
+    "verdict": "Отличный авианесущий крейсер: везёт сразу **4 корвета**, имеет 76 190 HP и собственный урон 11 700 за 18 ОК.",
+    "tpPriority": [
+      "1. Док корветов",
+      "2. Основное орудие"
+    ],
+    "pros": [
+      "4 слота под корветы и 76 190 HP за 18 ОК"
+    ],
+    "cons": [
+      "Слабое собственное ПВО (535)"
+    ],
+    "meta": {
+      "status": "needs_verification",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ],
+      "conflicts": [
+        {
+          "field": "cp",
+          "summary": "Официальный патч 2024-06-25 повысил Jaeger Heavy Aircraft Cruiser с 18 до 20 ОК. В таблице Fandom Wiki для варианта Anti-Ship указано 18 ОК, для Support — 20 ОК. Требуется сверка в клиенте.",
+          "sourceIds": [
+            "official-patch-2024-06-25",
+            "fandom-wiki"
+          ],
+          "resolved": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "predator-aa",
+    "slug": "predator-aa",
+    "code": "PRD",
+    "nameRu": "Predator — Крейсер ПВО",
+    "nameEn": "Predator — Anti-Aircraft Cruiser",
+    "variantRu": "Хищник — ПВО (B)",
+    "variantEn": "Predator — Anti-Aircraft (B)",
+    "aliases": [
+      "prd",
+      "predator — anti-aircraft cruiser",
+      "predator — крейсер пво",
+      "predator aa"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "antonios-consortium",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "back",
+    "cp": 18,
+    "hp": 67730,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 500,
+    "warp": 2500,
+    "antiShip": 1200,
+    "antiAir": 4232,
+    "siege": 60,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Прикрытие ПВО (4 232 AA)",
+    "verdict": "Авианесущий крейсер с акцентом на оборону неба: 4 232 ПВО и 67 730 HP за 18 ОК.",
+    "tpPriority": [
+      "1. Система ПВО / ангар"
+    ],
+    "pros": [
+      "Мощное ПВО (4 232) и крепкий корпус (67 730 HP)"
+    ],
+    "cons": [
+      "Почти нет урона по кораблям (1 200)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "kccpv2-railgun",
+    "slug": "kccpv2-railgun",
+    "code": "KCCP",
+    "nameRu": "KCCPV2.0 — Лёгкий крейсер",
+    "nameEn": "KCCPV2.0 — Railgun Light Cruiser",
+    "variantRu": "KCCPV2.0 — Рельсотронный (B)",
+    "variantEn": "KCCPV2.0 — Railgun (B)",
+    "aliases": [
+      "kccp",
+      "kccpv2.0 — railgun light cruiser",
+      "kccpv2.0 — лёгкий крейсер",
+      "kccpv2 railgun"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 16,
+    "hp": 46260,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 650,
+    "warp": 3250,
+    "antiShip": 10285,
+    "antiAir": 1860,
+    "siege": 3632,
+    "evasionPct": 30,
+    "f2pRating": "B",
+    "starterGuaranteed": false,
+    "role": "Быстрый стартовый крейсер (16 ОК)",
+    "verdict": "Самый быстрый крейсер (650 / 3 250) и недорогой по ОК (16). Хорош на ранних серверах (10 285 урон, 3 632 осада), но уступает Callisto/Io в лейте.",
+    "tpPriority": [
+      "1. Рельсотронная система"
+    ],
+    "pros": [
+      "Низкий ОК (16) и высокая скорость (650 / 3 250)"
+    ],
+    "cons": [
+      "Невысокий HP для крейсера (46 260)"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    }
+  },
+  {
+    "id": "xt20-support",
+    "slug": "xt20-support",
+    "code": "XT20",
+    "nameRu": "XT-20 — Крейсер поддержки (торг.)",
+    "nameEn": "XT-20 — Support Cruiser (Trade BP)",
+    "variantRu": "XT-20 — Поддержка (торг., 14 ОК)",
+    "variantEn": "XT-20 — Support (Trade, 14 CP)",
+    "aliases": [
+      "xt20",
+      "xt-20 — support cruiser (trade bp)",
+      "xt-20 — крейсер поддержки (торг.)",
+      "xt20 support"
+    ],
+    "shipClass": "cruiser",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Cruiser Table (Wiki 2026)",
+    "row": "back",
+    "cp": 14,
+    "hp": 57510,
+    "armor": 50,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 600,
+    "warp": 3000,
+    "antiShip": 2880,
+    "antiAir": 4608,
+    "siege": 97,
+    "evasionPct": 30,
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "ПВО (4 608) + скорость за 14 ОК",
+    "verdict": "Отличный торговый крейсер (добывается у аванпостов ИИ): всего 14 ОК, 4 608 ПВО и высокая скорость (600 / 3 000).",
+    "tpPriority": [
+      "1. Подсистемы поддержки и ПВО"
+    ],
+    "pros": [
+      "Выгодные 14 ОК, 4 608 ПВО и 600/3 000 скорости"
+    ],
+    "cons": [
+      "Низкий урон по кораблям (2 880)"
+    ],
+    "meta": {
+      "status": "needs_verification",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ],
+      "conflicts": [
+        {
+          "field": "cp",
+          "summary": "Официальный патч 2024-06-25 повысил XT-20 Aircraft и Escort с 14 до 18 ОК. В таблице Fandom Wiki вариант Support числится как 14 ОК. Требуется сверка в клиенте.",
+          "sourceIds": [
+            "official-patch-2024-06-25",
+            "fandom-wiki"
+          ],
+          "resolved": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "fsv830",
+    "slug": "fsv830",
+    "code": "FSV",
+    "nameRu": "FSV830 — Корабль быстрой тактической поддержки",
+    "nameEn": "FSV830 — Fast Combat Support Ship",
+    "variantRu": "FSV830 — Вспомогательный (Phase II+)",
+    "variantEn": "FSV830 — Auxiliary Support",
+    "aliases": [
+      "fsv830",
+      "фсв830",
+      "вспомогательный",
+      "aux",
+      "sub-base",
+      "ремонт"
+    ],
+    "shipClass": "auxiliary",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Phase II+ (или временный TE с города 6+ / выдача в Angulum)",
+    "row": "back",
+    "cp": null,
+    "hp": null,
+    "armor": null,
+    "energyShield": null,
+    "storage": 0,
+    "cruise": null,
+    "warp": null,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "hangarNote": "Автономное производство фрегатов / корветов / истребителей (self-held)",
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Мобильная база ремонта и производства (макс. 90% скорости базы)",
+    "verdict": "Обязательный вспомогательный корабль в кластере Angulum (выдаётся на старте NOMA) и ценный саппорт в стандартных системах. Максимум 1 вспомогательный корабль на флот. Точные числовые ТТХ CP/HP/Броня на Wiki отсутствуют и помечены к проверке в клиенте.",
+    "tpPriority": [
+      "1. Скорость ремонта (до 90% базы)",
+      "2. Производственные линии и вместимость self-held"
+    ],
+    "pros": [
+      "Чинит союзников прямо в космосе за uEcoins (до 90% скорости базы)",
+      "Стыкуется с суб-базами / подфлотами (обновление 2024)",
+      "Временный FSV830 TE доступен через стыковку к городам Lv.6+"
+    ],
+    "cons": [
+      "Лимит строго 1 вспомогательный корабль на флот",
+      "Недоступен в стартовом сервере Dawn (Phase I)",
+      "Числовые ТТХ CP/HP/Armor требуют проверки в клиенте игры"
+    ],
+    "meta": {
+      "status": "needs_verification",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-aux",
+        "fandom-angulum",
+        "seesaa-jp"
+      ]
+    }
+  },
+  {
+    "id": "ediacaran",
+    "slug": "ediacaran",
+    "code": "EDI",
+    "nameRu": "Ediacaran — Тяжёлый вспомогательный корабль",
+    "nameEn": "Ediacaran — Heavy Firepower Auxiliary Ship",
+    "variantRu": "Ediacaran — Тяж. поддержка + БПЛА (Phase II+)",
+    "variantEn": "Ediacaran — Heavy Auxiliary",
+    "aliases": [
+      "ediacaran",
+      "эдиакар",
+      "эдиакаран",
+      "aux",
+      "вспомогательный",
+      "noma"
+    ],
+    "shipClass": "auxiliary",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Phase II+ (или покупка на торговой станции в Angulum)",
+    "row": "back",
+    "cp": null,
+    "hp": null,
+    "armor": null,
+    "energyShield": null,
+    "storage": 0,
+    "cruise": null,
+    "warp": null,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "hangarNote": "Производство фрегатов / корветов / эсминцев + модуль C2: 3 корвета",
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Тяжёлый мобильный завод и ремонтная база (макс. 110% скорости базы!)",
+    "verdict": "Более мощная боевая версия вспомогательного корабля: скорость ремонта на макс. прокачке достигает 110% скорости базы, а модуль C2 добавляет док на 3 корвета. Числовые CP/HP/Броня требуют проверки в клиенте.",
+    "tpPriority": [
+      "1. Скорость ремонта (до 110% базы)",
+      "2. Производство эсминцев и модуль C2 (корветы)"
+    ],
+    "pros": [
+      "Ремонтирует быстрее самой базы (до 110%)",
+      "Производит в поле не только фрегаты/корветы, но и эсминцы",
+      "Модуль C2 даёт ангар на 3 корвета"
+    ],
+    "cons": [
+      "Редкий чертёж Phase II+, лимит 1 вспомогательный на флот",
+      "Числовые ТТХ CP/HP/Armor требуют проверки в клиенте игры"
+    ],
+    "meta": {
+      "status": "needs_verification",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-aux",
+        "fandom-angulum"
+      ]
+    }
+  },
+  {
+    "id": "warspite",
+    "slug": "warspite",
+    "code": "WRSP",
+    "nameRu": "Warspite — Штурмовой линкор (Battleship)",
+    "nameEn": "Warspite — Assault Battleship",
+    "variantRu": "Warspite — Единственный линкор (Angulum)",
+    "variantEn": "Warspite — Assault Battleship",
+    "aliases": [
+      "warspite",
+      "варспайт",
+      "линкор",
+      "battleship",
+      "sacrum chu",
+      "angulum"
+    ],
+    "shipClass": "battleship",
+    "factionId": "sacrum-chu",
+    "blueprintPool": "Эксклюзив: сборка из фрагментов в кластере Angulum",
+    "row": "mid",
+    "cp": null,
+    "hp": null,
+    "armor": null,
+    "energyShield": null,
+    "storage": 0,
+    "cruise": null,
+    "warp": null,
+    "antiShip": 53656,
+    "antiAir": 1530,
+    "siege": 21760,
+    "hangarNote": "Осадные БПЛА CST-6: 4 ед.",
+    "f2pRating": "A",
+    "starterGuaranteed": false,
+    "role": "Танк среднего ряда и штурмовой флагман Империи Сакрум Чу",
+    "verdict": "Первый и единственный корабль класса Battleship в игре. Обладает колоссальной базовой огневой мощью (53 656 анти-корабль, 21 760 осада, 1 530 ПВО). Числовые CP/HP/Броня отсутствуют на Wiki и требуют проверки в клиенте.",
+    "tpPriority": [
+      "1. Постоянные TP получаются ТОЛЬКО повторной сборкой чертежа из фрагментов!",
+      "2. Ионный усилитель RII-600 (+15% ионный урон) и осадные БПЛА CST-6"
+    ],
+    "pros": [
+      "Абсолютно рекордная базовая огневая мощь (53 656 анти-корабль / 21 760 осада)",
+      "Модуль RII-600 (+15% ко всему ионному урону) и криты 10%×100%"
+    ],
+    "cons": [
+      "Экстремально дорого собирать и прокачивать (нет в обычных техфайлах)",
+      "Для ремонта на базе обязателен Battlecruiser Dockyard",
+      "Числовые CP/HP/Armor/Speed требуют проверки в клиенте"
+    ],
+    "meta": {
+      "status": "needs_verification",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-warspite",
+        "fandom-angulum"
+      ]
+    }
+  }
+]

@@ -9,6 +9,7 @@ import {
   Copy,
   Plus,
   RotateCcw,
+  Sparkles,
   Trash2,
   Wrench,
 } from 'lucide-react';
@@ -31,16 +32,18 @@ export function FleetBuilderClient({
   const searchParams = useSearchParams();
   const [cpLimit, setCpLimit] = useState(300);
   const [entries, setEntries] = useState<Entry[]>([
-    { slug: 'st59-standard', count: 4 },
+    { slug: 'st59-defensive', count: 3 },
     { slug: 'taurus-pulse', count: 6 },
     { slug: 'ruby-ion', count: 6 },
     { slug: 'ceres-support', count: 4 },
   ]);
   const [search, setSearch] = useState('');
+  const [starterOnly, setStarterOnly] = useState(false);
   const [copied, setCopied] = useState(false);
 
   const shipMap = useMemo(() => new Map(ships.map((s) => [s.slug, s])), [ships]);
   const idToSlug = useMemo(() => new Map(ships.map((s) => [s.id, s.slug])), [ships]);
+  const starterCount = useMemo(() => ships.filter((s) => s.starterGuaranteed).length, [ships]);
 
   useEffect(() => {
     const addSlug = searchParams.get('add');
@@ -97,6 +100,8 @@ export function FleetBuilderClient({
     let frontHp = 0;
     let repairCount = 0;
     const unknownCpShips: string[] = [];
+    const unknownDpmShips: string[] = [];
+    const unknownWarpShips: string[] = [];
     const conflictShips: string[] = [];
 
     const rowCounts: Record<string, number> = { front: 0, mid: 0, back: 0, utility: 0 };
@@ -116,10 +121,13 @@ export function FleetBuilderClient({
         if (s.row === 'front') frontHp += s.hp * e.count;
       }
       if (s.antiShip != null) totalAntiShip += s.antiShip * e.count;
+      else unknownDpmShips.push(s.nameRu);
+
       if (s.antiAir != null) totalAntiAir += s.antiAir * e.count;
       if (s.siege != null) totalSiege += s.siege * e.count;
       if (s.cruise != null) minCruise = Math.min(minCruise, s.cruise);
       if (s.warp != null) minWarp = Math.min(minWarp, s.warp);
+      else unknownWarpShips.push(s.nameRu);
 
       if (/поддерж|ремонт|support|repair|aux/i.test(`${s.role} ${s.nameRu} ${s.nameEn}`)) {
         repairCount += e.count;
@@ -128,7 +136,6 @@ export function FleetBuilderClient({
 
     const aaShare = totalAntiShip + totalAntiAir > 0 ? Math.round((totalAntiAir / (totalAntiShip + totalAntiAir)) * 100) : 0;
 
-    // Explainable tactical feedback in Russian
     const insights: Array<{ level: 'ok' | 'warn' | 'bad'; text: string }> = [];
     if (totalShips === 0) {
       insights.push({ level: 'warn', text: 'Флот пуст — выберите корабли слева или загрузите готовую сборку.' });
@@ -149,6 +156,18 @@ export function FleetBuilderClient({
         insights.push({
           level: 'warn',
           text: `Не учтён CP (нет официального значения): ${unknownCpShips.join(', ')}. Проверьте в клиенте игры.`,
+        });
+      }
+      if (unknownDpmShips.length > 0) {
+        insights.push({
+          level: 'warn',
+          text: `В сумме огневой мощи (АШ/ПВО/осада) не учтены ${unknownDpmShips.length} мод. без точных цифр урона в базе: ${unknownDpmShips.join(', ')}. Реальный урон флота выше показанного.`,
+        });
+      }
+      if (unknownWarpShips.length > 0) {
+        insights.push({
+          level: 'warn',
+          text: `У ${unknownWarpShips.length} мод. не указана скорость варпа — проверьте в игре перед дальним перелётом.`,
         });
       }
       if (conflictShips.length > 0) {
@@ -173,12 +192,12 @@ export function FleetBuilderClient({
         });
       }
 
-      if (totalAntiAir === 0 || aaShare < 10) {
+      if (unknownDpmShips.length === 0 && (totalAntiAir === 0 || aaShare < 10)) {
         insights.push({
           level: 'warn',
           text: `Слабая ПВО (${totalAntiAir.toLocaleString('ru-RU')} ед., ~${aaShare}% огневой мощи) — флот уязвим для ударной авиации и корветов. Добавьте Light Cone AA, Tundra AA или истребители перехвата.`,
         });
-      } else {
+      } else if (totalAntiAir > 0) {
         insights.push({
           level: 'ok',
           text: `Присутствует зонт ПВО: ${totalAntiAir.toLocaleString('ru-RU')} ед. (~${aaShare}% баланса АШ/ПВО).`,
@@ -212,6 +231,7 @@ export function FleetBuilderClient({
       totalAntiAir,
       totalSiege,
       totalShips,
+      unknownDpmCount: unknownDpmShips.length,
       minCruise: Number.isFinite(minCruise) ? minCruise : null,
       minWarp: Number.isFinite(minWarp) ? minWarp : null,
       rowCounts,
@@ -222,10 +242,11 @@ export function FleetBuilderClient({
   const catalogFiltered = useMemo(() => {
     const q = search.trim().toLowerCase();
     return ships.filter((s) => {
+      if (starterOnly && !s.starterGuaranteed) return false;
       if (!q) return true;
       return `${s.nameRu} ${s.nameEn} ${s.role} ${s.aliases.join(' ')}`.toLowerCase().includes(q);
     });
-  }, [ships, search]);
+  }, [ships, search, starterOnly]);
 
   const exportText = () => {
     const lines = [
@@ -234,7 +255,7 @@ export function FleetBuilderClient({
         const s = shipMap.get(e.slug);
         return s ? `- ${e.count}× ${s.nameRu} (${s.nameEn}) [${s.cp !== null ? s.cp * e.count : 'Н/Д'} CP]` : '';
       }),
-      `HP: ${analysis.totalHp.toLocaleString('ru-RU')} · АШ: ${analysis.totalAntiShip.toLocaleString('ru-RU')} · ПВО: ${analysis.totalAntiAir.toLocaleString('ru-RU')} · Осада: ${analysis.totalSiege.toLocaleString('ru-RU')}`,
+      `HP: ${analysis.totalHp.toLocaleString('ru-RU')} · АШ: ${analysis.totalAntiShip.toLocaleString('ru-RU')} · ПВО: ${analysis.totalAntiAir.toLocaleString('ru-RU')} · Осада: ${analysis.totalSiege.toLocaleString('ru-RU')}${analysis.unknownDpmCount > 0 ? ' (неполные данные)' : ''}`,
     ].filter(Boolean);
     navigator.clipboard?.writeText(lines.join('\n')).then(() => {
       setCopied(true);
@@ -268,9 +289,20 @@ export function FleetBuilderClient({
       <div className="grid gap-6 lg:grid-cols-12">
         {/* Left: Ship Picker */}
         <div className="portal-card flex flex-col rounded-xl p-4 lg:col-span-5">
-          <div className="mb-3 flex items-center justify-between gap-2">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-sm font-bold text-white">Добавить корабли</h2>
-            <span className="font-mono text-[11px] text-slate-400">{catalogFiltered.length} шт.</span>
+            <button
+              type="button"
+              onClick={() => setStarterOnly((v) => !v)}
+              className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 text-[11px] font-medium transition ${
+                starterOnly
+                  ? 'border-cyan-400 bg-cyan-500/20 text-cyan-200'
+                  : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-cyan-400/50'
+              }`}
+            >
+              <Sparkles className="h-3 w-3" />
+              Стартовые ({starterCount})
+            </button>
           </div>
           <input
             value={search}
@@ -284,16 +316,27 @@ export function FleetBuilderClient({
                 key={s.slug}
                 className="flex items-center justify-between gap-2 rounded-lg border border-slate-800/80 bg-slate-950/60 px-3 py-2"
               >
-                <div className="min-w-0">
-                  <Link href={`/ships/${s.slug}/`} className="block truncate text-xs font-semibold text-white hover:text-sky-300">
-                    {s.nameRu}
-                  </Link>
-                  <div className="flex flex-wrap items-center gap-1.5 font-mono text-[10px] text-slate-400">
-                    <span>{CLASS_META[s.shipClass]?.labelRu}</span>
-                    <span>·</span>
-                    <span className="text-amber-300">{s.cp ?? 'Н/Д'} CP</span>
-                    <span>·</span>
-                    <span>F2P {s.f2pRating}</span>
+                <div className="flex min-w-0 items-center gap-2.5">
+                  {s.imageUrl && (
+                    <img
+                      src={s.imageUrl}
+                      alt=""
+                      loading="lazy"
+                      referrerPolicy="no-referrer"
+                      className="h-9 w-14 shrink-0 rounded border border-slate-800 bg-[#060a10] object-contain"
+                    />
+                  )}
+                  <div className="min-w-0">
+                    <Link href={`/ships/${s.slug}/`} className="block truncate text-xs font-semibold text-white hover:text-sky-300">
+                      {s.nameRu}
+                    </Link>
+                    <div className="flex flex-wrap items-center gap-1.5 font-mono text-[10px] text-slate-400">
+                      <span>{CLASS_META[s.shipClass]?.labelRu}</span>
+                      <span>·</span>
+                      <span className="text-amber-300">{s.cp ?? 'Н/Д'} CP</span>
+                      <span>·</span>
+                      <span>F2P {s.f2pRating}</span>
+                    </div>
                   </div>
                 </div>
                 <button
@@ -405,6 +448,7 @@ export function FleetBuilderClient({
                         </div>
                         <div className="font-mono text-[11px] text-slate-400">
                           {s.role} · {s.cp !== null ? `${s.cp * e.count} CP (${s.cp}/шт.)` : 'CP: Н/Д'}
+                          {s.antiShip == null ? ' · урон: Н/Д' : ''}
                         </div>
                       </div>
                       <div className="flex items-center gap-1.5">
@@ -443,18 +487,21 @@ export function FleetBuilderClient({
                 <div className="text-[11px] text-slate-400">Сумм. анти-корабль</div>
                 <div className="mt-1 font-mono text-lg font-bold text-sky-300 tabular-nums">
                   {analysis.totalAntiShip.toLocaleString('ru-RU')}
+                  {analysis.unknownDpmCount > 0 ? '+' : ''}
                 </div>
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-center">
                 <div className="text-[11px] text-slate-400">Сумм. ПВО</div>
                 <div className="mt-1 font-mono text-lg font-bold text-emerald-300 tabular-nums">
                   {analysis.totalAntiAir.toLocaleString('ru-RU')}
+                  {analysis.unknownDpmCount > 0 ? '+' : ''}
                 </div>
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-center">
                 <div className="text-[11px] text-slate-400">Сумм. осада</div>
                 <div className="mt-1 font-mono text-lg font-bold text-amber-300 tabular-nums">
                   {analysis.totalSiege.toLocaleString('ru-RU')}
+                  {analysis.unknownDpmCount > 0 ? '+' : ''}
                 </div>
               </div>
             </div>

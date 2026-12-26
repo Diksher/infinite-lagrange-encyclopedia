@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import type { ShipRecord } from '@/lib/schema';
+import { ShipVisual } from './ShipVisual';
 
 const THREATS = [
   {
@@ -15,7 +16,7 @@ const THREATS = [
   },
   {
     id: 'tank',
-    label: 'Тяжёлые танки (BC / тяж. крейсеры)',
+    label: 'Тяжёлые танки (БК / тяж. крейсеры)',
     desc: 'ST59, Spear of Uranus, Chimera Heavy с высокой физической бронёй.',
     filter: (s: ShipRecord) =>
       /ион|плазм|импульс|ion|plasma|pulse|энерг/i.test(`${s.nameRu} ${s.nameEn} ${s.variantRu} ${s.role}`),
@@ -71,17 +72,18 @@ export function CountersClient({ ships }: { ships: ShipRecord[] }) {
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {picks.map((s) => (
-          <Link key={s.slug} href={`/ships/${s.slug}/`} className="portal-card rounded-xl p-4">
-            <div className="flex items-start justify-between gap-2">
-              <div>
-                <div className="text-sm font-semibold text-white">{s.nameRu}</div>
-                <div className="font-mono text-[11px] text-slate-400">{s.nameEn}</div>
+          <Link key={s.slug} href={`/ships/${s.slug}/`} className="portal-card group rounded-xl p-4">
+            <ShipVisual imageUrl={s.imageUrl} alt={s.nameRu} shipClass={s.shipClass} size="card" />
+            <div className="mt-2.5 flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <div className="truncate text-sm font-semibold text-white group-hover:text-sky-300">{s.nameRu}</div>
+                <div className="truncate font-mono text-[11px] text-slate-400">{s.nameEn}</div>
               </div>
-              <span className="rounded border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
+              <span className="shrink-0 rounded border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
                 {s.cp ?? 'Н/Д'} CP
               </span>
             </div>
-            <p className="mt-2 text-xs text-slate-300">{s.role}</p>
+            <p className="mt-1.5 text-xs text-slate-300">{s.role}</p>
           </Link>
         ))}
       </div>

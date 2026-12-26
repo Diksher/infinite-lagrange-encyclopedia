@@ -1150,6 +1150,167 @@ export const GUIDES: GuideArticle[] = [
     ],
   },
   {
+    id: 'city-siege-orgs',
+    code: 'G-13',
+    category: 'systems',
+    level: 'intermediate',
+    status: 'verified',
+    readMinutes: 4,
+    updated: '2026-12',
+    title: {
+      ru: 'Осады городов (Space Stations) и организации',
+      en: 'Space Station Sieges & Organizations',
+    },
+    summary: {
+      ru: 'Чем одиночные города отличаются от составных (Lv.6–10), составы гарнизонов, цвета на карте и лимиты Union / Guild / Clan.',
+      en: 'Stand-Alone vs Composite stations (Lv.6–10), defense fleets, ownership color codes, and Union / Guild / Clan limits.',
+    },
+    tags: ['city', 'siege', 'station', 'union', 'community'],
+    sources: [
+      {
+        label: 'Space Station — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Space_Station',
+      },
+    ],
+    sections: [
+      {
+        id: 'station-types',
+        heading: {
+          ru: '1. Одиночные vs Составные станции (правила захвата)',
+          en: '1. Stand-Alone vs Composite Stations',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: '[[space-station|Космические станции]] (бывшие «города») делятся на два типа: **Stand-Alone** (тренировка осад и ресурсы) и **Composite** (главная станция + 2 или более подстанций). В рейтинг оккупации засчитываются **только составные станции**.',
+              en: '[[space-station|Space stations]] (formerly “space cities”) are either **Stand-Alone** (resource & practice targets) or **Composite** (main station + 2+ sub-stations). Only composite stations count toward occupancy ratings.',
+            },
+          },
+          {
+            type: 'callout',
+            variant: 'warning',
+            title: { ru: 'Главную станцию нельзя бить напрямую!', en: 'Main Station Cannot Be Attacked Directly!' },
+            text: {
+              ru: 'Чтобы захватить главную станцию составного города (Lv.6–10), **одна и та же организация** должна одновременно контролировать **все её подстанции**. Только тогда права владения (включая Врата Лагранжа или маяки внутри города) перейдут к вам.',
+              en: 'To flip a Composite main station (Lv.6–10), **one single union** must simultaneously occupy **all sub-stations**. Only then does ownership of the main hub (and any Lagrange Gate inside) transfer.',
+            },
+          },
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Уровень', en: 'Level' },
+              { ru: 'Структура', en: 'Structure' },
+              { ru: 'Охрана (Wiki)', en: 'Defense Fleets (Wiki)' },
+            ],
+            rows: [
+              [{ ru: 'Lv. 2', en: 'Lv. 2' }, { ru: 'Всегда одиночная', en: 'Always stand-alone' }, { ru: '8× флотов Lv.16 (фрегаты + эсминцы)', en: '8× Lv.16 (frigates & destroyers)' }],
+              [{ ru: 'Lv. 3', en: 'Lv. 3' }, { ru: 'Всегда одиночная (столица старта)', en: 'Always stand-alone (starter capital)' }, { ru: '16× флотов Lv.24 (+ крейсеры)', en: '16× Lv.24 (+ cruisers)' }],
+              [{ ru: 'Lv. 5', en: 'Lv. 5' }, { ru: 'Одиночная или подстанция Lv.6', en: 'Stand-alone or Lv.6 sub-station' }, { ru: 'Авиация, эсминцы, крейсеры и БК', en: 'Aircraft, destroyers, cruisers & BCs' }],
+              [{ ru: 'Lv. 6', en: 'Lv. 6' }, { ru: 'Главная + 2+ подстанции Lv.5', en: 'Main + 2+ Lv.5 sub-stations' }, { ru: 'Засчитывается в рейтинг', en: 'Counts toward occupancy' }],
+              [{ ru: 'Lv. 7', en: 'Lv. 7' }, { ru: 'Всегда составная (главная + суб. Lv.7)', en: 'Composite (main + Lv.7 subs)' }, { ru: 'Тяжёлые гарнизоны', en: 'Heavy garrison fleets' }],
+              [{ ru: 'Lv. 9–10', en: 'Lv. 9–10' }, { ru: 'Суб. Lv.9 → единственная Lv.10 на сервер', en: 'Lv.9 subs → unique Lv.10 per system' }, { ru: 'Максимальная награда и контроль', en: 'System centerpiece' }],
+            ],
+          },
+        ],
+      },
+      {
+        id: 'colors-and-orgs',
+        heading: {
+          ru: '2. Цвета на карте и виды организаций',
+          en: '2. Map Colors & Organization Types',
+        },
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              { ru: '**Цвета городов:** Жёлтый — нейтральные ИИ; Красный — враги / каперы; Оранжевый — чужой нейтральный союз; Бирюзовый — союзник; Синий — ваш союз.', en: '**Ownership colors:** Yellow (neutral NPC), Red (hostile/privateers/enemies), Orange (other unions), Teal (ally), Blue (your union).' },
+              { ru: '**Трожит (Trojite):** очки рейтинга со станций в системах Trojite начисляются ежедневно в **00:00 UTC** и остаются за владельцем навсегда.', en: '**Trojite scoring:** active Trojite composite stations award permanent rating points daily at **00:00 UTC**.' },
+              { ru: '**Форматы [[org|организаций]]:** Юнион (`100` чел.), Гильдия (`50` чел.), Клан (`30` чел.) до 50 уровня; объединяются в **Community** (варп по чужим стройкам внутри Community отключён).', en: '**[[org|Organizations]]:** Union (`100`), Guild (`50`), Clan (`30`), max Lv.50; can link into **Communities** (note: cross-org warp to structures stays disabled).' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'super-capitals-battleship',
+    code: 'G-14',
+    category: 'combat',
+    level: 'advanced',
+    status: 'verified',
+    readMinutes: 4,
+    updated: '2026-12',
+    title: {
+      ru: 'Сверхтяжёлые корабли: модули БК и линкор Warspite',
+      en: 'Super Capitals: BC Modules & Warspite Battleship',
+    },
+    summary: {
+      ru: 'Зона 7, уклонение 40%, сменные модули вместо вариантов, временный Indefatigable и единственный в игре линкор Warspite из Ангулума.',
+      en: 'Zone 7 Super Capital Shipyard, 40% BC evasion, modular swapping, temporary Indefatigable, and the Angulum-exclusive Warspite battleship.',
+    },
+    tags: ['battlecruiser', 'battleship', 'warspite', 'modules', 'super-capital'],
+    sources: [
+      {
+        label: 'Battlecruiser — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Battlecruiser',
+      },
+      {
+        label: 'Warspite & Battleships — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Warspite',
+      },
+      {
+        label: 'Battleships — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Battleships',
+      },
+    ],
+    sections: [
+      {
+        id: 'bc-rules',
+        heading: {
+          ru: '1. Особенности линейных крейсеров (БК)',
+          en: '1. Battlecruiser Core Rules',
+        },
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              { ru: 'Постройка возможна только с **7-й зоны базы**: требуются `Battlecruiser Dockyard` + `Super Capital Shipyard I` (или II через стыковку).', en: 'Built starting in **Base Zone 7** via `Battlecruiser Dockyard` + `Super Capital Shipyard I` (or docked II).' },
+              { ru: 'Базовое **аварийное уклонение всех БК — 40%** (выше крейсеров 30%, эсминцев 20% и корветов 10%).', en: 'All battlecruisers share **40% emergency evasion** (above cruisers 30%, destroyers 20%, corvettes 10%).' },
+              { ru: 'Вместо вариантов (A/B/C) у всех сверхтяжёлых кораблей стоят **сменные модули** (`Ultra Type`), разблокировка небазового модуля стоит 10 тех-очков.', en: 'Instead of variants (A/B/C), super capitals equip **swappable modules** (`Ultra Type`).' },
+              { ru: '**Indefatigable** выдаётся только как временный чертёж на серверах GMC/Node и не имеет модулей.', en: '**Indefatigable** is available only as a temporary blueprint in GMC/Node servers without modules.' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'warspite-bb',
+        heading: {
+          ru: '2. Линкор Warspite — единственный корабль класса Battleship',
+          en: '2. Warspite — The Game’s Only Battleship',
+        },
+        blocks: [
+          {
+            type: 'callout',
+            variant: 'info',
+            title: { ru: 'Эксклюзив кластера Angulum', en: 'Angulum Cluster Exclusive' },
+            text: {
+              ru: '[[angulum|Кластер Ангулум]] — единственный способ собрать **Warspite - Assault Battleship** по фрагментам. Базовая огневая мощь по Wiki: **`53 656` анти-корабельный**, **`1 530` ПВО**, **`21 760` осада** (плюс 4 осадных БПЛА CST-6 и +15% ионного урона).',
+              en: 'The [[angulum|Angulum Cluster]] is the sole source of **Warspite - Assault Battleship** fragments. Verified Wiki firepower: **`53,656` anti-ship**, **`1,530` AA**, **`21,760` siege** (plus 4 CST-6 Siege UAVs & +15% ion damage).',
+            },
+          },
+          {
+            type: 'paragraph',
+            text: {
+              ru: 'Для ремонта Warspite на базе обязателен `Battlecruiser Dockyard`. Постоянные тех-очки для класса Battleship нельзя выбить из обычных техфайлов — они получаются **только при повторной сборке полного чертежа** из фрагментов.',
+              en: 'Repairing Warspite requires the `Battlecruiser Dockyard`. Permanent Battleship Tech Points cannot drop from standard tech files — you must **reassemble a duplicate full blueprint** from fragments.',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  {
     id: 'author-template',
     code: 'TPL-01',
     category: 'template',

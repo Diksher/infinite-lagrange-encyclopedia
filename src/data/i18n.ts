@@ -72,12 +72,12 @@ export const UI_TEXT = {
     },
     modulesTitle: { ru: 'Интерактивные модули', en: 'Interactive Modules' },
     skeletonNoteTitle: {
-      ru: 'Источники и актуальность данных (Волна 4)',
-      en: 'Sources & Update Status (Wave 4)',
+      ru: 'Источники и актуальность данных (Волна 5)',
+      en: 'Sources & Update Status (Wave 5)',
     },
     skeletonNoteText: {
-      ru: 'Сайт ориентирован на русскую локализацию игры (Star Hunter — Infinite Lagrange), а данные собираются и проверяются по актуальным мировым источникам и патчам 2025–2026 (удаление Research Agreement 11.06.2025, обновление Enhancement UI 25.03.2025, переименование соглашений 02.01.2025, дипломатия Interlocutor 16.04.2025, правки базы 30.09.2025). Сейчас загружено 56 кораблей и авиации, 13 гайдов и 27 терминов.',
-      en: 'Focused on the Russian localization terminology (Star Hunter — Infinite Lagrange) using verified global sources and 2025–2026 patch notes (RA retirement 2025-06-11, Enhancement UI 2025-03-25, Identity renaming 2025-01-02, Interlocutor transfer patch 2025-04-16, base construction patch 2025-09-30). Currently loaded: 56 ships & aircraft, 13 guides, and 27 terms.',
+      ru: 'Сайт ориентирован на русскую локализацию игры (Star Hunter — Infinite Lagrange), а данные собираются и проверяются по актуальным мировым источникам и патчам 2023–2026 (скорость и средний варп 05.12.2023, переименование соглашений 02.01.2025, Enhancement UI 25.03.2025, Interlocutor 16.04.2025, удаление Research Agreement 11.06.2025, база 30.09.2025). Сейчас загружено 74 корабля и авиации, 15 гайдов и 28 терминов.',
+      en: 'Focused on the Russian localization terminology (Star Hunter — Infinite Lagrange) using verified global sources and 2023–2026 patches (average warp 2023-12-05, Identity renaming 2025-01-02, Enhancement UI 2025-03-25, Interlocutor 2025-04-16, RA retirement 2025-06-11, base patch 2025-09-30). Currently loaded: 74 ships & aircraft, 15 guides, and 28 terms.',
     },
   },
   guides: {

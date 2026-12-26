@@ -146,8 +146,8 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       en: 'High-speed travel mode toward operations, outposts, or mining platforms.',
     },
     fullDef: {
-      ru: 'Скорость флота определяется самым медленным кораблём в составе! Отправьте быстрый разведчик (FG300 Recon) на точку, чтобы остальные флоты могли прыгать к операции по варпу.',
-      en: 'Fleet speed matches its slowest ship. Send a fast recon hull ahead so heavier fleets can warp directly to the operation.',
+      ru: 'С обновления 05.12.2023 скорость **варпа** флота считается как **среднее значение** варп-скорости всех кораблей в составе (а при обычном круизе корабли постепенно разгоняются до максимума 1 200). Быстрый разведчик всё равно полезен, чтобы первым поставить операцию и открыть точку варпа для тяжёлых флотов.',
+      en: 'Since the 2023-12-05 speed update, a fleet’s **warp speed** is calculated as the **average warp speed** across all ships in the formation (and cruising ships accelerate up to a 1,200 cap). Fast recon hulls remain vital to arrive first and open a warp anchor.',
     },
     aliases: ['warp', 'варп', 'прыжок'],
   },
@@ -390,6 +390,21 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       en: 'No utility ships — resources come from Floating Wreckages and ruins. Warp Drive fails outside green Warping Stability Zones. Every fleet requires an auxiliary ship (starting FSV830 provided by NOMA).',
     },
     aliases: ['angulum', 'ангулум', 'кластер ангулум', 'lglr'],
+  },
+  {
+    id: 'space-station',
+    code: 'CTY',
+    category: 'seasons',
+    term: { ru: 'Космические станции (города)', en: 'Space Stations (Cities)' },
+    shortDef: {
+      ru: 'Захватываемые базы от 2 до 10 уровня: одиночные (Stand-Alone) и составные (Composite).',
+      en: 'Capturable stations (Lv.2–10): Stand-Alone and Composite main+sub-station complexes.',
+    },
+    fullDef: {
+      ru: 'У составных станций (Lv.6–10) нельзя напрямую атаковать главный узел — организация должна одновременно захватить **все подстанции**. Только составные станции засчитываются в рейтинг оккупации. Уровень 10 существует в единственном экземпляре на систему.',
+      en: 'Composite stations (Lv.6–10) cannot be attacked directly — your union must simultaneously capture **all sub-stations**. Only composite stations count toward occupancy rating. Only one Lv.10 station exists per star system.',
+    },
+    aliases: ['city', 'город', 'города', 'осада', 'space station', 'станция'],
   },
   {
     id: 'bc',

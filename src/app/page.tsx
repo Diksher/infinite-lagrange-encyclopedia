@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { MobileHomeExperience } from '@/components/MobileHomeExperience';
 import {
   ArrowRight,
   BookOpen,
@@ -32,6 +33,7 @@ export default function HomePage() {
 
   return (
     <div className="space-y-12">
+      <MobileHomeExperience />
       {/* Hero section */}
       <section className="relative overflow-hidden rounded-2xl border border-sky-400/20 bg-[#080f18]">
         <img

@@ -14,7 +14,7 @@ import {
   Wrench,
 } from 'lucide-react';
 import type { FleetBuild, ShipRecord } from '@/lib/schema';
-import { CLASS_META } from '@/lib/site';
+import { CLASS_META, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
 
 interface Entry {
@@ -331,6 +331,11 @@ export function FleetBuilderClient({
                       {s.nameRu}
                     </Link>
                     <div className="flex flex-wrap items-center gap-1.5 font-mono text-[10px] text-slate-400">
+                      {s.variantCode && (
+                        <span className={`rounded border px-1 py-0.2 font-bold ${VARIANT_BADGE_STYLES[s.variantCode] ?? ''}`}>
+                          {s.variantCode}
+                        </span>
+                      )}
                       <span>{CLASS_META[s.shipClass]?.labelRu}</span>
                       <span>·</span>
                       <span className="text-amber-300">{s.cp ?? 'Н/Д'} CP</span>

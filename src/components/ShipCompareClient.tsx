@@ -5,7 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { X } from 'lucide-react';
 import type { ShipRecord } from '@/lib/schema';
-import { CLASS_META, FACTION_LABELS } from '@/lib/site';
+import { CLASS_META, FACTION_LABELS, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
 import { ShipVisual } from './ShipVisual';
 
@@ -40,6 +40,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
     higherBetter?: boolean;
   }> = [
     { label: 'Класс', getVal: (s) => CLASS_META[s.shipClass]?.labelRu ?? s.shipClass },
+    { label: 'Тип модификации', getVal: (s) => (s.variantCode ? `Тип ${s.variantCode} (${s.variantRu})` : s.variantRu) },
     { label: 'Компания / фракция', getVal: (s) => FACTION_LABELS[s.factionId] ?? s.factionId },
     { label: 'F2P рейтинг', getVal: (s) => s.f2pRating },
     { label: 'Стартовый корабль', getVal: (s) => (s.starterGuaranteed ? 'Да' : 'Нет') },
@@ -75,7 +76,8 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
             .filter((s) => !selected.includes(s.slug))
             .map((s) => (
               <option key={s.slug} value={s.slug}>
-                {s.nameRu} ({s.cp ?? 'Н/Д'} CP)
+                {s.nameRu}
+                {s.variantCode ? ` [Тип ${s.variantCode}]` : ''} ({s.cp ?? 'Н/Д'} CP)
               </option>
             ))}
         </select>
@@ -85,6 +87,11 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
               key={s.slug}
               className="inline-flex items-center gap-1.5 rounded-md border border-sky-400/35 bg-sky-500/10 px-2.5 py-1 text-xs text-sky-200"
             >
+              {s.variantCode && (
+                <span className={`rounded border px-1 font-mono text-[10px] font-bold ${VARIANT_BADGE_STYLES[s.variantCode] ?? ''}`}>
+                  {s.variantCode}
+                </span>
+              )}
               {s.nameRu}
               <button
                 onClick={() => setSelected(selected.filter((id) => id !== s.slug))}
@@ -108,7 +115,14 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
                   <Link href={`/ships/${s.slug}/`} className="mt-2 block text-sm font-bold text-white hover:text-sky-300">
                     {s.nameRu}
                   </Link>
-                  <div className="mt-0.5 font-mono text-[10px] font-normal text-slate-400">{s.nameEn}</div>
+                  <div className="mt-0.5 flex flex-wrap items-center gap-1.5 font-mono text-[10px] font-normal text-slate-400">
+                    {s.variantCode && (
+                      <span className={`rounded border px-1.5 py-0.5 font-bold ${VARIANT_BADGE_STYLES[s.variantCode] ?? ''}`}>
+                        Тип {s.variantCode}
+                      </span>
+                    )}
+                    <span>{s.nameEn}</span>
+                  </div>
                   <div className="mt-1.5">
                     <StatusBadge status={s.meta.status} compact />
                   </div>

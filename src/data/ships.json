@@ -1,5 +1,62 @@
 [
   {
+    "id": "fg300-multirole",
+    "slug": "fg300-multirole",
+    "code": "FG300",
+    "nameRu": "FG300 — Многоцелевой фрегат",
+    "nameEn": "FG300 — Multi-Role Frigate",
+    "variantRu": "Многоцелевой (A)",
+    "variantEn": "Multi-Role Type (A)",
+    "aliases": [
+      "fg300",
+      "fg300 — multi-role frigate",
+      "fg300 — многоцелевой фрегат",
+      "fg300 multirole"
+    ],
+    "shipClass": "frigate",
+    "factionId": "dawn-accord",
+    "blueprintPool": "Стартовый / гарантированный",
+    "row": "mid",
+    "cp": 3,
+    "hp": 9650,
+    "armor": 5,
+    "energyShield": 0,
+    "storage": 2000,
+    "cruise": 1000,
+    "warp": 5000,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 10,
+    "f2pRating": "C",
+    "starterGuaranteed": true,
+    "role": "Стартовый урон (ранний PVE)",
+    "verdict": "Самый первый корабль в ангаре. Хорош только в первые часы против слабых каперов: разовый урон 30 плохо пробивает броню.",
+    "tpPriority": [
+      "1. Не тратьте постоянные тех-очки",
+      "2. Временные TP — в урон / перезарядку"
+    ],
+    "pros": [
+      "Доступен с первой минуты игры",
+      "Помогает закрыть первые миссии против пиратов"
+    ],
+    "cons": [
+      "Низкий разовый урон (30) режется бронёй эсминцев и выше"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ab/FG300VarA.png/revision/latest/scale-to-width-down/640?cb=20210804151632",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300",
+    "hullKey": "fg300",
+    "variantCode": "A",
+    "variantAdvice": "Дешёвый базовый урон в самом начале. Проигрывает B по выживаемости и C по скорости разведки."
+  },
+  {
     "id": "fg300-armored",
     "slug": "fg300-armored",
     "code": "FG300",
@@ -54,7 +111,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/0/07/FG300VarB.png/revision/latest/scale-to-width-down/640?cb=20210804192747",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300_-_Armored_Frigate"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300_-_Armored_Frigate",
+    "hullKey": "fg300",
+    "variantCode": "B",
+    "variantAdvice": "Лучший стартовый «щит» переднего ряда: держит удар дольше A и C, пока средний ряд бьёт."
   },
   {
     "id": "fg300-recon",
@@ -108,61 +168,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/2/27/FG300VarC.png/revision/latest/scale-to-width-down/640?cb=20210805124619",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300_-_Recon_Frigate"
-  },
-  {
-    "id": "fg300-multirole",
-    "slug": "fg300-multirole",
-    "code": "FG300",
-    "nameRu": "FG300 — Многоцелевой фрегат",
-    "nameEn": "FG300 — Multi-Role Frigate",
-    "variantRu": "Многоцелевой (A)",
-    "variantEn": "Multi-Role Type (A)",
-    "aliases": [
-      "fg300",
-      "fg300 — multi-role frigate",
-      "fg300 — многоцелевой фрегат",
-      "fg300 multirole"
-    ],
-    "shipClass": "frigate",
-    "factionId": "dawn-accord",
-    "blueprintPool": "Стартовый / гарантированный",
-    "row": "mid",
-    "cp": 3,
-    "hp": 9650,
-    "armor": 5,
-    "energyShield": 0,
-    "storage": 2000,
-    "cruise": 1000,
-    "warp": 5000,
-    "antiShip": null,
-    "antiAir": null,
-    "siege": null,
-    "evasionPct": 10,
-    "f2pRating": "C",
-    "starterGuaranteed": true,
-    "role": "Стартовый урон (ранний PVE)",
-    "verdict": "Самый первый корабль в ангаре. Хорош только в первые часы против слабых каперов: разовый урон 30 плохо пробивает броню.",
-    "tpPriority": [
-      "1. Не тратьте постоянные тех-очки",
-      "2. Временные TP — в урон / перезарядку"
-    ],
-    "pros": [
-      "Доступен с первой минуты игры",
-      "Помогает закрыть первые миссии против пиратов"
-    ],
-    "cons": [
-      "Низкий разовый урон (30) режется бронёй эсминцев и выше"
-    ],
-    "meta": {
-      "status": "community_tested",
-      "lastVerifiedAt": "2026-12-26",
-      "sourceIds": [
-        "fandom-wiki"
-      ]
-    },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ab/FG300VarA.png/revision/latest/scale-to-width-down/640?cb=20210804151632",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/FG300_-_Recon_Frigate",
+    "hullKey": "fg300",
+    "variantCode": "C",
+    "variantAdvice": "Самый быстрый варп и скорость среди FG300 — идеален для разведчик-варпа и захвата точек, но слабый в бою."
   },
   {
     "id": "ac721-logistics",
@@ -217,7 +226,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/71/AC721VarA.png/revision/latest/scale-to-width-down/640?cb=20210907144358",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/AC721_-_Heavy_Logistics_Destroyer"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/AC721_-_Heavy_Logistics_Destroyer",
+    "hullKey": "ac721",
+    "variantCode": "A",
+    "variantAdvice": "Максимальный грузовой трюм для добычи и перевозки ресурсов в связке с шахтёрами."
   },
   {
     "id": "ac721-aircraft",
@@ -272,8 +284,11 @@
         "seesaa-jp"
       ]
     },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/71/AC721VarA.png/revision/latest/scale-to-width-down/640?cb=20210907144358",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/AC721"
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/1/1d/AC721VarB.png/revision/latest/scale-to-width-down/640?cb=20211026185209",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:AC721VarB.png",
+    "hullKey": "ac721",
+    "variantCode": "B",
+    "variantAdvice": "Несёт 2 корвета — даёт серьёзный скачок огневой мощи в начале/середине игры вместо грузового трюма."
   },
   {
     "id": "cas066-generic",
@@ -329,7 +344,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/3/3d/CAS066VarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/CAS066_-_Generic_Cruiser"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/CAS066_-_Generic_Cruiser",
+    "hullKey": "cas066",
+    "variantCode": "A",
+    "variantAdvice": "Надёжный стартовый крейсер-универсал (варианты B/C/D пока готовятся к добавлению)."
   },
   {
     "id": "kccpv2-integrated",
@@ -383,7 +401,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c4/KCCPV2.0VarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0_-_Light_Attack_Cruiser"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0_-_Light_Attack_Cruiser",
+    "hullKey": "kccpv2",
+    "variantCode": "A",
+    "variantAdvice": "Доступный универсал среднего ряда со сбалансированным базовым уроном."
   },
   {
     "id": "st59-defensive",
@@ -441,115 +462,6 @@
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/8/8f/ST59Holographic.png/revision/latest/scale-to-width-down/640?cb=20220221190940",
     "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/ST59_-_Defensive_Battlecruiser"
-  },
-  {
-    "id": "spear-uranus",
-    "slug": "spear-uranus",
-    "code": "SoU",
-    "nameRu": "Spear of Uranus — Копьё Урана",
-    "nameEn": "Spear of Uranus — Heavy Battlecruiser",
-    "variantRu": "Тяжёлый БК",
-    "variantEn": "Heavy Battlecruiser",
-    "aliases": [
-      "sou",
-      "spear of uranus — heavy battlecruiser",
-      "spear of uranus — копьё урана",
-      "spear uranus"
-    ],
-    "shipClass": "battlecruiser",
-    "factionId": "antonios-consortium",
-    "blueprintPool": "Техфайлы · Battlecruiser Table (Wiki 2026)",
-    "row": "front",
-    "cp": 35,
-    "hp": 180470,
-    "armor": 240,
-    "energyShield": 0,
-    "storage": 0,
-    "cruise": 250,
-    "warp": 1250,
-    "antiShip": null,
-    "antiAir": null,
-    "siege": null,
-    "evasionPct": 40,
-    "f2pRating": "S",
-    "starterGuaranteed": false,
-    "role": "Топ-1 лин. крейсер / осада и танк",
-    "verdict": "Один из самых тяжёлых и прочных кораблей в игре (180 470 HP, база 240 брони, ранг S / #1 среди БК по Wiki). Медленный (круиз 250), но сокрушительный в осадах и бою.",
-    "tpPriority": [
-      "1. Основная пушечная / рельсовая система",
-      "2. Броня и запас прочности"
-    ],
-    "pros": [
-      "Огромный запас HP (180 470) и база брони 240",
-      "Мощнейший осадный урон (14 385)"
-    ],
-    "cons": [
-      "Очень медленный (250 круиз / 1 250 варп)",
-      "Дорогой (35 ОК) и редкий чертёж"
-    ],
-    "meta": {
-      "status": "community_tested",
-      "lastVerifiedAt": "2026-12-26",
-      "sourceIds": [
-        "fandom-wiki"
-      ]
-    },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/4/4d/Sou_plain.png/revision/latest/scale-to-width-down/640?cb=20210910164803",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Spear_of_Uranus_-_Heavy_Battlecruiser"
-  },
-  {
-    "id": "constantine-great",
-    "slug": "constantine-great",
-    "code": "CTG",
-    "nameRu": "Constantine the Great — Константин",
-    "nameEn": "Constantine the Great — Battlecruiser",
-    "variantRu": "Многоцелевой БК",
-    "variantEn": "Multi-Role Battlecruiser",
-    "aliases": [
-      "ctg",
-      "constantine the great — battlecruiser",
-      "constantine the great — константин",
-      "constantine great"
-    ],
-    "shipClass": "battlecruiser",
-    "factionId": "antonios-consortium",
-    "blueprintPool": "Техфайлы · Battlecruiser Table (Wiki 2026)",
-    "row": "mid",
-    "cp": 35,
-    "hp": 141550,
-    "armor": 160,
-    "energyShield": 0,
-    "storage": 0,
-    "cruise": 400,
-    "warp": 2000,
-    "antiShip": null,
-    "antiAir": null,
-    "siege": null,
-    "evasionPct": 40,
-    "f2pRating": "A",
-    "starterGuaranteed": false,
-    "role": "Мощный дамагер среднего ряда",
-    "verdict": "Высокий базовый анти-корабельный урон (32 717) при хорошей скорости (400 / 2 000). Не такой толстый, как ST59/SoU, но отлично вырезает цели.",
-    "tpPriority": [
-      "1. Энергетические / основные орудия",
-      "2. Защита корпуса / приоритет целей"
-    ],
-    "pros": [
-      "Очень высокий базовый урон (32 717)",
-      "Хорошая мобильность для БК (400 / 2 000)"
-    ],
-    "cons": [
-      "Нет базового ПВО (AA: —)"
-    ],
-    "meta": {
-      "status": "community_tested",
-      "lastVerifiedAt": "2026-12-26",
-      "sourceIds": [
-        "fandom-wiki"
-      ]
-    },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/e/e0/ConstantinetheGreatHolographic.png/revision/latest/scale-to-width-down/640?cb=20220418212501",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Constantine_the_Great_-_Multi-Role_Battlecruiser"
   },
   {
     "id": "eternal-storm",
@@ -1140,7 +1052,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/96/RubyVarA.png/revision/latest/scale-to-width-down/640?cb=20210818132018",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
+    "hullKey": "ruby",
+    "variantCode": "A",
+    "variantAdvice": "Физический рельсотрон — дешевле по CP и хорош по целям со слабой бронёй."
   },
   {
     "id": "eris-heavy-cannon",
@@ -1197,59 +1112,6 @@
     "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Eris_I"
   },
   {
-    "id": "tundra-aircraft",
-    "slug": "tundra-aircraft",
-    "code": "TND",
-    "nameRu": "«Тундра» (Tundra) — Авианесущий эсминец",
-    "nameEn": "Tundra — Aircraft Destroyer",
-    "variantRu": "Тундра — Авианесущий",
-    "variantEn": "Tundra — Aircraft",
-    "aliases": [
-      "tnd",
-      "tundra — aircraft destroyer",
-      "«тундра» (tundra) — авианесущий эсминец",
-      "tundra aircraft"
-    ],
-    "shipClass": "destroyer",
-    "factionId": "jupiter-industries",
-    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
-    "row": "back",
-    "cp": 9,
-    "hp": 36640,
-    "armor": 20,
-    "energyShield": 0,
-    "storage": 0,
-    "cruise": 700,
-    "warp": 3500,
-    "antiShip": null,
-    "antiAir": null,
-    "siege": null,
-    "evasionPct": 20,
-    "f2pRating": "S",
-    "starterGuaranteed": false,
-    "role": "Носитель истребителей (S-tier #2)",
-    "verdict": "Один из лучших носителей истребителей за скромные 9 ОК (ранг S / #2 среди эсминцев). Крепкий корпус (36 640 HP) и высокая эффективность авиации.",
-    "tpPriority": [
-      "1. Ангар истребителей (урон / кулдаун / возврат)",
-      "2. Живучесть при нехватке защиты"
-    ],
-    "pros": [
-      "9 ОК и 36 640 HP — лучший компактный авианосец"
-    ],
-    "cons": [
-      "Нужны хорошие истребители для раскрытия силы"
-    ],
-    "meta": {
-      "status": "community_tested",
-      "lastVerifiedAt": "2026-12-26",
-      "sourceIds": [
-        "fandom-wiki"
-      ]
-    },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/8/87/TundraVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232100",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra"
-  },
-  {
     "id": "tundra-support",
     "slug": "tundra-support",
     "code": "TND",
@@ -1301,7 +1163,66 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/8/87/TundraVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232100",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Tundra",
+    "hullKey": "tundra",
+    "variantCode": "A",
+    "variantAdvice": "Один из лучших ремонтных эсминцев: 1 отряд ремонтных БПЛА + 2 отряда ПВО БПЛА."
+  },
+  {
+    "id": "tundra-aircraft",
+    "slug": "tundra-aircraft",
+    "code": "TND",
+    "nameRu": "«Тундра» (Tundra) — Авианесущий эсминец",
+    "nameEn": "Tundra — Aircraft Destroyer",
+    "variantRu": "Тундра — Авианесущий",
+    "variantEn": "Tundra — Aircraft",
+    "aliases": [
+      "tnd",
+      "tundra — aircraft destroyer",
+      "«тундра» (tundra) — авианесущий эсминец",
+      "tundra aircraft"
+    ],
+    "shipClass": "destroyer",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Destroyer Table & Ranking (Wiki 2026)",
+    "row": "back",
+    "cp": 9,
+    "hp": 36640,
+    "armor": 20,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 700,
+    "warp": 3500,
+    "antiShip": null,
+    "antiAir": null,
+    "siege": null,
+    "evasionPct": 20,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Носитель истребителей (S-tier #2)",
+    "verdict": "Один из лучших носителей истребителей за скромные 9 ОК (ранг S / #2 среди эсминцев). Крепкий корпус (36 640 HP) и высокая эффективность авиации.",
+    "tpPriority": [
+      "1. Ангар истребителей (урон / кулдаун / возврат)",
+      "2. Живучесть при нехватке защиты"
+    ],
+    "pros": [
+      "9 ОК и 36 640 HP — лучший компактный авианосец"
+    ],
+    "cons": [
+      "Нужны хорошие истребители для раскрытия силы"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/5/5f/TundraVarB.png/revision/latest/scale-to-width-down/640?cb=20211228210802",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:TundraVarB.png",
+    "hullKey": "tundra",
+    "variantCode": "B",
+    "variantAdvice": "2 ангара средних истребителей вместо ремонта — выбирайте, когда нужно усилить авиацию."
   },
   {
     "id": "winged-hussar-aa",
@@ -1624,7 +1545,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/5/52/CallistoVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232103",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "hullKey": "callisto",
+    "variantCode": "A",
+    "variantAdvice": "Кластерные торпеды с высоким шансом крита и мощным уроном по крейсерам и БК из заднего ряда."
   },
   {
     "id": "callisto-antiship",
@@ -1678,7 +1602,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/5/52/CallistoVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232103",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Callisto",
+    "hullKey": "callisto",
+    "variantCode": "B",
+    "variantAdvice": "Противокорабельный упор с другим распределением залпов — сравните урон и стоимость в таблице ниже."
   },
   {
     "id": "chimera-heavy",
@@ -1731,8 +1658,11 @@
         "fandom-wiki"
       ]
     },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/ce/ChimeraVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera"
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c7/ChimeraVarBHolographic.jpg/revision/latest/scale-to-width-down/640?cb=20220124202558",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:ChimeraVarBHolographic.jpg",
+    "hullKey": "chimera",
+    "variantCode": "B",
+    "variantAdvice": "Высокий урон тяжёлыми пушками и крепкая броня — универсальный боец переднего ряда."
   },
   {
     "id": "chimera-defensive",
@@ -1784,8 +1714,11 @@
         "fandom-wiki"
       ]
     },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/ce/ChimeraVarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Chimera"
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/d/dd/ChimeraVarCHolographic.png/revision/latest/scale-to-width-down/640?cb=20221011154857",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:ChimeraVarCHolographic.png",
+    "hullKey": "chimera",
+    "variantCode": "C",
+    "variantAdvice": "Максимальная выживаемость для танкования фокуса, но ниже собственный урон по сравнению с B."
   },
   {
     "id": "io-ion",
@@ -1839,7 +1772,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ad/IoVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20220208144045",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Io"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Io",
+    "hullKey": "io",
+    "variantCode": "A",
+    "variantAdvice": "Топ-выбор против кораблей: ионная пушка пробивает броню БК и тяжёлых крейсеров."
   },
   {
     "id": "io-siege",
@@ -1891,8 +1827,11 @@
         "fandom-wiki"
       ]
     },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ad/IoVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20220208144045",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Io"
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/aa/IoVarCHolographic.png/revision/latest/scale-to-width-down/640?cb=20220208133533",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:IoVarCHolographic.png",
+    "hullKey": "io",
+    "variantCode": "C",
+    "variantAdvice": "Осадная специализация — заметно быстрее ломает города и станции, но слабее A в PvP против флота."
   },
   {
     "id": "light-cone-aa",
@@ -2055,60 +1994,6 @@
     "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ranger"
   },
   {
-    "id": "vitas-b010",
-    "slug": "vitas-b010",
-    "code": "VB10",
-    "nameRu": "Vitas-B010 — Тяжёлый бомбардировщик",
-    "nameEn": "Vitas-B010 — Heavy Bomber",
-    "variantRu": "Витас-B010 — Бомбардировщик (L)",
-    "variantEn": "Vitas-B010 — Bomber (Large)",
-    "aliases": [
-      "vb10",
-      "vitas-b010 — heavy bomber",
-      "vitas-b010 — тяжёлый бомбардировщик",
-      "vitas b010"
-    ],
-    "shipClass": "fighter",
-    "factionId": "noma-shipping",
-    "blueprintPool": "Fighter Table (Wiki 2026)",
-    "row": "back",
-    "cp": 1,
-    "hp": 5340,
-    "armor": 10,
-    "energyShield": 0,
-    "storage": 0,
-    "cruise": 3000,
-    "warp": null,
-    "antiShip": 2294,
-    "antiAir": 0,
-    "siege": 848,
-    "evasionPct": 0,
-    "f2pRating": "S",
-    "starterGuaranteed": false,
-    "role": "Топ-урон авиации (Large-ангар)",
-    "verdict": "Лучший бомбардировщик против крупных целей: 2 294 анти-корабельного и 848 осадного урона при рекордной для истребителя броне 10. Требует большой ангар (Large).",
-    "tpPriority": [
-      "1. Основная бомбовая система (урон / перезарядка)",
-      "2. Скорость RTB / живучесть"
-    ],
-    "pros": [
-      "Максимальный базовый урон (2 294) и броня (10)",
-      "Высокий осадный урон (848)"
-    ],
-    "cons": [
-      "Требует Large-ангар и 0% аварийного уклонения"
-    ],
-    "meta": {
-      "status": "community_tested",
-      "lastVerifiedAt": "2026-12-26",
-      "sourceIds": [
-        "fandom-wiki"
-      ]
-    },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/7f/Vitas-B010VarA.jpg/revision/latest/scale-to-width-down/640?cb=20211004192715",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Vitas-B010VarA.jpg"
-  },
-  {
     "id": "vitas-a021",
     "slug": "vitas-a021",
     "code": "VA21",
@@ -2160,7 +2045,67 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/77/Fighter_vitas-a021.png/revision/latest?cb=20210626101520",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Fighter_vitas-a021.png"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Fighter_vitas-a021.png",
+    "hullKey": "vitas",
+    "variantCode": "A",
+    "variantAdvice": "Тяжёлый штурмовик (средний ангар) — энергетический урон, проще размещать на авианосцах и эсминцах."
+  },
+  {
+    "id": "vitas-b010",
+    "slug": "vitas-b010",
+    "code": "VB10",
+    "nameRu": "Vitas-B010 — Тяжёлый бомбардировщик",
+    "nameEn": "Vitas-B010 — Heavy Bomber",
+    "variantRu": "Витас-B010 — Бомбардировщик (L)",
+    "variantEn": "Vitas-B010 — Bomber (Large)",
+    "aliases": [
+      "vb10",
+      "vitas-b010 — heavy bomber",
+      "vitas-b010 — тяжёлый бомбардировщик",
+      "vitas b010"
+    ],
+    "shipClass": "fighter",
+    "factionId": "noma-shipping",
+    "blueprintPool": "Fighter Table (Wiki 2026)",
+    "row": "back",
+    "cp": 1,
+    "hp": 5340,
+    "armor": 10,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 3000,
+    "warp": null,
+    "antiShip": 2294,
+    "antiAir": 0,
+    "siege": 848,
+    "evasionPct": 0,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Топ-урон авиации (Large-ангар)",
+    "verdict": "Лучший бомбардировщик против крупных целей: 2 294 анти-корабельного и 848 осадного урона при рекордной для истребителя броне 10. Требует большой ангар (Large).",
+    "tpPriority": [
+      "1. Основная бомбовая система (урон / перезарядка)",
+      "2. Скорость RTB / живучесть"
+    ],
+    "pros": [
+      "Максимальный базовый урон (2 294) и броня (10)",
+      "Высокий осадный урон (848)"
+    ],
+    "cons": [
+      "Требует Large-ангар и 0% аварийного уклонения"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/7f/Vitas-B010VarA.jpg/revision/latest/scale-to-width-down/640?cb=20211004192715",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:Vitas-B010VarA.jpg",
+    "hullKey": "vitas",
+    "variantCode": "B",
+    "variantAdvice": "Тяжёлый бомбардировщик (большой ангар) — топ-урон по линейным крейсерам и авианосцам."
   },
   {
     "id": "mistral",
@@ -2693,59 +2638,6 @@
     "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:CVT800VarAHolographic.jpg"
   },
   {
-    "id": "nebula-chaser-pulse",
-    "slug": "nebula-chaser-pulse",
-    "code": "NBCP",
-    "nameRu": "Nebula Chaser — Импульсный корвет",
-    "nameEn": "Nebula Chaser — Pulse Cannon Corvette",
-    "variantRu": "Ловец туманн. — Импульс (B)",
-    "variantEn": "Nebula Chaser — Pulse Cannon (B)",
-    "aliases": [
-      "nbcp",
-      "nebula chaser — pulse cannon corvette",
-      "nebula chaser — импульсный корвет",
-      "nebula chaser pulse"
-    ],
-    "shipClass": "corvette",
-    "factionId": "jupiter-industries",
-    "blueprintPool": "Corvette Table (Wiki 2026)",
-    "row": "mid",
-    "cp": 2,
-    "hp": 4950,
-    "armor": 2,
-    "energyShield": 0,
-    "storage": 0,
-    "cruise": 2500,
-    "warp": null,
-    "antiShip": 3200,
-    "antiAir": 3200,
-    "siege": 64,
-    "evasionPct": 10,
-    "f2pRating": "S",
-    "starterGuaranteed": false,
-    "role": "Энергетический топ-корвет (3 200 / 3 200)",
-    "verdict": "Редчайший вариант с энергоуроном: 3 200 по кораблям и 3 200 ПВО (обходит броню целей!).",
-    "tpPriority": [
-      "1. Импульсная пушка (урон / перезарядка)",
-      "2. Прочность / уклонение"
-    ],
-    "pros": [
-      "Энергоурон + равный топ ПВО (3 200 / 3 200)"
-    ],
-    "cons": [
-      "Средний HP (4 950) и редкий вариант B"
-    ],
-    "meta": {
-      "status": "community_tested",
-      "lastVerifiedAt": "2026-12-26",
-      "sourceIds": [
-        "fandom-wiki"
-      ]
-    },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c4/NebulaChaserVarA.png/revision/latest/scale-to-width-down/640?cb=20210907144953",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser"
-  },
-  {
     "id": "nebula-chaser-ballistic",
     "slug": "nebula-chaser-ballistic",
     "code": "NBC",
@@ -2795,7 +2687,66 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c4/NebulaChaserVarA.png/revision/latest/scale-to-width-down/640?cb=20210907144953",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Nebula_Chaser",
+    "hullKey": "nebula-chaser",
+    "variantCode": "A",
+    "variantAdvice": "Баллистический корвет — проще против целей с невысокой бронёй."
+  },
+  {
+    "id": "nebula-chaser-pulse",
+    "slug": "nebula-chaser-pulse",
+    "code": "NBCP",
+    "nameRu": "Nebula Chaser — Импульсный корвет",
+    "nameEn": "Nebula Chaser — Pulse Cannon Corvette",
+    "variantRu": "Ловец туманн. — Импульс (B)",
+    "variantEn": "Nebula Chaser — Pulse Cannon (B)",
+    "aliases": [
+      "nbcp",
+      "nebula chaser — pulse cannon corvette",
+      "nebula chaser — импульсный корвет",
+      "nebula chaser pulse"
+    ],
+    "shipClass": "corvette",
+    "factionId": "jupiter-industries",
+    "blueprintPool": "Corvette Table (Wiki 2026)",
+    "row": "mid",
+    "cp": 2,
+    "hp": 4950,
+    "armor": 2,
+    "energyShield": 0,
+    "storage": 0,
+    "cruise": 2500,
+    "warp": null,
+    "antiShip": 3200,
+    "antiAir": 3200,
+    "siege": 64,
+    "evasionPct": 10,
+    "f2pRating": "S",
+    "starterGuaranteed": false,
+    "role": "Энергетический топ-корвет (3 200 / 3 200)",
+    "verdict": "Редчайший вариант с энергоуроном: 3 200 по кораблям и 3 200 ПВО (обходит броню целей!).",
+    "tpPriority": [
+      "1. Импульсная пушка (урон / перезарядка)",
+      "2. Прочность / уклонение"
+    ],
+    "pros": [
+      "Энергоурон + равный топ ПВО (3 200 / 3 200)"
+    ],
+    "cons": [
+      "Средний HP (4 950) и редкий вариант B"
+    ],
+    "meta": {
+      "status": "community_tested",
+      "lastVerifiedAt": "2026-12-26",
+      "sourceIds": [
+        "fandom-wiki"
+      ]
+    },
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/7/71/NebulaChaserVarBHolographic.png/revision/latest/scale-to-width-down/640?cb=20211222174148",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:NebulaChaserVarBHolographic.png",
+    "hullKey": "nebula-chaser",
+    "variantCode": "B",
+    "variantAdvice": "Главный вариант Nebula Chaser: энергетический импульс игнорирует физическую броню."
   },
   {
     "id": "void-elfin",
@@ -3324,8 +3275,11 @@
         "seesaa-jp"
       ]
     },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/96/RubyVarA.png/revision/latest/scale-to-width-down/640?cb=20210818132018",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby"
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/f/f2/RubyVarBHolographic.png/revision/latest/scale-to-width-down/640?cb=20220203225009",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:RubyVarBHolographic.png",
+    "hullKey": "ruby",
+    "variantCode": "B",
+    "variantAdvice": "Лучший вариант Ruby: энергетический ионный урон игнорирует физическую броню тяжёлых кораблей."
   },
   {
     "id": "ruby-defensive",
@@ -3376,8 +3330,11 @@
         "fandom-wiki"
       ]
     },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/96/RubyVarA.png/revision/latest/scale-to-width-down/640?cb=20210818132018",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby"
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/ab/RubyVarCHolographic.png/revision/latest/scale-to-width-down/640?cb=20220203225250",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:RubyVarCHolographic.png",
+    "hullKey": "ruby",
+    "variantCode": "C",
+    "variantAdvice": "Смещён в сторону живучести и ПВО-прикрытия, но заметно уступает B в уроне по броне."
   },
   {
     "id": "taurus-pulse",
@@ -3455,7 +3412,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/3/34/Destroyer_taurus.png/revision/latest?cb=20210625191229",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer",
+    "hullKey": "taurus",
+    "variantCode": "A",
+    "variantAdvice": "Энергетическая импульсная пушка (11 CP с 25.06.2024) — игнорирует броню, отлично бьёт эсминцы и крейсеры."
   },
   {
     "id": "taurus-assault",
@@ -3533,7 +3493,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/3/34/Destroyer_taurus.png/revision/latest?cb=20210625191229",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
+    "hullKey": "taurus",
+    "variantCode": "B",
+    "variantAdvice": "Штурмовая конфигурация (11 CP с 25.06.2024) — иная специализация залпа и целей; сравните HP/урон ниже."
   },
   {
     "id": "guardian-support",
@@ -3586,7 +3549,10 @@
       ]
     },
     "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/6/6b/GuardianVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20211207161312",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian_-_Support_Destroyer"
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian_-_Support_Destroyer",
+    "hullKey": "guardian",
+    "variantCode": "A",
+    "variantAdvice": "Быстрый цикл лечения для флотов из малых/средних кораблей + ракета ПВО."
   },
   {
     "id": "guardian-dual",
@@ -3639,8 +3605,11 @@
         "seesaa-jp"
       ]
     },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/6/6b/GuardianVarAHolographic.png/revision/latest/scale-to-width-down/640?cb=20211207161312",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Guardian"
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/a/a0/GuardianVarBHolographic.png/revision/latest/scale-to-width-down/640?cb=20220207222051",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:GuardianVarBHolographic.png",
+    "hullKey": "guardian",
+    "variantCode": "B",
+    "variantAdvice": "Несёт 2 корвета — даёт больше атакующей мощи вместо ремонтных БПЛА (14 CP с 25.06.2024)."
   },
   {
     "id": "jaeger-antiship",
@@ -3807,8 +3776,11 @@
         "fandom-wiki"
       ]
     },
-    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/c/c4/KCCPV2.0VarA.png/revision/latest/scale-to-width-down/640?cb=20211024232104",
-    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/KCCPV2.0_-_Light_Attack_Cruiser"
+    "imageUrl": "https://static.wikia.nocookie.net/infinite-lagrange/images/9/9f/KCCPV2.0VarBHolographic.png/revision/latest/scale-to-width-down/640?cb=20220204140943",
+    "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:KCCPV2.0VarBHolographic.png",
+    "hullKey": "kccpv2",
+    "variantCode": "B",
+    "variantAdvice": "Более тяжёлое рельсотронное вооружение — лучше пробивает средние и крупные корабли."
   },
   {
     "id": "xt20-support",

@@ -85,6 +85,9 @@ export interface ShipRecord {
   tpPriority: string[];
   pros: string[];
   cons: string[];
+  hullKey?: string;
+  variantCode?: 'A' | 'B' | 'C';
+  variantAdvice?: string;
   imageUrl?: string;
   imageSourceUrl?: string;
   meta: EntityMeta;

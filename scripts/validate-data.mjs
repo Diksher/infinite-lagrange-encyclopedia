@@ -50,6 +50,20 @@ for (const t of glossary) {
   glossaryIds.add(t.id);
 }
 
+// 5. Variant metadata & deduplicated battlecruisers
+const allowedVariants = new Set(['A', 'B', 'C']);
+for (const s of ships) {
+  if (s.variantCode && !allowedVariants.has(s.variantCode)) {
+    fail(`Invalid variantCode "${s.variantCode}" on ${s.slug}`);
+  }
+}
+for (const dup of ['spear-uranus', 'constantine-great']) {
+  if (shipSlugs.has(dup)) fail(`Duplicate battlecruiser slug should be removed: ${dup}`);
+}
+for (const canon of ['spear-of-uranus', 'constantine-the-great']) {
+  if (!shipSlugs.has(canon)) fail(`Canonical battlecruiser slug missing: ${canon}`);
+}
+
 if (errors > 0) {
   console.error(`\nValidation failed with ${errors} error(s).`);
   process.exit(1);

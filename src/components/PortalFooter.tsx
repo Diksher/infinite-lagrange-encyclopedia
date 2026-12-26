@@ -16,7 +16,7 @@ export function PortalFooter() {
           <div>
             <div className="mb-2 font-mono text-[11px] uppercase tracking-wider text-slate-300">База данных</div>
             <ul className="space-y-1.5">
-              <li><Link href="/ships/" className="hover:text-sky-300">Каталог кораблей (74)</Link></li>
+              <li><Link href="/ships/" className="hover:text-sky-300">Каталог кораблей (72)</Link></li>
               <li><Link href="/blueprints/" className="hover:text-sky-300">Чертежи и прокачка</Link></li>
               <li><Link href="/modules/" className="hover:text-sky-300">Каталог модулей</Link></li>
               <li><Link href="/factions/" className="hover:text-sky-300">Фракции и компании</Link></li>

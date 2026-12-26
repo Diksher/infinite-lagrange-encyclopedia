@@ -113,3 +113,9 @@ export const GLOSSARY_CATEGORY_LABELS: Record<string, string> = {
   seasons: 'Сезоны',
 };
 
+export const VARIANT_BADGE_STYLES: Record<string, string> = {
+  A: 'border-sky-400/45 bg-sky-500/15 text-sky-300',
+  B: 'border-amber-400/45 bg-amber-500/15 text-amber-300',
+  C: 'border-emerald-400/45 bg-emerald-500/15 text-emerald-300',
+};
+

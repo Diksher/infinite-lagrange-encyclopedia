@@ -7,7 +7,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ShipCatalogClient } from '@/components/ShipCatalogClient';
 
 export const metadata: Metadata = {
-  title: 'Каталог кораблей Infinite Lagrange (74 записи)',
+  title: 'Каталог кораблей Infinite Lagrange (72 записи)',
   description:
     'Полный русскоязычный каталог кораблей Infinite Lagrange с реальными изображениями моделей: истребители, корветы, фрегаты, эсминцы, крейсеры, линейные крейсеры, линкор Warspite, авианосцы и вспомогательные суда.',
   alternates: { canonical: '/ships/' },

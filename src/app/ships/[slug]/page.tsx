@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight, Check, GitCompare, Wrench, X } from 'lucide-react';
-import { FLEET_BUILDS, MODULES, PATCH_UPDATES, SHIPS, getFactionById, getShipBySlug } from '@/data';
+import { FLEET_BUILDS, MECHANICS, MODULES, PATCH_UPDATES, SHIPS, getFactionById, getShipBySlug } from '@/data';
 import { CLASS_META, FACTION_LABELS, SITE_URL, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EntityMetaPanel, StatusBadge } from '@/components/StatusBadge';
@@ -52,6 +52,7 @@ export default async function ShipDetailPage({
   );
   const relatedModules = MODULES.filter((m) => m.compatibleShips.includes(ship.slug));
   const relatedUpdates = PATCH_UPDATES.filter((u) => u.affectedShipSlugs.includes(ship.slug));
+  const relatedMechanics = MECHANICS.filter((m) => m.relatedShips.includes(ship.slug));
   const peerShips = SHIPS.filter((s) => s.shipClass === ship.shipClass && s.slug !== ship.slug && (!ship.hullKey || s.hullKey !== ship.hullKey)).slice(0, 4);
   const variantOrder: Record<string, number> = { A: 0, B: 1, C: 2 };
   const siblingVariants = ship.hullKey
@@ -312,6 +313,14 @@ export default async function ShipDetailPage({
             </div>
           )}
 
+          {ship.antiShip == null && ship.antiAir == null && ship.siege == null && (
+            <div className="mt-4 rounded-lg border border-slate-700/80 bg-slate-950/60 p-3 text-[11px] text-slate-400">
+              <strong className="text-slate-200">Огневая мощь (Анти-корабль / ПВО / Осада):</strong>{' '}
+              значения пока помечены как <span className="font-mono text-slate-200">Н/Д</span> — они не
+              подтверждены сверенным источником и не подменяются догадками.
+            </div>
+          )}
+
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <div className="rounded-lg border border-emerald-500/25 bg-emerald-500/5 p-4">
               <h3 className="mb-2 text-sm font-semibold text-emerald-300">Сильные стороны</h3>
@@ -374,17 +383,27 @@ export default async function ShipDetailPage({
       {/* Sources, Conflicts & Revision History */}
       <EntityMetaPanel meta={ship.meta} />
 
-      {/* Linked Modules / Builds / Updates */}
-      {(relatedModules.length > 0 || relatedBuilds.length > 0 || relatedUpdates.length > 0) && (
+      {/* Linked Modules / Builds / Updates / Mechanics */}
+      {(relatedModules.length > 0 || relatedBuilds.length > 0 || relatedUpdates.length > 0 || relatedMechanics.length > 0) && (
         <section className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {relatedModules.length > 0 && (
             <div className="portal-card rounded-xl p-5">
-              <h2 className="mb-3 text-base font-bold text-white">Связанные модули</h2>
+              <div className="mb-3 flex items-center justify-between gap-2">
+                <h2 className="text-base font-bold text-white">Связанные модули</h2>
+                <Link href="/modules/" className="text-[11px] text-sky-400 hover:underline">
+                  Все модули →
+                </Link>
+              </div>
               <ul className="space-y-2 text-xs">
                 {relatedModules.map((m) => (
-                  <li key={m.slug} className="rounded border border-slate-800 bg-slate-950/60 p-2.5">
-                    <div className="font-semibold text-white">{m.nameRu}</div>
-                    <div className="text-slate-400">{m.effectSummary}</div>
+                  <li key={m.slug}>
+                    <Link
+                      href={`/modules/#${m.slug}`}
+                      className="block rounded border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
+                    >
+                      <div className="font-semibold text-white">{m.nameRu}</div>
+                      <div className="text-slate-400">{m.effectSummary}</div>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -412,12 +431,41 @@ export default async function ShipDetailPage({
 
           {relatedUpdates.length > 0 && (
             <div className="portal-card rounded-xl p-5">
-              <h2 className="mb-3 text-base font-bold text-white">Упоминается в патчах</h2>
+              <div className="mb-3 flex items-center justify-between gap-2">
+                <h2 className="text-base font-bold text-white">Упоминается в патчах</h2>
+                <Link href="/updates/" className="text-[11px] text-sky-400 hover:underline">
+                  Все патчи →
+                </Link>
+              </div>
               <ul className="space-y-2 text-xs">
                 {relatedUpdates.map((u) => (
-                  <li key={u.id} className="rounded border border-slate-800 bg-slate-950/60 p-2.5">
-                    <div className="font-mono text-sky-400">{u.date}</div>
-                    <div className="font-medium text-white">{u.title}</div>
+                  <li key={u.id}>
+                    <Link
+                      href={`/updates/#${u.slug}`}
+                      className="block rounded border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
+                    >
+                      <div className="font-mono text-sky-400">{u.date}</div>
+                      <div className="font-medium text-white">{u.title}</div>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {relatedMechanics.length > 0 && (
+            <div className="portal-card rounded-xl p-5">
+              <h2 className="mb-3 text-base font-bold text-white">Связанные механики</h2>
+              <ul className="space-y-2 text-xs">
+                {relatedMechanics.map((m) => (
+                  <li key={m.slug}>
+                    <Link
+                      href={`/mechanics/${m.slug}/`}
+                      className="flex items-center justify-between gap-2 rounded border border-slate-800 bg-slate-950/60 p-2.5 text-slate-200 hover:border-sky-400/40"
+                    >
+                      <span>{m.title}</span>
+                      <ArrowRight className="h-3.5 w-3.5 shrink-0 text-sky-400" />
+                    </Link>
                   </li>
                 ))}
               </ul>

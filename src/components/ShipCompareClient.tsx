@@ -9,6 +9,19 @@ import { CLASS_META, FACTION_LABELS, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
 import { ShipVisual } from './ShipVisual';
 
+const ROW_LABELS: Record<string, string> = {
+  front: 'Передний ряд',
+  mid: 'Средний ряд',
+  back: 'Задний ряд',
+  utility: 'Тыл / добыча',
+};
+
+const QUICK_PRESETS: Array<{ label: string; slugs: string[] }> = [
+  { label: 'Taurus A / B', slugs: ['taurus-pulse', 'taurus-assault'] },
+  { label: 'Ruby A / B / C', slugs: ['ruby-railgun', 'ruby-ion', 'ruby-defensive'] },
+  { label: 'FG300 A / B / C', slugs: ['fg300-multirole', 'fg300-armored', 'fg300-recon'] },
+];
+
 export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
   const searchParams = useSearchParams();
   const [selected, setSelected] = useState<string[]>(['taurus-pulse', 'ruby-ion', 'fg300-armored']);
@@ -29,6 +42,12 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
 
   const items = selected.map((s) => map.get(s)).filter(Boolean) as ShipRecord[];
 
+  const missingSiblings = useMemo(() => {
+    const keys = new Set(items.map((s) => s.hullKey).filter((k): k is string => Boolean(k)));
+    if (keys.size === 0) return [];
+    return ships.filter((s) => s.hullKey && keys.has(s.hullKey) && !selected.includes(s.slug));
+  }, [items, ships, selected]);
+
   const addSlot = (slug: string) => {
     if (!slug || selected.includes(slug) || selected.length >= 4) return;
     setSelected([...selected, slug]);
@@ -41,6 +60,8 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
   }> = [
     { label: 'Класс', getVal: (s) => CLASS_META[s.shipClass]?.labelRu ?? s.shipClass },
     { label: 'Тип модификации', getVal: (s) => (s.variantCode ? `Тип ${s.variantCode} (${s.variantRu})` : s.variantRu) },
+    { label: 'Роль', getVal: (s) => s.role },
+    { label: 'Ряд построения', getVal: (s) => ROW_LABELS[s.row] ?? s.row },
     { label: 'Компания / фракция', getVal: (s) => FACTION_LABELS[s.factionId] ?? s.factionId },
     { label: 'F2P рейтинг', getVal: (s) => s.f2pRating },
     { label: 'Стартовый корабль', getVal: (s) => (s.starterGuaranteed ? 'Да' : 'Нет') },
@@ -54,53 +75,82 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
     { label: 'Анти-корабль (огн. мощь)', getVal: (s) => s.antiShip ?? null, higherBetter: true },
     { label: 'ПВО (Anti-Air)', getVal: (s) => s.antiAir ?? null, higherBetter: true },
     { label: 'Осада (Siege)', getVal: (s) => s.siege ?? null, higherBetter: true },
+    { label: 'Чем отличается тип', getVal: (s) => s.variantAdvice ?? null },
   ];
 
   return (
     <div className="space-y-5">
-      <div className="portal-card flex flex-wrap items-center gap-3 rounded-xl p-4">
-        <span className="text-xs font-medium text-slate-300">Добавить корабль (до 4):</span>
-        <select
-          disabled={selected.length >= 4}
-          defaultValue=""
-          onChange={(e) => {
-            addSlot(e.target.value);
-            e.target.value = '';
-          }}
-          className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 disabled:opacity-50"
-        >
-          <option value="" disabled>
-            Выберите корабль...
-          </option>
-          {ships
-            .filter((s) => !selected.includes(s.slug))
-            .map((s) => (
-              <option key={s.slug} value={s.slug}>
-                {s.nameRu}
-                {s.variantCode ? ` [Тип ${s.variantCode}]` : ''} ({s.cp ?? 'Н/Д'} CP)
-              </option>
-            ))}
-        </select>
-        <div className="flex flex-wrap gap-2">
-          {items.map((s) => (
-            <span
-              key={s.slug}
-              className="inline-flex items-center gap-1.5 rounded-md border border-sky-400/35 bg-sky-500/10 px-2.5 py-1 text-xs text-sky-200"
-            >
-              {s.variantCode && (
-                <span className={`rounded border px-1 font-mono text-[10px] font-bold ${VARIANT_BADGE_STYLES[s.variantCode] ?? ''}`}>
-                  {s.variantCode}
-                </span>
-              )}
-              {s.nameRu}
-              <button
-                onClick={() => setSelected(selected.filter((id) => id !== s.slug))}
-                className="text-slate-400 hover:text-white"
+      <div className="portal-card space-y-3 rounded-xl p-4">
+        <div className="flex flex-wrap items-center gap-3">
+          <span className="text-xs font-medium text-slate-300">Добавить корабль (до 4):</span>
+          <select
+            disabled={selected.length >= 4}
+            defaultValue=""
+            onChange={(e) => {
+              addSlot(e.target.value);
+              e.target.value = '';
+            }}
+            className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 disabled:opacity-50"
+          >
+            <option value="" disabled>
+              Выберите корабль...
+            </option>
+            {ships
+              .filter((s) => !selected.includes(s.slug))
+              .map((s) => (
+                <option key={s.slug} value={s.slug}>
+                  {s.nameRu}
+                  {s.variantCode ? ` [Тип ${s.variantCode}]` : ''} ({s.cp ?? 'Н/Д'} CP)
+                </option>
+              ))}
+          </select>
+          <div className="flex flex-wrap gap-2">
+            {items.map((s) => (
+              <span
+                key={s.slug}
+                className="inline-flex items-center gap-1.5 rounded-md border border-sky-400/35 bg-sky-500/10 px-2.5 py-1 text-xs text-sky-200"
               >
-                <X className="h-3.5 w-3.5" />
-              </button>
-            </span>
+                {s.variantCode && (
+                  <span className={`rounded border px-1 font-mono text-[10px] font-bold ${VARIANT_BADGE_STYLES[s.variantCode] ?? ''}`}>
+                    {s.variantCode}
+                  </span>
+                )}
+                {s.nameRu}
+                <button
+                  onClick={() => setSelected(selected.filter((id) => id !== s.slug))}
+                  className="text-slate-400 hover:text-white"
+                  aria-label={`Убрать ${s.nameRu}`}
+                >
+                  <X className="h-3.5 w-3.5" />
+                </button>
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2 border-t border-slate-800/70 pt-3 text-[11px]">
+          <span className="text-slate-400">Быстрое сравнение:</span>
+          {QUICK_PRESETS.filter((p) => p.slugs.every((slug) => map.has(slug))).map((p) => (
+            <button
+              key={p.label}
+              type="button"
+              onClick={() => setSelected(p.slugs)}
+              className="rounded border border-slate-700 bg-slate-950 px-2 py-0.5 text-sky-300 hover:border-sky-400/50"
+            >
+              {p.label}
+            </button>
           ))}
+          {selected.length < 4 &&
+            missingSiblings.slice(0, 3).map((sib) => (
+              <button
+                key={sib.slug}
+                type="button"
+                onClick={() => addSlot(sib.slug)}
+                className="rounded border border-emerald-500/35 bg-emerald-500/10 px-2 py-0.5 text-emerald-300 hover:bg-emerald-500/20"
+              >
+                + {sib.variantCode ? `Тип ${sib.variantCode}` : sib.variantRu} ({sib.nameRu})
+              </button>
+            ))}
         </div>
       </div>
 

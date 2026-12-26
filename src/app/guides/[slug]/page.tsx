@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight, CheckSquare, Database, Wrench } from 'lucide-react';
-import { GLOSSARY, GUIDES, getGuideBySlug } from '@/data';
-import { GUIDE_CATEGORY_LABELS, GUIDE_LEVEL_LABELS } from '@/lib/site';
+import { GLOSSARY, GUIDES, MECHANICS, getGuideBySlug } from '@/data';
+import { GUIDE_CATEGORY_LABELS, GUIDE_LEVEL_LABELS, SITE_URL } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EntityMetaPanel, StatusBadge } from '@/components/StatusBadge';
 import { GlossaryTermText } from '@/components/GlossaryTermText';
@@ -38,9 +38,24 @@ export default async function GuideDetailPage({
 
   const currentIdx = GUIDES.findIndex((g) => g.slug === guide.slug);
   const nextGuide = GUIDES[(currentIdx + 1) % GUIDES.length];
+  const relatedMechanics = MECHANICS.filter((m) => m.relatedGuides.includes(guide.slug));
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: guide.title,
+    description: guide.summary,
+    dateModified: guide.meta.lastVerifiedAt,
+    inLanguage: 'ru',
+    url: `${SITE_URL}/guides/${guide.slug}/`,
+  };
 
   return (
     <article className="space-y-6">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Breadcrumbs
         items={[
           { label: 'Главная', href: '/' },
@@ -145,6 +160,24 @@ export default async function GuideDetailPage({
           ))}
         </div>
       </div>
+
+      {relatedMechanics.length > 0 && (
+        <section className="portal-card space-y-3 rounded-xl p-5">
+          <h2 className="text-base font-bold text-white">Связанные игровые механики</h2>
+          <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+            {relatedMechanics.map((m) => (
+              <Link
+                key={m.slug}
+                href={`/mechanics/${m.slug}/`}
+                className="flex items-center justify-between gap-2 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
+              >
+                <span className="truncate font-medium">{m.title}</span>
+                <ArrowRight className="h-3.5 w-3.5 shrink-0 text-sky-400" />
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Next Actions for Beginners */}
       <section className="portal-card space-y-4 rounded-xl border-sky-400/20 p-5">

@@ -1,73 +1,30 @@
-import fs from 'node:fs';
+import { loadWorkspaceDataset, validateDataset } from './lib/data-validator.mjs';
 
-const ships = JSON.parse(fs.readFileSync('src/data/ships.json', 'utf8'));
-const guides = JSON.parse(fs.readFileSync('src/data/guides.json', 'utf8'));
-const glossary = JSON.parse(fs.readFileSync('src/data/glossary.json', 'utf8'));
+const asJson = process.argv.includes('--json');
+const result = validateDataset(loadWorkspaceDataset(process.cwd()));
 
-let errors = 0;
-function fail(msg) {
-  console.error('❌ FAIL:', msg);
-  errors++;
+if (asJson) {
+  console.log(JSON.stringify(result, null, 2));
+  process.exit(result.ok ? 0 : 1);
 }
 
-// 1. Unique slugs
-const shipSlugs = new Set();
-for (const s of ships) {
-  if (shipSlugs.has(s.slug)) fail(`Duplicate ship slug: ${s.slug}`);
-  shipSlugs.add(s.slug);
-  if (!s.meta?.status || !s.meta?.lastVerifiedAt || !s.meta?.sourceIds?.length) {
-    fail(`Missing verification meta on ship: ${s.id}`);
-  }
-}
+const warnings = result.findings.filter((f) => f.level === 'WARNING');
+const infos = result.findings.filter((f) => f.level === 'INFO');
+const errors = result.findings.filter((f) => f.level === 'ERROR');
 
-// 2. Taurus official 2024-06-25 CP fix check
-for (const id of ['taurus-pulse', 'taurus-assault']) {
-  const s = ships.find((x) => x.id === id);
-  if (!s) fail(`Missing ship: ${id}`);
-  else if (s.cp !== 11) fail(`${id} CP must be 11 (official 2024-06-25), got ${s.cp}`);
-  else if (!s.meta?.revisions?.length) fail(`${id} missing StatRevision for 8 -> 11 CP`);
+if (warnings.length > 0) {
+  console.log(`⚠️  Warnings (${warnings.length}, non-blocking):`);
+  for (const w of warnings.slice(0, 6)) console.log(`   - [${w.code}] ${w.message}`);
+  if (warnings.length > 6) console.log(`   ... and ${warnings.length - 6} more (use --json for full list)`);
 }
+for (const i of infos) console.log(`ℹ️  [${i.code}] ${i.message}`);
 
-// 3. No fabricated values on needs_verification hulls
-for (const id of ['fsv830', 'ediacaran', 'warspite']) {
-  const s = ships.find((x) => x.id === id);
-  if (!s) fail(`Missing ship: ${id}`);
-  else if (s.meta.status !== 'needs_verification') fail(`${id} should be needs_verification`);
-  else if (s.hp !== null || s.armor !== null || s.cp !== null) {
-    fail(`${id} has unverified numeric CP/HP/Armor`);
-  }
-}
-
-// 4. Unique guide slugs & glossary IDs
-const guideSlugs = new Set();
-for (const g of guides) {
-  if (guideSlugs.has(g.slug)) fail(`Duplicate guide slug: ${g.slug}`);
-  guideSlugs.add(g.slug);
-}
-const glossaryIds = new Set();
-for (const t of glossary) {
-  if (glossaryIds.has(t.id)) fail(`Duplicate glossary id: ${t.id}`);
-  glossaryIds.add(t.id);
-}
-
-// 5. Variant metadata & deduplicated battlecruisers
-const allowedVariants = new Set(['A', 'B', 'C']);
-for (const s of ships) {
-  if (s.variantCode && !allowedVariants.has(s.variantCode)) {
-    fail(`Invalid variantCode "${s.variantCode}" on ${s.slug}`);
-  }
-}
-for (const dup of ['spear-uranus', 'constantine-great']) {
-  if (shipSlugs.has(dup)) fail(`Duplicate battlecruiser slug should be removed: ${dup}`);
-}
-for (const canon of ['spear-of-uranus', 'constantine-the-great']) {
-  if (!shipSlugs.has(canon)) fail(`Canonical battlecruiser slug missing: ${canon}`);
-}
-
-if (errors > 0) {
-  console.error(`\nValidation failed with ${errors} error(s).`);
+if (errors.length > 0) {
+  console.error(`\n❌ Validation failed with ${errors.length} error(s):`);
+  for (const e of errors) console.error(`   - [${e.code}] ${e.message}`);
   process.exit(1);
 }
+
 console.log(
-  `✅ Validation passed: ${ships.length} ships, ${guides.length} guides, ${glossary.length} terms (Taurus=11 CP verified, FSV830/Ediacaran/Warspite honest nulls).`
+  `✅ Validation passed: ${result.summary.ships} ships, ${result.summary.guides} guides, ${result.summary.glossary} terms, ${result.summary.sources} sources, ${result.summary.factions} factions, ${result.summary.mechanics} mechanics — ${result.counts.errors} ERROR, ${result.counts.warnings} WARNING, ${result.counts.infos} INFO.`,
 );

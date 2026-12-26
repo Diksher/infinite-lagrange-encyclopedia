@@ -25,7 +25,7 @@ export const FACTIONS: FactionRecord[] = [
     focus: 'Тяжёлые энергоорудия, ионные крейсеры и флагманы',
     description:
       'Одна из ведущих военных корпораций: производит линейки Io, Eternal Storm, Eternal Heavens, Eris I, Carilion и поддерживает соглашение Interlocutor.',
-    notableShips: ['io-ion', 'eternal-storm', 'eternal-heavens-carrier', 'eris-i-cannon', 'carilion-special'],
+    notableShips: ['io-ion', 'eternal-storm', 'eternal-heavens-carrier', 'eris-heavy-cannon'],
     agreementLink: '/guides/interlocutor-diplomacy/',
     meta: {
       status: 'community_tested',
@@ -41,7 +41,7 @@ export const FACTIONS: FactionRecord[] = [
     focus: 'Осадные корабли, поддержка, экспедиции в Angulum',
     description:
       'Крупнейший логистический конгломерат, курирующий кластер Angulum и производящий мощные вспомогательные, осадные и ремонтные корабли (Ediacaran, Taurus, NOMA M470, Chimera, Solar Whale).',
-    notableShips: ['ediacaran', 'taurus-pulse', 'taurus-assault', 'chimera-heavy', 'solar-whale-carrier', 'noma-m470-siege'],
+    notableShips: ['ediacaran', 'taurus-pulse', 'taurus-assault', 'chimera-heavy', 'solar-whale', 'noma-m470-support'],
     agreementLink: '/guides/angulum-cluster/',
     meta: {
       status: 'community_tested',
@@ -57,7 +57,7 @@ export const FACTIONS: FactionRecord[] = [
     focus: 'Высокоточные торпеды, авианесущие и ударные корабли',
     description:
       'Финансово-промышленный гигант с упором на элитное вооружение, торпедные платформы и авиацию (Callisto, Constantine the Great, Spear of Uranus, Reliat, Winged Hussar).',
-    notableShips: ['constantine-the-great', 'spear-of-uranus', 'callisto-torpedo', 'marshal-crux-carrier', 'reliat-stealth'],
+    notableShips: ['constantine-the-great', 'spear-of-uranus', 'callisto-torpedo', 'marshal-crux', 'reliat-stealth'],
     meta: {
       status: 'community_tested',
       lastVerifiedAt: '2026-12-26',

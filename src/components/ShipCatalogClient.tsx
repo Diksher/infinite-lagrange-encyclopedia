@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
-import { Filter, GitCompare, Search, Sparkles } from 'lucide-react';
+import { Check, Filter, GitCompare, Search, Sparkles, X } from 'lucide-react';
 import type { ShipClass, ShipRecord, VerificationStatus } from '@/lib/schema';
 import { CLASS_META, FACTION_LABELS, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
@@ -37,7 +37,10 @@ export function ShipCatalogClient({
   const [variantFilter, setVariantFilter] = useState<string>('all');
   const [statusFilter, setStatusFilter] = useState<VerificationStatus | 'all'>('all');
   const [starterOnly, setStarterOnly] = useState(false);
-  const [sortBy, setSortBy] = useState<'tier' | 'cp' | 'hp' | 'name'>('tier');
+  const [multiVariantOnly, setMultiVariantOnly] = useState(false);
+  const [hasFirepowerOnly, setHasFirepowerOnly] = useState(false);
+  const [compareSlugs, setCompareSlugs] = useState<string[]>([]);
+  const [sortBy, setSortBy] = useState<'tier' | 'cp' | 'hp' | 'hpPerCp' | 'warp' | 'antiShip' | 'name'>('tier');
 
   useEffect(() => {
     if (searchParams.get('starter') === '1') setStarterOnly(true);
@@ -52,10 +55,50 @@ export function ShipCatalogClient({
     return map;
   }, [ships]);
 
+  const multiVariantCount = useMemo(
+    () => ships.filter((s) => s.hullKey && (hullCounts.get(s.hullKey) ?? 0) >= 2).length,
+    [ships, hullCounts],
+  );
+  const hasFirepowerCount = useMemo(
+    () => ships.filter((s) => s.antiShip != null || s.antiAir != null || s.siege != null).length,
+    [ships],
+  );
+
+  const toggleCompare = (slug: string) => {
+    setCompareSlugs((prev) => {
+      if (prev.includes(slug)) return prev.filter((x) => x !== slug);
+      if (prev.length >= 4) return prev;
+      return [...prev, slug];
+    });
+  };
+
+  const hasActiveFilters =
+    Boolean(query.trim()) ||
+    (!initialClass && classFilter !== 'all') ||
+    tierFilter !== 'all' ||
+    variantFilter !== 'all' ||
+    statusFilter !== 'all' ||
+    starterOnly ||
+    multiVariantOnly ||
+    hasFirepowerOnly;
+
+  const resetFilters = () => {
+    setQuery('');
+    setClassFilter(initialClass ?? 'all');
+    setTierFilter('all');
+    setVariantFilter('all');
+    setStatusFilter('all');
+    setStarterOnly(false);
+    setMultiVariantOnly(false);
+    setHasFirepowerOnly(false);
+  };
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = ships.filter((s) => {
       if (starterOnly && !s.starterGuaranteed) return false;
+      if (multiVariantOnly && !(s.hullKey && (hullCounts.get(s.hullKey) ?? 0) >= 2)) return false;
+      if (hasFirepowerOnly && s.antiShip == null && s.antiAir == null && s.siege == null) return false;
       if (classFilter !== 'all' && s.shipClass !== classFilter) return false;
       if (tierFilter !== 'all' && s.f2pRating !== tierFilter) return false;
       if (variantFilter !== 'all' && s.variantCode !== variantFilter) return false;
@@ -73,9 +116,16 @@ export function ShipCatalogClient({
       if (sortBy === 'tier') return (tierRank[a.f2pRating] ?? 9) - (tierRank[b.f2pRating] ?? 9) || a.nameRu.localeCompare(b.nameRu, 'ru');
       if (sortBy === 'cp') return (b.cp ?? -1) - (a.cp ?? -1);
       if (sortBy === 'hp') return (b.hp ?? -1) - (a.hp ?? -1);
+      if (sortBy === 'hpPerCp') {
+        const aVal = a.hp && a.cp ? a.hp / a.cp : -1;
+        const bVal = b.hp && b.cp ? b.hp / b.cp : -1;
+        return bVal - aVal;
+      }
+      if (sortBy === 'warp') return (b.warp ?? -1) - (a.warp ?? -1);
+      if (sortBy === 'antiShip') return (b.antiShip ?? -1) - (a.antiShip ?? -1);
       return a.nameRu.localeCompare(b.nameRu, 'ru');
     });
-  }, [ships, query, classFilter, tierFilter, variantFilter, statusFilter, starterOnly, sortBy]);
+  }, [ships, query, classFilter, tierFilter, variantFilter, statusFilter, starterOnly, multiVariantOnly, hasFirepowerOnly, hullCounts, sortBy]);
 
   return (
     <div className="space-y-5">
@@ -106,6 +156,31 @@ export function ShipCatalogClient({
                 Только стартовые ({starterCount})
               </button>
             )}
+            {multiVariantCount > 0 && (
+              <button
+                type="button"
+                onClick={() => setMultiVariantOnly((v) => !v)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition ${
+                  multiVariantOnly
+                    ? 'border-sky-400 bg-sky-500/20 text-sky-200'
+                    : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-sky-400/50'
+                }`}
+              >
+                <GitCompare className="h-3.5 w-3.5" />
+                С вариантами ({multiVariantCount})
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setHasFirepowerOnly((v) => !v)}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition ${
+                hasFirepowerOnly
+                  ? 'border-emerald-400 bg-emerald-500/20 text-emerald-200'
+                  : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-emerald-400/50'
+              }`}
+            >
+              С огн. мощью ({hasFirepowerCount})
+            </button>
             {!initialClass && (
               <select
                 value={classFilter}
@@ -154,12 +229,15 @@ export function ShipCatalogClient({
             </select>
             <select
               value={sortBy}
-              onChange={(e) => setSortBy(e.target.value as 'tier' | 'cp' | 'hp' | 'name')}
+              onChange={(e) => setSortBy(e.target.value as 'tier' | 'cp' | 'hp' | 'hpPerCp' | 'warp' | 'antiShip' | 'name')}
               className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 outline-none focus:border-sky-400"
             >
               <option value="tier">Сортировка: Тир</option>
               <option value="cp">Сортировка: CP ↓</option>
               <option value="hp">Сортировка: HP ↓</option>
+              <option value="hpPerCp">Сортировка: HP / CP ↓</option>
+              <option value="warp">Сортировка: Варп ↓</option>
+              <option value="antiShip">Сортировка: Анти-корабль ↓</option>
               <option value="name">Сортировка: А–Я</option>
             </select>
           </div>
@@ -168,13 +246,70 @@ export function ShipCatalogClient({
           <span className="inline-flex items-center gap-1.5">
             <Filter className="h-3.5 w-3.5 text-sky-400" />
             Показано: <strong className="text-white">{filtered.length}</strong> из {ships.length}
-            {starterOnly && <span className="text-cyan-300"> · фильтр: гарантированные стартовые</span>}
+            {starterOnly && <span className="text-cyan-300"> · стартовые</span>}
+            {multiVariantOnly && <span className="text-sky-300"> · корпуса A/B/C</span>}
+            {hasFirepowerOnly && <span className="text-emerald-300"> · огн. мощь известна</span>}
+            {hasActiveFilters && (
+              <button
+                type="button"
+                onClick={resetFilters}
+                className="ml-2 text-sky-400 underline hover:text-sky-300"
+              >
+                Сбросить
+              </button>
+            )}
           </span>
-          <Link href="/tools/compare/" className="inline-flex items-center gap-1 text-sky-400 hover:underline">
+          <Link
+            href={compareSlugs.length > 0 ? `/tools/compare/?ships=${compareSlugs.join(',')}` : '/tools/compare/'}
+            className="inline-flex items-center gap-1 text-sky-400 hover:underline"
+          >
             <GitCompare className="h-3.5 w-3.5" />
-            Сравнить выбранные
+            {compareSlugs.length > 0 ? `Сравнить выбранные (${compareSlugs.length}/4)` : 'Сравнение кораблей'}
           </Link>
         </div>
+
+        {compareSlugs.length > 0 && (
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-sky-400/35 bg-sky-500/10 px-3 py-2 text-xs">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="font-mono text-[10px] uppercase text-sky-300">К сравнению ({compareSlugs.length}/4):</span>
+              {compareSlugs.map((slug) => {
+                const ship = ships.find((s) => s.slug === slug);
+                return (
+                  <span
+                    key={slug}
+                    className="inline-flex items-center gap-1 rounded border border-sky-400/30 bg-slate-950/70 px-2 py-0.5 text-slate-200"
+                  >
+                    {ship?.nameRu ?? slug}
+                    <button
+                      type="button"
+                      onClick={() => toggleCompare(slug)}
+                      aria-label={`Убрать ${ship?.nameRu ?? slug} из сравнения`}
+                      className="text-slate-400 hover:text-white"
+                    >
+                      <X className="h-3 w-3" />
+                    </button>
+                  </span>
+                );
+              })}
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setCompareSlugs([])}
+                className="text-slate-400 hover:text-white"
+              >
+                Очистить
+              </button>
+              <Link
+                href={`/tools/compare/?ships=${compareSlugs.join(',')}`}
+                className="inline-flex items-center gap-1.5 rounded-md bg-sky-500 px-3 py-1 font-semibold text-slate-950 hover:bg-sky-400"
+              >
+                <GitCompare className="h-3.5 w-3.5" />
+                Открыть сравнение
+              </Link>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Cards Grid */}
@@ -253,11 +388,30 @@ export function ShipCatalogClient({
 
               <div className="mt-3 flex items-center justify-between gap-2 border-t border-slate-800/70 pt-2.5">
                 <StatusBadge status={s.meta.status} compact />
-                {s.meta.conflicts && s.meta.conflicts.length > 0 && (
-                  <span className="font-mono text-[10px] text-amber-300">
-                    {s.meta.conflicts.some((c) => !c.resolved) ? '⚠ конфликт' : '✓ исправлено'}
-                  </span>
-                )}
+                <div className="flex items-center gap-2">
+                  {s.meta.conflicts && s.meta.conflicts.length > 0 && (
+                    <span className="font-mono text-[10px] text-amber-300">
+                      {s.meta.conflicts.some((c) => !c.resolved) ? '⚠ конфликт' : '✓ исправлено'}
+                    </span>
+                  )}
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      e.stopPropagation();
+                      toggleCompare(s.slug);
+                    }}
+                    disabled={!compareSlugs.includes(s.slug) && compareSlugs.length >= 4}
+                    className={`inline-flex items-center gap-1 rounded border px-2 py-0.5 font-mono text-[10px] transition ${
+                      compareSlugs.includes(s.slug)
+                        ? 'border-sky-400 bg-sky-500/20 text-sky-200'
+                        : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-sky-400/50 disabled:opacity-40'
+                    }`}
+                  >
+                    {compareSlugs.includes(s.slug) ? <Check className="h-3 w-3" /> : <GitCompare className="h-3 w-3" />}
+                    {compareSlugs.includes(s.slug) ? 'В сравнении' : 'Сравнить'}
+                  </button>
+                </div>
               </div>
             </Link>
           ))}

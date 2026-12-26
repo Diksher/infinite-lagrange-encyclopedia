@@ -3,11 +3,34 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Search } from 'lucide-react';
-import { searchPortal } from '@/lib/search';
+import { searchPortal, type SearchDoc } from '@/lib/search';
+
+const TYPE_FILTERS: Array<{ id: SearchDoc['type'] | 'all'; label: string }> = [
+  { id: 'all', label: 'Все' },
+  { id: 'ship', label: 'Корабли' },
+  { id: 'mechanic', label: 'Механики' },
+  { id: 'module', label: 'Модули' },
+  { id: 'guide', label: 'Гайды' },
+  { id: 'build', label: 'Сборки' },
+  { id: 'faction', label: 'Фракции' },
+  { id: 'update', label: 'Патчи' },
+  { id: 'glossary', label: 'Термины' },
+];
 
 export function SearchPageClient() {
   const [query, setQuery] = useState('');
-  const results = useMemo(() => searchPortal(query, 40), [query]);
+  const [typeFilter, setTypeFilter] = useState<SearchDoc['type'] | 'all'>('all');
+
+  const allResults = useMemo(() => searchPortal(query, 80), [query]);
+  const counts = useMemo(() => {
+    const map: Partial<Record<SearchDoc['type'], number>> = {};
+    for (const r of allResults) map[r.type] = (map[r.type] ?? 0) + 1;
+    return map;
+  }, [allResults]);
+  const results = useMemo(
+    () => (typeFilter === 'all' ? allResults : allResults.filter((r) => r.type === typeFilter)).slice(0, 40),
+    [allResults, typeFilter],
+  );
 
   return (
     <div className="space-y-5">
@@ -21,9 +44,33 @@ export function SearchPageClient() {
         />
       </div>
 
+      {query.trim() && allResults.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          {TYPE_FILTERS.map((f) => {
+            const count = f.id === 'all' ? allResults.length : counts[f.id] ?? 0;
+            if (f.id !== 'all' && count === 0) return null;
+            return (
+              <button
+                key={f.id}
+                type="button"
+                onClick={() => setTypeFilter(f.id)}
+                className={`rounded-lg border px-2.5 py-1 font-medium transition ${
+                  typeFilter === f.id
+                    ? 'border-sky-400 bg-sky-500/20 text-sky-200'
+                    : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-sky-400/40'
+                }`}
+              >
+                {f.label} ({count})
+              </button>
+            );
+          })}
+        </div>
+      )}
+
       {!query.trim() ? (
         <p className="text-xs text-slate-400">
-          Поддерживается поиск на русском и английском, синонимы (например, <span className="text-sky-300">БК, ПВО, варп, таурус, apex</span>) и терпимость к опечаткам.
+          Поддерживается поиск на русском и английском, синонимы (например,{' '}
+          <span className="text-sky-300">БК, ПВО, варп, таурус, apex, флагман, суббаза</span>) и терпимость к опечаткам.
         </p>
       ) : results.length === 0 ? (
         <div className="portal-card rounded-xl p-8 text-center text-sm text-slate-400">

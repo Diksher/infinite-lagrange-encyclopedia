@@ -42,6 +42,12 @@ export default function FleetPage() {
             const ship = shipById.get(sl.shipId) ?? shipBySlug.get(sl.shipId);
             return acc + (ship?.cp ?? 0) * sl.qty;
           }, 0);
+          const hasUnknownCp =
+            Boolean(b.pendingShips?.length) ||
+            b.entries.some((sl) => {
+              const ship = shipById.get(sl.shipId) ?? shipBySlug.get(sl.shipId);
+              return !ship || ship.cp === null;
+            });
 
           return (
             <article key={b.id} id={b.id} className="portal-card rounded-2xl p-6">
@@ -52,7 +58,8 @@ export default function FleetPage() {
                       {FLEET_CATEGORY_LABELS[b.category] ?? b.category}
                     </span>
                     <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-amber-300">
-                      {totalCp} / {b.cpCap} CP
+                      {totalCp}
+                      {hasUnknownCp ? '+' : ''} / {b.cpCap} CP
                     </span>
                     <StatusBadge status={b.meta.status} compact />
                   </div>
@@ -74,13 +81,23 @@ export default function FleetPage() {
               <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
                 {b.entries.map((sl) => {
                   const ship = shipById.get(sl.shipId) ?? shipBySlug.get(sl.shipId);
+                  if (!ship) {
+                    return (
+                      <div
+                        key={sl.shipId}
+                        className="rounded-lg border border-amber-500/30 bg-amber-500/5 p-2.5 text-xs text-amber-200"
+                      >
+                        {sl.qty}× {sl.shipId} (нет в каталоге)
+                      </div>
+                    );
+                  }
                   return (
                     <Link
                       key={sl.shipId}
-                      href={ship ? `/ships/${ship.slug}/` : '/ships/'}
+                      href={`/ships/${ship.slug}/`}
                       className="flex items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
                     >
-                      {ship?.imageUrl && (
+                      {ship.imageUrl && (
                         <img
                           src={ship.imageUrl}
                           alt=""
@@ -92,10 +109,10 @@ export default function FleetPage() {
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center justify-between gap-2">
                           <span className="truncate text-xs font-semibold text-white">
-                            {sl.qty}× {ship?.nameRu ?? sl.shipId}
+                            {sl.qty}× {ship.nameRu}
                           </span>
                           <span className="shrink-0 font-mono text-[11px] text-amber-300">
-                            {ship?.cp ? `${ship.cp * sl.qty} CP` : 'Н/Д'}
+                            {ship.cp !== null ? `${ship.cp * sl.qty} CP` : 'Н/Д'}
                           </span>
                         </div>
                         {sl.roleNote && <div className="mt-0.5 truncate text-[11px] text-slate-400">{sl.roleNote}</div>}
@@ -103,6 +120,20 @@ export default function FleetPage() {
                     </Link>
                   );
                 })}
+                {b.pendingShips?.map((ps) => (
+                  <div
+                    key={ps.label}
+                    className="rounded-lg border border-dashed border-amber-400/35 bg-amber-500/5 p-2.5"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-xs font-semibold text-amber-200">
+                        {ps.qty}× {ps.label}
+                      </span>
+                      <span className="shrink-0 font-mono text-[10px] text-amber-300">CP Н/Д</span>
+                    </div>
+                    {ps.roleNote && <div className="mt-0.5 text-[11px] text-slate-400">{ps.roleNote}</div>}
+                  </div>
+                ))}
               </div>
             </article>
           );

@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import type { MetadataRoute } from 'next';
 import { BASE_PATH, SITE_NAME, SITE_URL } from '@/lib/site';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 import Script from 'next/script';

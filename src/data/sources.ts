@@ -9,6 +9,13 @@ export const SOURCES: Record<string, SourceRef> = {
     accessedAt: '2026-12-26',
     note: 'Официальный EN-сайт; лента новостей остановилась на 01/02/2025.',
   },
+  'official-patch-2022-11-29': {
+    id: 'official-patch-2022-11-29',
+    tier: 1,
+    title: 'Official Patch Notes — 2022-11-29 (Flagship Skills & Strategic Strike)',
+    url: 'https://www.infinitelagrange.com/m/news/update/20221129/35106_1055311.html',
+    accessedAt: '2026-12-26',
+  },
   'official-patch-2023-12-05': {
     id: 'official-patch-2023-12-05',
     tier: 1,
@@ -21,6 +28,13 @@ export const SOURCES: Record<string, SourceRef> = {
     tier: 1,
     title: 'Official Patch Notes — 2024-06-25 (Command Points Rebalance & Moor)',
     url: 'https://www.infinitelagrange.com/news/update/20240625/35106_1163093.html',
+    accessedAt: '2026-12-26',
+  },
+  'official-patch-2024-09-10': {
+    id: 'official-patch-2024-09-10',
+    tier: 1,
+    title: 'Official Patch Notes — 2024-09-10 (Sub-Bases & Auxiliary Emergency Evasion)',
+    url: 'https://www.infinitelagrange.com/news/update/20240910/35106_1179895.html',
     accessedAt: '2026-12-26',
   },
   'official-patch-2024-11-05': {

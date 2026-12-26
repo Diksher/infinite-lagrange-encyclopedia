@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { SHIPS } from '@/data';
 import { SOURCES } from '@/data/sources';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 
 export default function DisclaimerPage() {
   const sourceList = Object.values(SOURCES);
+  const shipsWithImages = SHIPS.filter((s) => Boolean(s.imageUrl)).length;
 
   return (
     <div className="space-y-6">
@@ -23,7 +25,7 @@ export default function DisclaimerPage() {
           копирует целиком статьи из сторонних источников.
         </p>
         <p>
-          Изображения 3D-моделей кораблей (70 из 72 записей) подгружаются напрямую с открытой{' '}
+          Изображения 3D-моделей кораблей ({shipsWithImages} из {SHIPS.length} записей) подгружаются напрямую с открытой{' '}
           <a
             href="https://infinite-lagrange.fandom.com/"
             target="_blank"

@@ -392,6 +392,30 @@ export function validateDataset(ds) {
     for (const dup of ['spear-uranus', 'constantine-great']) {
       if (shipSlugs.has(dup)) err('REGRESSION_DUP_BC', `Duplicate battlecruiser slug "${dup}" should remain removed`);
     }
+    // Non-blocking warning for prose HP / CP drift against structured stats
+    for (const s of ds.ships) {
+      const prose = [s.role, s.verdict, ...(s.pros ?? []), ...(s.cons ?? [])].filter(Boolean).join(' | ');
+      if (s.hp != null) {
+        const hpRe = /(\d[\d\s\u00a0]{2,})\s*HP/gi;
+        let m;
+        while ((m = hpRe.exec(prose)) !== null) {
+          const val = Number(m[1].replace(/[\s\u00a0]+/g, ''));
+          if (val >= 1000 && Math.abs(val - s.hp) > 100 && !prose.includes('против')) {
+            warn('PROSE_HP_MISMATCH', `Ship "${s.slug}" prose cites ${val} HP, structured ship.hp=${s.hp}`);
+          }
+        }
+      }
+      if (s.cp != null) {
+        const cpRe = /за\s+(\d+)\s*ОК/gi;
+        let m;
+        while ((m = cpRe.exec(prose)) !== null) {
+          const val = Number(m[1]);
+          if (val !== s.cp) {
+            warn('PROSE_CP_MISMATCH', `Ship "${s.slug}" prose cites "${m[0]}", structured ship.cp=${s.cp}`);
+          }
+        }
+      }
+    }
   }
 
   if (missingFirepower > 0) {

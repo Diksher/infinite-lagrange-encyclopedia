@@ -5,6 +5,7 @@ import { Inter, JetBrains_Mono } from 'next/font/google';
 import Script from 'next/script';
 import { PortalHeader } from '@/components/PortalHeader';
 import { PortalFooter } from '@/components/PortalFooter';
+import { MobileBottomNav } from '@/components/MobileBottomNav';
 import './globals.css';
 
 const inter = Inter({
@@ -57,6 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </main>
         <PortalFooter />
+        <MobileBottomNav />
 
         {/* Analytics hooks (activated only when env vars are set) */}
         {gaId && (

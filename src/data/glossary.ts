@@ -362,6 +362,36 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     aliases: ['aux', 'fsv830', 'ediacaran', 'эдиакар', 'вспомогательные'],
   },
   {
+    id: 'aircraft',
+    code: 'AIR',
+    category: 'ships',
+    term: { ru: 'Авиация (истребители и корветы)', en: 'Aircraft (Fighters & Corvettes)' },
+    shortDef: {
+      ru: 'Корабли без самостоятельного перелёта — базируются в ангарах авианосцев, крейсеров и БК.',
+      en: 'Carrier-borne craft using hangar slots instead of regular fleet CP.',
+    },
+    fullDef: {
+      ru: 'Открываются в зоне 5 базы (Aircraft Assembly Line). Истребители делятся на размеры Small / Medium / Large, не имеют аварийного уклонения (0%). Корветы требуют специальные доки (Corvette Dock) и имеют 10% шанс спастись, если носитель выжил в бою. Могут выполнять дальние Strategic Strikes.',
+      en: 'Unlocked in Base Zone 5 (Aircraft Assembly Line). Fighters come in Small / Medium / Large hangar sizes with 0% emergency evasion. Corvettes require Corvette Docks and have a 10% evasion chance if their carrier survives. Both can run Strategic Strikes.',
+    },
+    aliases: ['aircraft', 'авиация', 'истребитель', 'истребители', 'корвет', 'корветы', 'fighter', 'corvette'],
+  },
+  {
+    id: 'angulum',
+    code: 'ANG',
+    category: 'seasons',
+    term: { ru: 'Кластер Ангулум (Angulum Cluster)', en: 'Angulum Cluster' },
+    shortDef: {
+      ru: 'Режим экспедиции в треугольнике из трёх звёзд для добычи LGLR-активов и реликвий.',
+      en: 'Tri-star expedition cluster for LGLR strategic assets, ruins, and camp trading.',
+    },
+    fullDef: {
+      ru: 'Нет служебных кораблей — ресурсы собираются из обломков (Floating Wreckage) и руин. Варп не работает вне зелёных зон стабильности (Warping Stability Zones). Каждому флоту обязателен вспомогательный корабль (выдают FSV830 на старте).',
+      en: 'No utility ships — resources come from Floating Wreckages and ruins. Warp Drive fails outside green Warping Stability Zones. Every fleet requires an auxiliary ship (starting FSV830 provided by NOMA).',
+    },
+    aliases: ['angulum', 'ангулум', 'кластер ангулум', 'lglr'],
+  },
+  {
     id: 'bc',
     code: 'BC',
     category: 'ships',

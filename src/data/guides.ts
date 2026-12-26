@@ -877,6 +877,279 @@ export const GUIDES: GuideArticle[] = [
     ],
   },
   {
+    id: 'aircraft-hangars',
+    code: 'G-10',
+    category: 'combat',
+    level: 'intermediate',
+    status: 'verified',
+    readMinutes: 4,
+    updated: '2026-12',
+    title: {
+      ru: 'Истребители и корветы: размеры ангаров и ПВО',
+      en: 'Fighters & Corvettes: Hangar Sizes & AA',
+    },
+    summary: {
+      ru: 'Полная таблица размеров истребителей (Small / Medium / Large), список носителей корветов и правила выживаемости (0% vs 10%).',
+      en: 'Exact fighter size matrix (Small / Medium / Large), verified corvette dock carriers, and emergency evasion rules (0% vs 10%).',
+    },
+    tags: ['aircraft', 'fighter', 'corvette', 'hangar', 'aa'],
+    sources: [
+      {
+        label: 'Fighter — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Fighter',
+      },
+      {
+        label: 'Corvette — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Corvette',
+      },
+      {
+        label: 'Transporting Fighters & Corvettes — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Transporting_Fighters_and_Corvettes',
+      },
+    ],
+    sections: [
+      {
+        id: 'air-rules',
+        heading: {
+          ru: '1. Как работают истребители и корветы',
+          en: '1. Core Aircraft Rules',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: '[[aircraft|Истребители и корветы]] открываются в **5-й зоне базы** (Aircraft Assembly Line). Они не занимают обычные [[cp|очки командования]] флота — лимит задаётся ангарами и отдельным пулом авиации, причём все модели имеют только один вариант (`A`).',
+              en: '[[aircraft|Fighters and corvettes]] unlock in **Base Zone 5** (Aircraft Assembly Line). They use carrier hangars and a separate aircraft pool rather than normal [[cp|capital CP]], and each fighter model has only one variant (`A`).',
+            },
+          },
+          {
+            type: 'list',
+            items: [
+              {
+                ru: 'Аварийное уклонение: **0% у всех истребителей**, **10% у всех корветов** (при условии, что корабль-носитель выжил в бою).',
+                en: 'Emergency Evasion: **0% for all fighters**, **10% for all corvettes** (only if the carrier survives the battle).',
+              },
+              {
+                ru: 'Значение `cruise` (3 000 у истребителей, 2 500 у большинства корветов) не позволяет летать самостоятельно, но влияет на скорость возвращения на перезарядку (RTB) и длительность [[flagship|Strategic Strike]]. Параметр `warp` у истребителей удалён патчем.',
+                en: 'Listed `cruise` speed (3,000 fighters, 2,500 most corvettes) affects RTB turnaround between attack runs and [[flagship|Strategic Strike]] duration. Fighter `warp` speed was removed in a patch.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'fighter-sizes',
+        heading: {
+          ru: '2. Таблица размеров истребителей (подбор под ангар)',
+          en: '2. Fighter Hangar Size Matrix',
+        },
+        blocks: [
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Large (Большой ангар)', en: 'Large Hangar' },
+              { ru: 'Medium (Средний ангар)', en: 'Medium Hangar' },
+              { ru: 'Small (Малый ангар)', en: 'Small Hangar' },
+            ],
+            rows: [
+              [
+                { ru: 'Vitas-B010 (Топ-бомбардировщик)', en: 'Vitas-B010 (Top Bomber)' },
+                { ru: 'Mistral, Spore A404 (ПВО)', en: 'Mistral, Spore A404 (AA)' },
+                { ru: 'Sandrake (Топ-перехватчик ПВО)', en: 'Sandrake (Top AA Interceptor)' },
+              ],
+              [
+                { ru: 'Stingray (Стелс-торпедоносец)', en: 'Stingray (Stealth Torpedo)' },
+                { ru: 'Vitas-A021, Strix A100', en: 'Vitas-A021, Strix A100' },
+                { ru: 'Balancer Anderson SC020', en: 'Balancer Anderson SC020' },
+              ],
+              [
+                { ru: 'Bullfrog (Осадный бомбардировщик)', en: 'Bullfrog (Siege Bomber)' },
+                { ru: 'B192 Newland, Janbiya Aer410, A101', en: 'B192 Newland, Janbiya Aer410, A101' },
+                { ru: 'SC002 (Разведчик)', en: 'SC002 (Scout)' },
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        id: 'corvette-carriers',
+        heading: {
+          ru: '3. Кто возит корветы (Corvette Dock)',
+          en: '3. Corvette Transport Carriers',
+        },
+        blocks: [
+          {
+            type: 'list',
+            items: [
+              { ru: 'Авианосцы: **Solar Whale** (M1: 6 + B2: 3), **Marshal Crux** (A2: 6), **CV3000** (M1: 3 + B2: 3).', en: 'Carriers: **Solar Whale** (M1: 6 + B2: 3), **Marshal Crux** (A2: 6), **CV3000** (M1: 3 + B2: 3).' },
+              { ru: 'Лин. крейсеры / AUX: **Spear of Uranus** (B2: 3), **Indefatigable** (B1: 2), **Ediacaran** (C2: 3).', en: 'BCs / Aux: **Spear of Uranus** (B2: 3), **Indefatigable** (B1: 2), **Ediacaran** (C2: 3).' },
+              { ru: 'Крейсеры: **Jaeger** (4), **XT-20** (4), **CAS066 Aircraft** (2).', en: 'Cruisers: **Jaeger** (4), **XT-20** (4), **CAS066 Aircraft** (2).' },
+              { ru: 'Эсминцы (доступно на старте!): **AC721 Aircraft** (2), **Guardian Dual-Purpose** (2).', en: 'Destroyers (early access!): **AC721 Aircraft** (2), **Guardian Dual-Purpose** (2).' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'angulum-cluster',
+    code: 'G-11',
+    category: 'systems',
+    level: 'advanced',
+    status: 'verified',
+    readMinutes: 4,
+    updated: '2026-12',
+    title: {
+      ru: 'Кластер Ангулум (Angulum Cluster): правила и добыча LGLR',
+      en: 'Angulum Cluster: Rules, Ruins & LGLR Assets',
+    },
+    summary: {
+      ru: 'Особенности треугольника из трёх звёзд: нет майнеров, нет варпа вне зелёных зон, обязательный FSV830, сбор обломков и торговля.',
+      en: 'Tri-star mechanics: no utility ships, warp restricted to green stability zones, mandatory FSV830, wreckages, and camp trade.',
+    },
+    tags: ['angulum', 'se', 'lglr', 'ruins', 'fsv830'],
+    sources: [
+      {
+        label: 'Angulum Cluster — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Angulum_Cluster',
+      },
+    ],
+    sections: [
+      {
+        id: 'angulum-env',
+        heading: {
+          ru: '1. Чем Ангулум отличается от обычного сезона',
+          en: '1. Key Differences From Standard Systems',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: '[[angulum|Кластер Ангулум]] — особый экспедиционный режим от NOMA Shipping Group. У вас **всего один флот**, а перенесённые сюда чертежи временно блокируются в других звёздных системах до окончания вылазки.',
+              en: 'The [[angulum|Angulum Cluster]] is a special NOMA expedition agreement. Explorers operate **one fleet only**, and blueprints assigned to the Cluster are locked from other star systems until extraction.',
+            },
+          },
+          {
+            type: 'list',
+            items: [
+              { ru: '**Нет служебных кораблей:** ресурсы добываются не на астероидах, а из плавающих обломков (**Floating Wreckages**) и руин.', en: '**No Utility Ships:** resupply comes from collecting **Floating Wreckages** and clearing ruins.' },
+              { ru: '**Обязательный вспомогательный корабль:** каждый флот начинает с выданным [[aux-ship|FSV830]] (при желании на торговой станции можно купить **Ediacaran**).', en: '**Mandatory Auxiliary Ship:** NOMA provides a starting [[aux-ship|FSV830]] (you can purchase an **Ediacaran** at trading stations).' },
+              { ru: '**Нет варпа вне зелёных кругов:** из-за сбоя пространства обычный варп не работает — безопасная эвакуация без потери добычи возможна только из зелёных **Warping Stability Zones**.', en: '**No Warp outside Stability Zones:** chaotic warping disables warp drives; extract valuables through green **Warping Stability Zones** without losing loot.' },
+              { ru: '**Опасности среды:** высокоскоростные астероиды (2–7 км, нужно сбивать мощным оружием), потоки радиации трёх звёзд и десант на планету **Angulustone**.', en: '**Environmental hazards:** fast 2–7 km asteroids (destroyable by heavy weapons), tri-star radiation jets, and **Angulustone** planetary landings.' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'angulum-loot',
+        heading: {
+          ru: '2. Руины, торговля и главная награда',
+          en: '2. Ruins, Trading & Rewards',
+        },
+        blocks: [
+          {
+            type: 'callout',
+            variant: 'tip',
+            title: { ru: 'Берите десантные корабли!', en: 'Bring Siege / Control Ships!' },
+            text: {
+              ru: 'Военные руины (Eros Military Ruins) используют механику захвата — чтобы добить их и забрать лут, нужны корабли с осадным/десантным захватом вроде **NOMA M470** или **Mare Nubium (Assault)**.',
+              en: 'Eros Military Ruins use the Control & Occupy mechanic — bring ships like **NOMA M470** or **Mare Nubium (Light Landing Ship)** to finish them off and claim drops.',
+            },
+          },
+          {
+            type: 'paragraph',
+            text: {
+              ru: 'С обломков и руин падают [[strategic-eq|стратегические активы]] империи Sacrum Chu (включая редкий грейд **LGLR**), ливреи, файлы линкоров и редкие архивы **Angulum Nameless**. Участие в уничтожении боевой крепости (Major Threat) даёт эмблему **Suppressor**.',
+              en: 'Ruins and wreckages drop Sacrum Chu [[strategic-eq|Strategic Assets]] (including **LGLR** grade), liveries, damaged battleship data files, and rare **Angulum Nameless Archives**. Taking down the Major Threat battle fortress grants the **Suppressor** emblem.',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'interlocutor-diplomacy',
+    code: 'G-12',
+    category: 'systems',
+    level: 'advanced',
+    status: 'verified',
+    readMinutes: 4,
+    updated: '2026-12',
+    title: {
+      ru: 'Дипломатия с каперами: соглашение Interlocutor (2025)',
+      en: 'Privateer Diplomacy: Interlocutor Agreement (2025)',
+    },
+    summary: {
+      ru: 'Максимум 400 Dawn Points, таблица очков сотрудничества, способность Negotiate Control, передача построек (апрель 2025) и модуль «Friendship».',
+      en: 'Up to 400 Dawn Points, cooperation points table, Negotiate Control, building transfer patch (2025-04-16), and “Friendship” Core Parts.',
+    },
+    tags: ['interlocutor', 'agreement', 'diplomacy', 'privateers', 'dawn-points'],
+    sources: [
+      {
+        label: 'Interlocutor Agreement — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Interlocutor_Agreement',
+      },
+      {
+        label: 'Official Patch Update (2024-12-31 / 2025-01-02)',
+        url: 'https://www.infinitelagrange.com/news/update/20241231/35106_1203454.html',
+      },
+    ],
+    sections: [
+      {
+        id: 'interlocutor-mechanics',
+        heading: {
+          ru: '1. Новые возможности после обновлений 2025 года',
+          en: '1. Key 2025 Mechanics & Updates',
+        },
+        blocks: [
+          {
+            type: 'paragraph',
+            text: {
+              ru: 'Бывшее **Neutrals’ Agreement** (переименовано **02.01.2025**) вместе с Prospector даёт **самый высокий потолок наград — до 400 Dawn Points** (при условии открытия **6-й зоны базы**). Подписывается в первые 48 часов стандартной системы.',
+              en: 'Formerly **Neutrals’ Agreement** (renamed **2025-01-02**), Interlocutor ties with Prospector for the **highest reward cap: 400 Dawn Points** (requires unlocking **Base Zone 6**). Signed within the first 48 hours.',
+            },
+          },
+          {
+            type: 'list',
+            items: [
+              { ru: '**Encrypted Comm Command Center (TE):** открывает **+2 слота операций флота**. На **4 уровне** позволяет просить [[privateer|каперов]] помочь в атаке за очки сотрудничества.', en: '**Encrypted Comm Command Center (TE):** adds **+2 max fleet operations**. At **Lv.4**, unlocks calling allied [[privateer|privateers]] to assist attacks.' },
+              { ru: '**Negotiate Control (02.01.2025):** стыкуйтесь к дружелюбному или нейтральному объекту и за ускорения + uEcoins временно перехватывайте его эффекты (дивиденды добычи, паки ресурсов) без войны.', en: '**Negotiate Control (2025-01-02):** moor at neutral/cordial objects and spend Speedups + uEcoins to temporarily borrow their control effects without combat.' },
+              { ru: '**Патч 16.04.2025:** позволяет передавать **собственные постройки** каперам, создавая новые базы для сотрудничества (стартовый уровень до **Lv.4**).', en: '**Patch 2025-04-16:** allows transferring **your own buildings** to privateers to establish new cooperative outposts (starting up to **Lv.4**).' },
+              { ru: '**Модуль «Friendship» — Interlocutor Core Parts:** +50% длительность Negotiate Control, +5 аванпостов связи, скидки −10 очков/ускорений и спецэффект **Assist Guard** (охрана построек союзника флотом аванпоста Lv.5+).', en: '**“Friendship” Core Parts:** +50% Negotiate Control duration, +5 liaison outposts, −10 point/speedup costs, and **Assist Guard** (dispatch Lv.5+ outpost fleet to guard ally buildings).' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'interlocutor-table',
+        heading: {
+          ru: '2. Таблица очков сотрудничества → Dawn Points',
+          en: '2. Cooperation Points → Dawn Points',
+        },
+        blocks: [
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Очки (серверы после 19.06.2024)', en: 'Points (Post 2024-06-19)' },
+              { ru: 'Старые пороги', en: 'Legacy Threshold' },
+              { ru: 'Dawn Points', en: 'Dawn Points' },
+            ],
+            rows: [
+              [{ ru: '50', en: '50' }, { ru: '100', en: '100' }, { ru: '50', en: '50' }],
+              [{ ru: '120', en: '120' }, { ru: '200', en: '200' }, { ru: '100', en: '100' }],
+              [{ ru: '200', en: '200' }, { ru: '500', en: '500' }, { ru: '150', en: '150' }],
+              [{ ru: '400', en: '400' }, { ru: '1 000', en: '1,000' }, { ru: '200', en: '200' }],
+              [{ ru: '750', en: '750' }, { ru: '1 500', en: '1,500' }, { ru: '250', en: '250' }],
+              [{ ru: '1 200', en: '1,200' }, { ru: '2 000', en: '2,000' }, { ru: '300', en: '300' }],
+              [{ ru: '2 500', en: '2,500' }, { ru: '3 000', en: '3,000' }, { ru: '350', en: '350' }],
+              [{ ru: '4 000', en: '4,000' }, { ru: '4 000', en: '4,000' }, { ru: '400 ★', en: '400 ★' }],
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
     id: 'author-template',
     code: 'TPL-01',
     category: 'template',

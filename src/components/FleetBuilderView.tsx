@@ -39,7 +39,14 @@ export function FleetBuilderView({
     })
     .filter((item): item is NonNullable<typeof item> => item !== null);
 
-  const usedCp = entries.reduce((sum, e) => sum + e.ship.cp * e.qty, 0);
+  const capitalEntries = entries.filter(
+    (e) => e.ship.shipClass !== 'fighter' && e.ship.shipClass !== 'corvette'
+  );
+  const aircraftEntries = entries.filter(
+    (e) => e.ship.shipClass === 'fighter' || e.ship.shipClass === 'corvette'
+  );
+  const usedCp = capitalEntries.reduce((sum, e) => sum + e.ship.cp * e.qty, 0);
+  const totalAircraft = aircraftEntries.reduce((sum, e) => sum + e.qty, 0);
   const totalShips = entries.reduce((sum, e) => sum + e.qty, 0);
   const totalHp = entries.reduce((sum, e) => sum + (e.ship.hp ?? 0) * e.qty, 0);
   const totalStorage = entries.reduce((sum, e) => sum + e.ship.storage * e.qty, 0);
@@ -48,7 +55,7 @@ export function FleetBuilderView({
   const fillPct = Math.min(100, Math.round((usedCp / cpCap) * 100));
 
   const rowCp: Record<ShipRow, number> = { front: 0, mid: 0, back: 0, utility: 0 };
-  for (const e of entries) {
+  for (const e of capitalEntries) {
     rowCp[e.ship.row] += e.ship.cp * e.qty;
   }
 
@@ -125,7 +132,14 @@ export function FleetBuilderView({
             </div>
             <div>
               <div className="text-[11px] text-slate-400">{t(UI_TEXT.fleet.totalShips, locale)}</div>
-              <div className="text-2xl font-bold text-slate-100">{totalShips}</div>
+              <div className="text-2xl font-bold text-slate-100">
+                {totalShips}
+                {totalAircraft > 0 && (
+                  <span className="ml-1.5 text-xs font-medium text-sky-300">
+                    ({totalAircraft} {locale === 'ru' ? 'авиа' : 'air'})
+                  </span>
+                )}
+              </div>
             </div>
           </div>
         </div>
@@ -166,7 +180,13 @@ export function FleetBuilderView({
                   <div className="min-w-0">
                     <div className="flex items-center gap-2 font-mono text-xs">
                       <span className="font-bold text-sky-400">{ship.code}</span>
-                      <span className="text-amber-300">{ship.cp} CP</span>
+                      <span className="text-amber-300">
+                        {ship.shipClass === 'fighter' || ship.shipClass === 'corvette'
+                          ? locale === 'ru'
+                            ? 'Ангар'
+                            : 'Hangar'
+                          : `${ship.cp} CP`}
+                      </span>
                       <span className="text-slate-500">· {t(UI_TEXT.ships.rows[ship.row], locale)}</span>
                     </div>
                     <div className="truncate text-sm font-medium text-slate-100">
@@ -271,7 +291,13 @@ export function FleetBuilderView({
                       <span className="text-slate-400">{t(ship.variant, locale)}</span>
                     </div>
                     <div className="flex shrink-0 items-center gap-2">
-                      <span className="font-mono text-amber-300">{ship.cp * qty} CP</span>
+                      <span className="font-mono text-amber-300">
+                        {ship.shipClass === 'fighter' || ship.shipClass === 'corvette'
+                          ? locale === 'ru'
+                            ? `${qty} ангар.`
+                            : `${qty} air`
+                          : `${ship.cp * qty} CP`}
+                      </span>
                       <button
                         onClick={() => onUpdateQty(ship.id, -qty)}
                         className="text-slate-500 hover:text-rose-400"

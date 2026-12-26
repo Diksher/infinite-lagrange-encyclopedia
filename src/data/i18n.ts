@@ -72,12 +72,12 @@ export const UI_TEXT = {
     },
     modulesTitle: { ru: 'Интерактивные модули', en: 'Interactive Modules' },
     skeletonNoteTitle: {
-      ru: 'Источники и актуальность данных (Волна 3)',
-      en: 'Sources & Update Status (Wave 3)',
+      ru: 'Источники и актуальность данных (Волна 4)',
+      en: 'Sources & Update Status (Wave 4)',
     },
     skeletonNoteText: {
-      ru: 'Сайт ориентирован на русскую локализацию игры (Star Hunter — Infinite Lagrange), а данные собираются и проверяются по актуальным мировым источникам и патчам 2025–2026 (удаление Research Agreement 11.06.2025, обновление Enhancement UI 25.03.2025, переименование соглашений 02.01.2025, правки строительства базы 30.09.2025). Наполнение идёт постепенно — сейчас загружено 38 кораблей и 10 гайдов.',
-      en: 'Focused on the Russian localization terminology (Star Hunter — Infinite Lagrange) using verified global sources and 2025–2026 patch notes (RA retirement 2025-06-11, Enhancement UI 2025-03-25, Identity renaming 2025-01-02, base construction patch 2025-09-30). Currently loaded: 38 verified ships and 10 guides.',
+      ru: 'Сайт ориентирован на русскую локализацию игры (Star Hunter — Infinite Lagrange), а данные собираются и проверяются по актуальным мировым источникам и патчам 2025–2026 (удаление Research Agreement 11.06.2025, обновление Enhancement UI 25.03.2025, переименование соглашений 02.01.2025, дипломатия Interlocutor 16.04.2025, правки базы 30.09.2025). Сейчас загружено 56 кораблей и авиации, 13 гайдов и 27 терминов.',
+      en: 'Focused on the Russian localization terminology (Star Hunter — Infinite Lagrange) using verified global sources and 2025–2026 patch notes (RA retirement 2025-06-11, Enhancement UI 2025-03-25, Identity renaming 2025-01-02, Interlocutor transfer patch 2025-04-16, base construction patch 2025-09-30). Currently loaded: 56 ships & aircraft, 13 guides, and 27 terms.',
     },
   },
   guides: {
@@ -118,8 +118,8 @@ export const UI_TEXT = {
   ships: {
     title: { ru: 'Каталог кораблей', en: 'Ship Catalog' },
     subtitle: {
-      ru: 'Проверенные характеристики базовых и топовых кораблей (утилити, фрегаты, эсминцы, крейсеры, лин. крейсеры и авианосцы).',
-      en: 'Verified stats across starter and flagship hulls (utility, frigates, destroyers, cruisers, battlecruisers, and carriers).',
+      ru: 'Проверенные характеристики кораблей и авиации (утилити, истребители, корветы, фрегаты, эсминцы, крейсеры, БК и авианосцы).',
+      en: 'Verified stats across ships and aircraft (utility, fighters, corvettes, frigates, destroyers, cruisers, battlecruisers, and carriers).',
     },
     filterClass: { ru: 'Класс', en: 'Class' },
     filterRow: { ru: 'Ряд', en: 'Row' },
@@ -128,6 +128,8 @@ export const UI_TEXT = {
     all: { ru: 'Все', en: 'All' },
     classes: {
       utility: { ru: 'Служебный', en: 'Utility' },
+      fighter: { ru: 'Истребитель', en: 'Fighter' },
+      corvette: { ru: 'Корвет', en: 'Corvette' },
       frigate: { ru: 'Фрегат', en: 'Frigate' },
       destroyer: { ru: 'Эсминец', en: 'Destroyer' },
       cruiser: { ru: 'Крейсер', en: 'Cruiser' },

@@ -60,6 +60,8 @@ export interface GuideArticle {
 
 export type ShipClass =
   | 'utility'
+  | 'fighter'
+  | 'corvette'
   | 'frigate'
   | 'destroyer'
   | 'cruiser'

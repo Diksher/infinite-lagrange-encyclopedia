@@ -50,6 +50,7 @@ export function ShipCatalogClient({
   const [compareSlugs, setCompareSlugs] = useState<string[]>([]);
   const [sortBy, setSortBy] = useState<'tier' | 'cp' | 'hp' | 'hpPerCp' | 'warp' | 'antiShip' | 'name'>('tier');
   const [showAll, setShowAll] = useState(false);
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
   useEffect(() => {
     if (searchParams.get('starter') === '1') setStarterOnly(true);
@@ -178,16 +179,29 @@ export function ShipCatalogClient({
           ))}
         </div>
         <div className="flex flex-col gap-3 md:flex-row">
-          <div className="relative flex-1">
-            <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Поиск по названию, роли или компании (напр. Taurus, ST59, НОМА)..."
-              className="w-full rounded-lg border border-slate-700 bg-slate-950/80 py-2 pl-9 pr-3 text-sm text-white placeholder-slate-500 outline-none focus:border-sky-400"
-            />
+          <div className="flex gap-2 md:flex-1">
+            <div className="relative flex-1">
+              <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+              <input
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Поиск по названию, роли или компании (напр. Taurus, ST59, НОМА)..."
+                className="w-full rounded-lg border border-slate-700 bg-slate-950/80 py-2 pl-9 pr-3 text-sm text-white placeholder-slate-500 outline-none focus:border-sky-400"
+              />
+            </div>
+            <button
+              type="button"
+              onClick={() => setMobileFiltersOpen((v) => !v)}
+              className={`shrink-0 rounded-lg border px-3 py-2 text-xs font-semibold md:hidden ${
+                mobileFiltersOpen
+                  ? 'border-sky-400 bg-sky-500/20 text-sky-200'
+                  : 'border-slate-700 bg-slate-950 text-slate-300'
+              }`}
+            >
+              {mobileFiltersOpen ? 'Скрыть' : 'Фильтры'}
+            </button>
           </div>
-          <div className="flex flex-wrap items-center gap-2">
+          <div className={`${mobileFiltersOpen ? 'flex' : 'hidden'} flex-wrap items-center gap-2 md:flex`}>
             {starterCount > 0 && (
               <button
                 type="button"

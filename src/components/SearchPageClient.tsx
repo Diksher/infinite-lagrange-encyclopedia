@@ -1,9 +1,9 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Search } from 'lucide-react';
-import { searchPortal, type SearchDoc } from '@/lib/search';
+import { filterSearchDocs, loadSearchDocs, type SearchDoc } from '@/lib/search-query';
 
 const TYPE_FILTERS: Array<{ id: SearchDoc['type'] | 'all'; label: string }> = [
   { id: 'all', label: 'Все' },
@@ -20,8 +20,13 @@ const TYPE_FILTERS: Array<{ id: SearchDoc['type'] | 'all'; label: string }> = [
 export function SearchPageClient() {
   const [query, setQuery] = useState('');
   const [typeFilter, setTypeFilter] = useState<SearchDoc['type'] | 'all'>('all');
+  const [docs, setDocs] = useState<SearchDoc[]>([]);
 
-  const allResults = useMemo(() => searchPortal(query, 80), [query]);
+  useEffect(() => {
+    void loadSearchDocs().then(setDocs);
+  }, []);
+
+  const allResults = useMemo(() => filterSearchDocs(docs, query, 80), [docs, query]);
   const counts = useMemo(() => {
     const map: Partial<Record<SearchDoc['type'], number>> = {};
     for (const r of allResults) map[r.type] = (map[r.type] ?? 0) + 1;

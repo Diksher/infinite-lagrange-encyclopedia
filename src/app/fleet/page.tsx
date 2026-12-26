@@ -95,7 +95,7 @@ export default function FleetPage() {
                     <Link
                       key={sl.shipId}
                       href={`/ships/${ship.slug}/`}
-                      className="flex items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
+                      className="flex min-w-0 items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
                     >
                       {ship.imageUrl && (
                         <img

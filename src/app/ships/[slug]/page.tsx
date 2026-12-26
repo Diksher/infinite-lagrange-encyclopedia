@@ -3,7 +3,14 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight, Check, GitCompare, Wrench, X } from 'lucide-react';
 import { FLEET_BUILDS, MECHANICS, MODULES, PATCH_UPDATES, SHIPS, getFactionById, getShipBySlug } from '@/data';
-import { CLASS_META, FACTION_LABELS, SITE_URL, VARIANT_BADGE_STYLES } from '@/lib/site';
+import {
+  CATALOG_STATUS_LABELS,
+  CLASS_META,
+  FACTION_LABELS,
+  POOL_LABELS,
+  SITE_URL,
+  VARIANT_BADGE_STYLES,
+} from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EntityMetaPanel, StatusBadge } from '@/components/StatusBadge';
 import { ShipVisual } from '@/components/ShipVisual';
@@ -321,40 +328,103 @@ export default async function ShipDetailPage({
             </div>
           )}
 
-          <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-lg border border-emerald-500/25 bg-emerald-500/5 p-4">
-              <h3 className="mb-2 text-sm font-semibold text-emerald-300">Сильные стороны</h3>
-              <ul className="space-y-1.5 text-xs text-slate-300">
-                {ship.pros.map((st, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-400" />
-                    <span>{st}</span>
-                  </li>
-                ))}
-              </ul>
+          {ship.pros.length > 0 || ship.cons.length > 0 ? (
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-lg border border-emerald-500/25 bg-emerald-500/5 p-4">
+                <h3 className="mb-2 text-sm font-semibold text-emerald-300">Сильные стороны</h3>
+                {ship.pros.length > 0 ? (
+                  <ul className="space-y-1.5 text-xs text-slate-300">
+                    {ship.pros.map((st, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-400" />
+                        <span>{st}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="text-xs text-slate-400">Пока не заполнено — ожидает проверки в клиенте.</p>
+                )}
+              </div>
+              <div className="rounded-lg border border-rose-500/25 bg-rose-500/5 p-4">
+                <h3 className="mb-2 text-sm font-semibold text-rose-300">Ограничения и слабости</h3>
+                {ship.cons.length > 0 ? (
+                  <ul className="space-y-1.5 text-xs text-slate-300">
+                    {ship.cons.map((w, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <X className="mt-0.5 h-3.5 w-3.5 shrink-0 text-rose-400" />
+                        <span>{w}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="text-xs text-slate-400">Пока не заполнено — ожидает проверки в клиенте.</p>
+                )}
+              </div>
             </div>
-            <div className="rounded-lg border border-rose-500/25 bg-rose-500/5 p-4">
-              <h3 className="mb-2 text-sm font-semibold text-rose-300">Ограничения и слабости</h3>
-              <ul className="space-y-1.5 text-xs text-slate-300">
-                {ship.cons.map((w, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <X className="mt-0.5 h-3.5 w-3.5 shrink-0 text-rose-400" />
-                    <span>{w}</span>
-                  </li>
-                ))}
-              </ul>
+          ) : (
+            <div className="mt-6 rounded-lg border border-slate-700/80 bg-slate-950/60 p-4 text-xs leading-relaxed text-slate-300">
+              <div className="font-semibold text-white">Карточка импортирована из сверенных источников</div>
+              <p className="mt-1 text-slate-400">
+                Редакционные плюсы, минусы и советы по прокачке TP пока не добавлены — мы не выдумываем рекомендации без проверки в клиенте игры.
+                Все базовые характеристики выше сверены с источниками в блоке «Происхождение данных».
+              </p>
             </div>
-          </div>
+          )}
         </div>
 
         <div className="space-y-4">
           <div className="portal-card rounded-xl p-5">
-            <h2 className="mb-3 text-base font-bold text-white">Приоритет прокачки TP</h2>
-            <ol className="list-decimal space-y-1.5 pl-4 text-xs text-slate-300">
-              {ship.tpPriority.map((step, idx) => (
-                <li key={idx}>{step}</li>
-              ))}
-            </ol>
+            {ship.tpPriority.length > 0 ? (
+              <>
+                <h2 className="mb-3 text-base font-bold text-white">Приоритет прокачки TP</h2>
+                <ol className="list-decimal space-y-1.5 pl-4 text-xs text-slate-300">
+                  {ship.tpPriority.map((step, idx) => (
+                    <li key={idx}>{step}</li>
+                  ))}
+                </ol>
+              </>
+            ) : (
+              <>
+                <h2 className="mb-3 text-base font-bold text-white">Происхождение данных</h2>
+                <dl className="space-y-2 text-xs text-slate-300">
+                  <div className="flex items-center justify-between gap-2">
+                    <dt className="text-slate-400">Статус в каталоге</dt>
+                    <dd className="font-mono text-sky-300">{CATALOG_STATUS_LABELS[ship.catalogStatus] ?? ship.catalogStatus}</dd>
+                  </div>
+                  <div className="flex items-center justify-between gap-2">
+                    <dt className="text-slate-400">Пул чертежей</dt>
+                    <dd className="font-mono text-slate-200">{POOL_LABELS[ship.pool] ?? ship.pool}</dd>
+                  </div>
+                  <div className="flex items-center justify-between gap-2">
+                    <dt className="text-slate-400">Уверенность</dt>
+                    <dd className="font-mono text-emerald-300">{ship.provenance.confidence}</dd>
+                  </div>
+                  <div className="flex items-center justify-between gap-2">
+                    <dt className="text-slate-400">RU-локализация</dt>
+                    <dd className="font-mono text-amber-300">
+                      {ship.nameRuStatus === 'verified' ? 'Подтверждена' : 'Предварительная'}
+                    </dd>
+                  </div>
+                </dl>
+                {ship.provenance.sources.length > 0 && (
+                  <ul className="mt-3 space-y-1.5 border-t border-slate-800/80 pt-3 text-[11px]">
+                    {ship.provenance.sources.map((src, i) => (
+                      <li key={i} className="flex items-center justify-between gap-2">
+                        <a
+                          href={src.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="truncate text-sky-400 hover:underline"
+                        >
+                          {src.wiki.toUpperCase()} →
+                        </a>
+                        <span className="shrink-0 font-mono text-slate-500">{src.revisionDate}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </>
+            )}
             <div className="mt-4 rounded-lg border border-slate-800 bg-slate-950/70 p-2.5 text-[11px] text-slate-400">
               Роль: <span className="text-slate-200">{ship.role}</span>
             </div>

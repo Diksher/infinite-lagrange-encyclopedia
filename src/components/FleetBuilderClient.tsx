@@ -288,7 +288,7 @@ export function FleetBuilderClient({
 
       <div className="grid gap-6 lg:grid-cols-12">
         {/* Left: Ship Picker */}
-        <div className="portal-card flex flex-col rounded-xl p-4 lg:col-span-5">
+        <div className="portal-card flex min-w-0 flex-col rounded-xl p-4 lg:col-span-5">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-sm font-bold text-white">Добавить корабли</h2>
             <button

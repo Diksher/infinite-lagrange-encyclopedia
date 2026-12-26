@@ -108,7 +108,7 @@ export default async function MechanicDetailPage({
       {(mech.relatedShips.length > 0 || mech.relatedGuides.length > 0) && (
         <section className="grid gap-6 lg:grid-cols-3">
           {mech.relatedShips.length > 0 && (
-            <div className="portal-card rounded-xl p-5 lg:col-span-2">
+            <div className="portal-card min-w-0 rounded-xl p-5 lg:col-span-2">
               <h2 className="mb-3 text-base font-bold text-white">Связанные корабли</h2>
               <div className="grid gap-3 sm:grid-cols-2">
                 {mech.relatedShips
@@ -118,7 +118,7 @@ export default async function MechanicDetailPage({
                     <Link
                       key={ship.slug}
                       href={`/ships/${ship.slug}/`}
-                      className="flex items-center gap-3 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
+                      className="flex min-w-0 items-center gap-3 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
                     >
                       <div className="w-20 shrink-0">
                         <ShipVisual imageUrl={ship.imageUrl} alt={ship.nameRu} shipClass={ship.shipClass} size="card" />

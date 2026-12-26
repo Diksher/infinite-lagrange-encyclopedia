@@ -1,13 +1,4 @@
-import {
-  FACTIONS,
-  FLEET_BUILDS,
-  GLOSSARY,
-  GUIDES,
-  MECHANICS,
-  MODULES,
-  PATCH_UPDATES,
-  SHIPS,
-} from '@/data';
+import { BASE_PATH } from '@/lib/site';
 
 export interface SearchDoc {
   id: string;
@@ -49,90 +40,20 @@ const SYNONYMS: Record<string, string[]> = {
 };
 
 let cachedDocs: SearchDoc[] | null = null;
+let inflight: Promise<SearchDoc[]> | null = null;
 
-export function getSearchDocs(): SearchDoc[] {
+export async function loadSearchDocs(): Promise<SearchDoc[]> {
   if (cachedDocs) return cachedDocs;
-  const docs: SearchDoc[] = [
-    ...SHIPS.map((s) => ({
-      id: `ship-${s.id}`,
-      type: 'ship' as const,
-      typeLabel: 'Корабль',
-      title: s.nameRu,
-      subtitle: `${s.nameEn} · ${s.cp !== null ? `${s.cp} ОК` : 'ОК ?'} · ${s.role}`,
-      href: `/ships/${s.slug}/`,
-      badge: s.f2pRating,
-      tokens: `${s.code} ${s.nameRu} ${s.nameEn} ${s.variantRu} ${s.variantEn} ${s.hullKey ?? ''} ${s.variantCode ? `тип ${s.variantCode} type ${s.variantCode}` : ''} ${s.factionId} ${s.aliases.join(' ')} ${s.role} ${s.shipClass}`.toLowerCase(),
-    })),
-    ...MODULES.map((m) => ({
-      id: `mod-${m.id}`,
-      type: 'module' as const,
-      typeLabel: 'Модуль',
-      title: m.nameRu,
-      subtitle: m.effectSummary,
-      href: `/modules/#${m.slug}`,
-      tokens: `${m.nameRu} ${m.nameEn} ${m.effectSummary} ${m.details} ${m.category}`.toLowerCase(),
-    })),
-    ...MECHANICS.map((m) => ({
-      id: `mech-${m.id}`,
-      type: 'mechanic' as const,
-      typeLabel: 'Механика',
-      title: m.title,
-      subtitle: m.summary,
-      href: `/mechanics/${m.slug}/`,
-      tokens: `${m.title} ${m.summary} ${m.group} ${m.sections.map((s) => `${s.heading} ${(s.bullets ?? []).join(' ')}`).join(' ')}`.toLowerCase(),
-    })),
-    ...GUIDES.map((g) => ({
-      id: `guide-${g.id}`,
-      type: 'guide' as const,
-      typeLabel: 'Гайд',
-      title: g.title,
-      subtitle: g.summary,
-      href: `/guides/${g.slug}/`,
-      badge: g.code,
-      tokens: `${g.code} ${g.title} ${g.summary} ${g.tags.join(' ')}`.toLowerCase(),
-    })),
-    ...FLEET_BUILDS.map((b) => ({
-      id: `build-${b.id}`,
-      type: 'build' as const,
-      typeLabel: 'Сборка флота',
-      title: b.title,
-      subtitle: b.summary,
-      href: `/fleet/#${b.slug}`,
-      badge: `${b.cpCap} ОК`,
-      tokens: `${b.title} ${b.summary} ${b.tactic} ${b.category}`.toLowerCase(),
-    })),
-    ...FACTIONS.map((f) => ({
-      id: `fac-${f.id}`,
-      type: 'faction' as const,
-      typeLabel: 'Фракция',
-      title: f.nameRu,
-      subtitle: f.focus,
-      href: `/factions/#${f.slug}`,
-      tokens: `${f.nameRu} ${f.nameEn} ${f.focus} ${f.description}`.toLowerCase(),
-    })),
-    ...PATCH_UPDATES.map((u) => ({
-      id: `upd-${u.id}`,
-      type: 'update' as const,
-      typeLabel: 'Патч',
-      title: u.title,
-      subtitle: `${u.date} · ${u.summary}`,
-      href: `/updates/#${u.slug}`,
-      badge: u.date.slice(0, 7),
-      tokens: `${u.title} ${u.summary} ${u.date} ${u.changes.join(' ')} ${(u.balanceChanges ?? []).join(' ')} ${(u.newMechanics ?? []).join(' ')}`.toLowerCase(),
-    })),
-    ...GLOSSARY.map((t) => ({
-      id: `glo-${t.id}`,
-      type: 'glossary' as const,
-      typeLabel: 'Термин',
-      title: t.term,
-      subtitle: t.shortDef,
-      href: `/glossary/#${t.id}`,
-      badge: t.code,
-      tokens: `${t.code} ${t.term} ${t.termEn} ${t.shortDef} ${t.aliases.join(' ')}`.toLowerCase(),
-    })),
-  ];
-  cachedDocs = docs;
-  return docs;
+  if (!inflight) {
+    inflight = fetch(`${BASE_PATH}/search-index.json`)
+      .then((res) => (res.ok ? (res.json() as Promise<SearchDoc[]>) : []))
+      .then((data) => {
+        cachedDocs = Array.isArray(data) ? data : [];
+        return cachedDocs;
+      })
+      .catch(() => []);
+  }
+  return inflight;
 }
 
 function levenshtein(a: string, b: string): number {
@@ -151,10 +72,9 @@ function levenshtein(a: string, b: string): number {
   return dp[b.length];
 }
 
-export function searchPortal(rawQuery: string, limit = 24): SearchDoc[] {
+export function filterSearchDocs(docs: SearchDoc[], rawQuery: string, limit = 24): SearchDoc[] {
   const q = rawQuery.trim().toLowerCase();
-  if (!q) return [];
-  const docs = getSearchDocs();
+  if (!q || docs.length === 0) return [];
   const expanded = [q, ...(SYNONYMS[q] ?? [])];
 
   const scored: { doc: SearchDoc; score: number }[] = [];
@@ -167,7 +87,6 @@ export function searchPortal(rawQuery: string, limit = 24): SearchDoc[] {
       else if (titleLow.includes(term)) score = Math.max(score, 75);
       else if (doc.tokens.includes(term)) score = Math.max(score, 50);
     }
-    // Lightweight typo tolerance for queries >= 4 chars
     if (score === 0 && q.length >= 4) {
       const words = doc.tokens.split(/[\s\-·,./()]+/).filter((w) => w.length >= 3);
       for (const w of words) {
@@ -183,7 +102,6 @@ export function searchPortal(rawQuery: string, limit = 24): SearchDoc[] {
       }
     }
     if (score > 0) {
-      // Slight boost for exact ships & guides
       if (doc.type === 'ship') score += 4;
       if (doc.type === 'mechanic' || doc.type === 'guide') score += 2;
       scored.push({ doc, score });

@@ -72,7 +72,7 @@ export function CountersClient({ ships }: { ships: ShipRecord[] }) {
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {picks.map((s) => (
-          <Link key={s.slug} href={`/ships/${s.slug}/`} className="portal-card group rounded-xl p-4">
+          <Link key={s.slug} href={`/ships/${s.slug}/`} className="portal-card group min-w-0 rounded-xl p-4">
             <ShipVisual imageUrl={s.imageUrl} alt={s.nameRu} shipClass={s.shipClass} size="card" />
             <div className="mt-2.5 flex items-start justify-between gap-2">
               <div className="min-w-0">

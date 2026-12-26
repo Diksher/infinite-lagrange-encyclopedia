@@ -1,39 +1,28 @@
-# LAGRANGE BASE — База знаний по Infinite Lagrange
+# LAGRANGE BASE — Энциклопедия и конструктор флота Infinite Lagrange
 
-Интерактивный каркас двуязычного (**RU / EN**) сайта-справочника для новичков по игре **Infinite Lagrange**.
+Русскоязычный портал-энциклопедия по **Infinite Lagrange (Star Hunter)** на **Next.js 15 App Router + TypeScript + Tailwind CSS** (131 статическая SSG-страница).
 
-## Что уже внутри
-- **Главная** — дорожная карта новичка, сводка модулей и быстрый вход в разделы.
-- **Гайды** — статьи с оглавлением, таблицами, врезками (советы/ошибки), кликабельными подсказками из словаря (`[[term-id]]`) и шаблоном новой статьи.
-- **Корабли** — каталог стартовых кораблей с фильтрами по классу, ряду и доступности + приоритеты прокачки тех-очков.
-- **Сборщик флота** — калькулятор очков командования (ОК / CP), распределение по рядам, суммарный HP и трюм (сохраняется в браузере).
-- **Чек-лист новичка** — 3 этапа первых шагов с автосохранением прогресса в `localStorage`.
-- **Глоссарий** — словарь терминов и игрового сленга с поиском и категориями.
-- **Глобальный поиск (`Ctrl+K` / `⌘K`)** — мгновенный поиск сразу по всем разделам.
-- **Переключатель языка `RU / EN`**.
+## Основные разделы и инструменты
+- **База кораблей (`/ships/`)** — 74 уникальных корабля и модификации со статусами достоверности (`official`, `community_tested`, `needs_verification`, `outdated`), историей изменений (`Taurus CP: 8 → 11` после `2024-06-25`), честными `Н/Д` для отсутствующих данных (`FSV830`, `Ediacaran`, `Warspite`) и 10 страницами классов.
+- **Инструменты:** Конструктор флота (`/tools/builder/`), Сравнение кораблей (`/tools/compare/`), Калькулятор брони и TP (`/tools/tp-calc/`), Поиск контрмер (`/tools/counters/`).
+- **Энциклопедия:** Модули и Core Parts (`/modules/`), Чертежи и Apex (`/blueprints/`), Готовые сборки (`/fleet/`), Механики (`/mechanics/`), Гайды (`/guides/`), Фракции (`/factions/`), Обновления 2023–2026 (`/updates/`), Чек-лист (`/checklist/`), Глоссарий (`/glossary/`), Глобальный поиск (`Ctrl+K` / `/search/`).
+- **Панель аудита данных (`/admin/`, `noindex, nofollow`)** — очередь проверок, экспорт CSV/JSON и валидация черновиков JSON.
+- **SEO:** уникальные `title`, `description`, `canonical`, Open Graph, `BreadcrumbList` / `TechArticle` JSON-LD, `/sitemap.xml`, `/robots.txt`, хуки под GSC, Яндекс Вебмастер, GA4 и Яндекс Метрику.
 
-## Где лежит контент
-Все данные вынесены отдельно от интерфейса в папку `src/data/`:
-- `src/data/guides.ts` — тексты гайдов
-- `src/data/ships.ts` — карточки кораблей
-- `src/data/glossary.ts` — термины словаря
-- `src/data/checklist.ts` — пункты чек-листа
-- `src/data/i18n.ts` — переводы интерфейса
-
-## Локальный запуск
+## Локальные команды
 ```bash
 npm install
-npm run dev
+npm run validate    # проверка целостности базы данных
+npm run typecheck   # TypeScript (tsc --noEmit)
+npm run dev         # локальный сервер на 0.0.0.0:3000
+npm run build       # продакшн-сборка Next.js
 ```
 
-## Публикация в GitHub и GitHub Pages
-Репозиторий уже привязан к `https://github.com/Diksher/Infinity-Lagrange-star-hanter.git`.
+## Публикация на GitHub Pages
+Workflow `.github/workflows/deploy.yml` уже настроен на статический экспорт Next.js 15 (`output: 'export'`, `out/` + `.nojekyll`, `basePath: /infinite-lagrange-encyclopedia`).
 
-```bash
-git push -u origin main
-```
+1. Откройте **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+2. После слияния ветки **`feat/portal-v1`** в **`main`** сайт автоматически соберётся и будет доступен по адресу:  
+   `https://diksher.github.io/infinite-lagrange-encyclopedia/`
 
-После пуша в настройках репозитория на GitHub откройте:
-**Settings → Pages → Build and deployment → Source: GitHub Actions**.
-
-Workflow `.github/workflows/deploy.yml` автоматически соберёт и опубликует сайт.
+> Для кастомного домена или деплоя на Vercel / Cloudflare Pages оставьте `NEXT_PUBLIC_BASE_PATH` пустым и задайте `NEXT_PUBLIC_SITE_URL` равным вашему домену.

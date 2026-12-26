@@ -1,0 +1,152 @@
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
+import Link from 'next/link';
+import { X } from 'lucide-react';
+import type { ShipRecord } from '@/lib/schema';
+import { CLASS_META } from '@/lib/site';
+import { StatusBadge } from './StatusBadge';
+
+export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
+  const searchParams = useSearchParams();
+  const [selected, setSelected] = useState<string[]>(['taurus-pulse', 'ruby-ion', 'mare-imbrium-pulse']);
+
+  const map = useMemo(() => new Map(ships.map((s) => [s.slug, s])), [ships]);
+
+  useEffect(() => {
+    const param = searchParams.get('ships');
+    if (param) {
+      const ids = param
+        .split(',')
+        .map((x) => x.trim())
+        .filter((x) => map.has(x))
+        .slice(0, 4);
+      if (ids.length > 0) setSelected(ids);
+    }
+  }, [searchParams, map]);
+
+  const items = selected.map((s) => map.get(s)).filter(Boolean) as ShipRecord[];
+
+  const addSlot = (slug: string) => {
+    if (!slug || selected.includes(slug) || selected.length >= 4) return;
+    setSelected([...selected, slug]);
+  };
+
+  const rows: Array<{
+    label: string;
+    getVal: (s: ShipRecord) => string | number | null;
+    higherBetter?: boolean;
+  }> = [
+    { label: 'Класс', getVal: (s) => CLASS_META[s.shipClass]?.labelRu ?? s.shipClass },
+    { label: 'Фракция', getVal: (s) => s.factionId },
+    { label: 'F2P рейтинг', getVal: (s) => s.f2pRating },
+    { label: 'CP (актуальный)', getVal: (s) => s.cp, higherBetter: false },
+    { label: 'Прочность (HP)', getVal: (s) => s.hp, higherBetter: true },
+    { label: 'Броня (физ.)', getVal: (s) => s.armor, higherBetter: true },
+    { label: 'Энергощит (%)', getVal: (s) => s.energyShield, higherBetter: true },
+    { label: 'HP на 1 CP', getVal: (s) => (s.hp && s.cp ? Math.round(s.hp / s.cp) : null), higherBetter: true },
+    { label: 'Скорость круиза', getVal: (s) => s.cruise ?? null, higherBetter: true },
+    { label: 'Скорость варпа', getVal: (s) => s.warp ?? null, higherBetter: true },
+    { label: 'Анти-корабль (огн. мощь)', getVal: (s) => s.antiShip ?? null, higherBetter: true },
+    { label: 'ПВО (Anti-Air)', getVal: (s) => s.antiAir ?? null, higherBetter: true },
+    { label: 'Осада (Siege)', getVal: (s) => s.siege ?? null, higherBetter: true },
+  ];
+
+  return (
+    <div className="space-y-5">
+      <div className="portal-card flex flex-wrap items-center gap-3 rounded-xl p-4">
+        <span className="text-xs font-medium text-slate-300">Добавить корабль (до 4):</span>
+        <select
+          disabled={selected.length >= 4}
+          defaultValue=""
+          onChange={(e) => {
+            addSlot(e.target.value);
+            e.target.value = '';
+          }}
+          className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 disabled:opacity-50"
+        >
+          <option value="" disabled>
+            Выберите корабль...
+          </option>
+          {ships
+            .filter((s) => !selected.includes(s.slug))
+            .map((s) => (
+              <option key={s.slug} value={s.slug}>
+                {s.nameRu} ({s.cp ?? 'Н/Д'} CP)
+              </option>
+            ))}
+        </select>
+        <div className="flex flex-wrap gap-2">
+          {items.map((s) => (
+            <span
+              key={s.slug}
+              className="inline-flex items-center gap-1.5 rounded-md border border-sky-400/35 bg-sky-500/10 px-2.5 py-1 text-xs text-sky-200"
+            >
+              {s.nameRu}
+              <button
+                onClick={() => setSelected(selected.filter((id) => id !== s.slug))}
+                className="text-slate-400 hover:text-white"
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
+            </span>
+          ))}
+        </div>
+      </div>
+
+      <div className="portal-card overflow-x-auto rounded-xl">
+        <table className="w-full min-w-[640px] border-collapse text-left text-xs">
+          <thead>
+            <tr className="border-b border-slate-800 bg-slate-950/70">
+              <th className="w-48 p-3.5 font-mono text-[11px] uppercase text-slate-400">Параметр</th>
+              {items.map((s) => (
+                <th key={s.slug} className="p-3.5">
+                  <Link href={`/ships/${s.slug}/`} className="block text-sm font-bold text-white hover:text-sky-300">
+                    {s.nameRu}
+                  </Link>
+                  <div className="mt-1 font-mono text-[10px] font-normal text-slate-400">{s.nameEn}</div>
+                  <div className="mt-1.5">
+                    <StatusBadge status={s.meta.status} compact />
+                  </div>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => {
+              const numericVals = items
+                .map((s) => r.getVal(s))
+                .filter((v): v is number => typeof v === 'number');
+              const best =
+                numericVals.length >= 2 && r.higherBetter !== undefined
+                  ? r.higherBetter
+                    ? Math.max(...numericVals)
+                    : Math.min(...numericVals)
+                  : null;
+              return (
+                <tr key={r.label} className="border-b border-slate-800/60 hover:bg-slate-900/50">
+                  <td className="p-3.5 font-medium text-slate-300">{r.label}</td>
+                  {items.map((s) => {
+                    const v = r.getVal(s);
+                    const isBest = best !== null && typeof v === 'number' && v === best;
+                    return (
+                      <td
+                        key={s.slug}
+                        className={`p-3.5 font-mono tabular-nums ${
+                          isBest ? 'font-bold text-emerald-300' : 'text-slate-200'
+                        }`}
+                      >
+                        {v === null ? <span className="text-slate-500">Н/Д</span> : typeof v === 'number' ? v.toLocaleString('ru-RU') : v}
+                      </td>
+                    );
+                  })}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}

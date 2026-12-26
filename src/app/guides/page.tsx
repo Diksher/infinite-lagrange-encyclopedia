@@ -1,0 +1,51 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { GUIDES } from '@/data';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { StatusBadge } from '@/components/StatusBadge';
+
+export const metadata: Metadata = {
+  title: 'Гайды Infinite Lagrange — от новичка до PvP и осад',
+  description:
+    'Структурированные русскоязычные гайды по Infinite Lagrange: старт, экономика, F2P, дипломатия, Angulum, строительство флота и боевые механики.',
+  alternates: { canonical: '/guides/' },
+};
+
+export default function GuidesPage() {
+  return (
+    <div className="space-y-6">
+      <Breadcrumbs items={[{ label: 'Главная', href: '/' }, { label: 'Гайды' }]} />
+      <div>
+        <h1 className="text-2xl font-bold text-white sm:text-3xl">Гайды и руководства</h1>
+        <p className="mt-2 max-w-3xl text-sm text-slate-400">
+          {GUIDES.length} гайдов с пометками уровня сложности и статусом актуальности после последних патчей.
+        </p>
+      </div>
+
+      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {GUIDES.map((g) => (
+          <Link
+            key={g.slug}
+            href={`/guides/${g.slug}/`}
+            className="portal-card flex flex-col justify-between rounded-xl p-5"
+          >
+            <div>
+              <div className="mb-2 flex items-center justify-between gap-2">
+                <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[10px] uppercase text-sky-300">
+                  {g.category}
+                </span>
+                <StatusBadge status={g.meta.status} compact />
+              </div>
+              <h2 className="text-base font-bold text-white">{g.title}</h2>
+              <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-slate-400">{g.summary}</p>
+            </div>
+            <div className="mt-4 flex items-center justify-between font-mono text-[11px] text-slate-500">
+              <span>{g.readMinutes} мин</span>
+              <span>{g.meta.lastVerifiedAt}</span>
+            </div>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}

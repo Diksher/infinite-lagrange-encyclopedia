@@ -1,0 +1,35 @@
+import { Suspense } from 'react';
+import type { Metadata } from 'next';
+import { FLEET_BUILDS, SHIPS } from '@/data';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { FleetBuilderClient } from '@/components/FleetBuilderClient';
+
+export const metadata: Metadata = {
+  title: 'Конструктор флота Infinite Lagrange (CP, ряды, анализ эффективности)',
+  description:
+    'Русскоязычный онлайн-конструктор флота Infinite Lagrange: расчёт CP с учётом ребаланса 25.06.2024, оценка ПВО/урона/живучести, готовые шаблоны и объяснение сильных и слабых сторон.',
+  alternates: { canonical: '/tools/builder/' },
+};
+
+export default function FleetBuilderPage() {
+  return (
+    <div className="space-y-6">
+      <Breadcrumbs
+        items={[
+          { label: 'Главная', href: '/' },
+          { label: 'Конструктор флота' },
+        ]}
+      />
+      <div>
+        <h1 className="text-2xl font-bold text-white sm:text-3xl">Конструктор флота</h1>
+        <p className="mt-2 max-w-3xl text-sm text-slate-400">
+          Соберите состав под лимит 300/400 CP, проверьте распределение по рядам, ПВО и выживаемость.
+          Калькулятор честно предупреждает о кораблях без официальных CP и с открытыми расхождениями источников.
+        </p>
+      </div>
+      <Suspense fallback={<div className="portal-card rounded-xl p-8 text-sm text-slate-400">Загрузка конструктора...</div>}>
+        <FleetBuilderClient ships={SHIPS} presets={FLEET_BUILDS} />
+      </Suspense>
+    </div>
+  );
+}

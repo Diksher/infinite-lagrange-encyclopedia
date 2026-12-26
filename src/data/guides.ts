@@ -772,6 +772,111 @@ export const GUIDES: GuideArticle[] = [
     ],
   },
   {
+    id: 'auxiliary-ships',
+    code: 'G-09',
+    category: 'combat',
+    level: 'advanced',
+    status: 'verified',
+    readMinutes: 3,
+    updated: '2026-12',
+    title: {
+      ru: 'Вспомогательные корабли: FSV830 и Ediacaran',
+      en: 'Auxiliary Ships: FSV830 & Ediacaran',
+    },
+    summary: {
+      ru: 'Как работают мобильные ремонтные базы, лимит 1 корабля на флот, стыковка с подфлотами и почему их нет в первом сезоне.',
+      en: 'How mobile repair/production bases work, the 1-per-fleet limit, sub-fleet docking, and Phase II+ availability.',
+    },
+    tags: ['auxiliary', 'fsv830', 'ediacaran', 'repair'],
+    sources: [
+      {
+        label: 'Auxiliary Ship — Infinite Lagrange Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Auxiliary_Ship',
+      },
+      {
+        label: 'FSV830 — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/FSV830_-_Fast_Combat_Support_Ship',
+      },
+      {
+        label: 'Ediacaran — Wiki',
+        url: 'https://infinite-lagrange.fandom.com/wiki/Ediacaran_-_Heavy_Firepower_Auxiliary_Ship',
+      },
+    ],
+    sections: [
+      {
+        id: 'aux-overview',
+        heading: {
+          ru: 'Зачем нужны вспомогательные корабли',
+          en: 'Why Auxiliary Ships Matter',
+        },
+        blocks: [
+          {
+            type: 'callout',
+            variant: 'warning',
+            title: { ru: 'Только со стандартных серверов (Phase II+)', en: 'Standard Star Systems (Phase II+) Only' },
+            text: {
+              ru: 'Все чертежи [[aux-ship|вспомогательных кораблей]] относятся к ограниченным чертежам Phase II+. В стартовом сервере Dawn (Phase I) док вспомогательных кораблей строить не нужно — использовать его там нечем.',
+              en: 'All [[aux-ship|Auxiliary Ship]] blueprints are Phase II+ limited. Do not waste resources on the Auxiliary Ship Dockyard during your Beginner System (Phase I).',
+            },
+          },
+          {
+            type: 'list',
+            items: [
+              {
+                ru: 'Строго **не более 1 вспомогательного корабля** в одном флоте. Внутри состава строятся «автономные» (self-held) корабли, не занимающие лимит портов базы.',
+                en: 'Maximum **1 auxiliary ship per fleet**. Self-held ships built inside do not consume base port capacity.',
+              },
+              {
+                ru: 'При максимальных улучшениях скорость ремонта составляет **90% скорости базы у FSV830** и **110% у Ediacaran** (оплата ремонта союзников идёт в uEcoins).',
+                en: 'At max enhancements, repair speed reaches **90% of base speed on FSV830** and **110% on Ediacaran** (paid in uEcoins).',
+              },
+              {
+                ru: 'Начиная с обновления от мая 2024 года, вспомогательные корабли можно стыковать к зданиям **подфлотов (sub-fleets)**, резко ускоряя восстановление кораблей вне основной базы.',
+                en: 'Since the May 2024 feature update, auxiliary ships can dock with **sub-fleet buildings** to accelerate remote fleet repairs.',
+              },
+              {
+                ru: 'Если ваш альянс контролирует высокоуровневый город (6+) с центром исследований вспомогательных кораблей, к нему можно пристыковаться и получить временный чертёж **FSV830 TE**.',
+                en: 'Docking at an Auxiliary Ship Tech Research Center (Lv.6+ city) grants temporary access to the **FSV830 TE** blueprint.',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'aux-compare',
+        heading: {
+          ru: 'FSV830 vs Ediacaran — короткое сравнение',
+          en: 'FSV830 vs Ediacaran',
+        },
+        blocks: [
+          {
+            type: 'table',
+            headers: [
+              { ru: 'Модель', en: 'Model' },
+              { ru: 'Главная роль', en: 'Primary Role' },
+              { ru: 'Производство в поле', en: 'Field Production' },
+              { ru: 'Ремонт (макс.)', en: 'Max Repair Rate' },
+            ],
+            rows: [
+              [
+                { ru: 'FSV830', en: 'FSV830' },
+                { ru: 'Быстрая тактическая поддержка (Generic)', en: 'Fast Tactical Support (Generic)' },
+                { ru: 'Фрегаты / корветы / истребители', en: 'Frigates / Corvettes / Fighters' },
+                { ru: '90% от базы', en: '90% of Base' },
+              ],
+              [
+                { ru: 'Ediacaran', en: 'Ediacaran' },
+                { ru: 'Тяжёлая огневая мощь + БПЛА (NOMA)', en: 'Heavy Firepower + UAVs (NOMA)' },
+                { ru: 'Фрегаты / корветы / эсминцы', en: 'Frigates / Corvettes / Destroyers' },
+                { ru: '110% от базы', en: '110% of Base' },
+              ],
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
     id: 'author-template',
     code: 'TPL-01',
     category: 'template',

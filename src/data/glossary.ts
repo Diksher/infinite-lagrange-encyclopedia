@@ -347,6 +347,21 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     aliases: ['union', 'org', 'союз', 'клан', 'гильдия', 'сообщество', 'community'],
   },
   {
+    id: 'aux-ship',
+    code: 'AUX',
+    category: 'ships',
+    term: { ru: 'Вспомогательные корабли (FSV830 / Ediacaran)', en: 'Auxiliary Ships (FSV830 / Ediacaran)' },
+    shortDef: {
+      ru: 'Мобильные базы ремонта и производства прямо в космосе (только Phase II+).',
+      en: 'Mobile repair and ship-production hubs in space (Phase II+ limited blueprints).',
+    },
+    fullDef: {
+      ru: 'Строятся в доке вспомогательных кораблей и Super Capital Shipyard (максимум 1 на флот). При стыковке на ресурсной точке или постройке подфлота способны чинить союзников за uEcoins (до 90% скорости базы у FSV830 и 110% у Ediacaran) и строить корабли в поле.',
+      en: 'Built in the Auxiliary Ship Dockyard + Super Capital Shipyard (max 1 per fleet). They repair fleets for uEcoins (up to 90% base speed on FSV830, 110% on Ediacaran) and manufacture ships remotely.',
+    },
+    aliases: ['aux', 'fsv830', 'ediacaran', 'эдиакар', 'вспомогательные'],
+  },
+  {
     id: 'bc',
     code: 'BC',
     category: 'ships',

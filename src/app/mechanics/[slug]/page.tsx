@@ -1,8 +1,12 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { MECHANICS, getMechanicBySlug } from '@/data';
+import { ArrowRight, BookOpen } from 'lucide-react';
+import { MECHANICS, getGuideBySlug, getMechanicBySlug, getShipBySlug } from '@/data';
+import { SITE_URL } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EntityMetaPanel, StatusBadge } from '@/components/StatusBadge';
+import { ShipVisual } from '@/components/ShipVisual';
 
 export function generateStaticParams() {
   return MECHANICS.map((m) => ({ slug: m.slug }));
@@ -32,8 +36,22 @@ export default async function MechanicDetailPage({
   const mech = getMechanicBySlug(slug);
   if (!mech) notFound();
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: mech.title,
+    description: mech.summary,
+    dateModified: mech.meta.lastVerifiedAt,
+    inLanguage: 'ru',
+    url: `${SITE_URL}/mechanics/${mech.slug}/`,
+  };
+
   return (
     <article className="space-y-6">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Breadcrumbs
         items={[
           { label: 'Главная', href: '/' },
@@ -86,6 +104,63 @@ export default async function MechanicDetailPage({
           ))}
         </div>
       </div>
+
+      {(mech.relatedShips.length > 0 || mech.relatedGuides.length > 0) && (
+        <section className="grid gap-6 lg:grid-cols-3">
+          {mech.relatedShips.length > 0 && (
+            <div className="portal-card rounded-xl p-5 lg:col-span-2">
+              <h2 className="mb-3 text-base font-bold text-white">Связанные корабли</h2>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {mech.relatedShips
+                  .map((s) => getShipBySlug(s))
+                  .filter((s): s is NonNullable<typeof s> => Boolean(s))
+                  .map((ship) => (
+                    <Link
+                      key={ship.slug}
+                      href={`/ships/${ship.slug}/`}
+                      className="flex items-center gap-3 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
+                    >
+                      <div className="w-20 shrink-0">
+                        <ShipVisual imageUrl={ship.imageUrl} alt={ship.nameRu} shipClass={ship.shipClass} size="card" />
+                      </div>
+                      <div className="min-w-0">
+                        <div className="truncate text-xs font-semibold text-white">{ship.nameRu}</div>
+                        <div className="truncate font-mono text-[10px] text-slate-400">
+                          {ship.cp !== null ? `${ship.cp} CP` : 'CP: Н/Д'} · {ship.role}
+                        </div>
+                      </div>
+                    </Link>
+                  ))}
+              </div>
+            </div>
+          )}
+
+          {mech.relatedGuides.length > 0 && (
+            <div className="portal-card rounded-xl p-5">
+              <h2 className="mb-3 flex items-center gap-2 text-base font-bold text-white">
+                <BookOpen className="h-4 w-4 text-sky-400" />
+                Связанные гайды
+              </h2>
+              <ul className="space-y-2 text-xs">
+                {mech.relatedGuides
+                  .map((g) => getGuideBySlug(g))
+                  .filter((g): g is NonNullable<typeof g> => Boolean(g))
+                  .map((guide) => (
+                    <li key={guide.slug}>
+                      <Link
+                        href={`/guides/${guide.slug}/`}
+                        className="flex items-center justify-between gap-2 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
+                      >
+                        <span>{guide.title}</span>
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-sky-400" />
+                      </Link>
+                    </li>
+                  ))}
+              </ul>
+            </div>
+          )}
+        </section>
+      )}
 
       <EntityMetaPanel meta={mech.meta} />
     </article>

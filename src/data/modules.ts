@@ -96,7 +96,7 @@ export const MODULES: ModuleRecord[] = [
     nameRu: 'Solar Whale — Модуль B2 (Корветы +3)',
     nameEn: 'Solar Whale Module B2 Loading Platform',
     category: 'aircraft',
-    compatibleShips: ['solar-whale-carrier'],
+    compatibleShips: ['solar-whale'],
     tpCost: 10,
     effectSummary: 'Вместе с M1 (6 корв.) позволяет достичь до 16 ед. авиации с полным набором модулей.',
     details: 'Делает Solar Whale абсолютным лидером по ангарной вместимости среди всех авианосцев.',

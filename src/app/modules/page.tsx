@@ -36,7 +36,7 @@ export default function ModulesPage() {
               </h2>
               <div className="grid gap-4 md:grid-cols-2">
                 {items.map((m) => (
-                  <article key={m.slug} className="portal-card flex flex-col justify-between rounded-xl p-5">
+                  <article key={m.slug} id={m.slug} className="portal-card flex flex-col justify-between rounded-xl p-5">
                     <div className="space-y-2">
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <span className="font-mono text-[11px] text-slate-400">{m.roleHint}</span>
@@ -51,14 +51,21 @@ export default function ModulesPage() {
                       <div className="mt-4 flex flex-wrap gap-1.5 border-t border-slate-800/70 pt-3">
                         {m.compatibleShips.map((slug) => {
                           const ship = getShipBySlug(slug);
-                          return (
+                          return ship ? (
                             <Link
                               key={slug}
                               href={`/ships/${slug}/`}
                               className="rounded border border-slate-700 bg-slate-950 px-2 py-0.5 text-[11px] text-sky-300 hover:border-sky-400/50"
                             >
-                              {ship?.nameRu ?? slug}
+                              {ship.nameRu}
                             </Link>
+                          ) : (
+                            <span
+                              key={slug}
+                              className="rounded border border-slate-800 bg-slate-950/50 px-2 py-0.5 text-[11px] text-slate-500"
+                            >
+                              {slug}
+                            </span>
                           );
                         })}
                       </div>

@@ -25,7 +25,7 @@ export default function UpdatesPage() {
 
       <div className="space-y-4">
         {PATCH_UPDATES.map((u) => (
-          <article key={u.id} className="portal-card rounded-xl p-6">
+          <article key={u.id} id={u.slug} className="portal-card rounded-xl p-6">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded bg-sky-500/15 px-2.5 py-0.5 font-mono text-xs font-bold text-sky-300">
@@ -63,6 +63,18 @@ export default function UpdatesPage() {
 
             <h2 className="mt-3 text-lg font-bold text-white">{u.title}</h2>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-300">{u.summary}</p>
+            {u.balanceChanges && u.balanceChanges.length > 0 && (
+              <div className="mt-3 rounded-lg border border-amber-400/30 bg-amber-500/10 p-3">
+                <div className="mb-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-amber-300">
+                  Изменения баланса
+                </div>
+                <ul className="list-disc space-y-1 pl-5 text-xs text-amber-100">
+                  {u.balanceChanges.map((bc, i) => (
+                    <li key={i}>{bc}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
             {u.changes.length > 0 && (
               <ul className="mt-3 list-disc space-y-1 pl-5 text-xs text-slate-400">
                 {u.changes.map((c, i) => (
@@ -76,26 +88,40 @@ export default function UpdatesPage() {
                 <span className="mr-1 font-mono text-slate-500">Связанные страницы:</span>
                 {u.affectedShipSlugs.map((slug) => {
                   const ship = getShipBySlug(slug);
-                  return (
+                  return ship ? (
                     <Link
                       key={slug}
                       href={`/ships/${slug}/`}
                       className="rounded border border-slate-700 bg-slate-950 px-2 py-0.5 text-sky-300 hover:border-sky-400/50"
                     >
-                      {ship?.nameRu ?? slug}
+                      {ship.nameRu}
                     </Link>
+                  ) : (
+                    <span
+                      key={slug}
+                      className="rounded border border-slate-800 bg-slate-950/50 px-2 py-0.5 text-slate-500"
+                    >
+                      {slug}
+                    </span>
                   );
                 })}
                 {u.affectedMechanicSlugs.map((slug) => {
                   const mech = getMechanicBySlug(slug);
-                  return (
+                  return mech ? (
                     <Link
                       key={slug}
                       href={`/mechanics/${slug}/`}
                       className="rounded border border-indigo-500/35 bg-indigo-500/10 px-2 py-0.5 text-indigo-200 hover:border-indigo-400/60"
                     >
-                      {mech?.title ?? slug}
+                      {mech.title}
                     </Link>
+                  ) : (
+                    <span
+                      key={slug}
+                      className="rounded border border-slate-800 bg-slate-950/50 px-2 py-0.5 text-slate-500"
+                    >
+                      {slug}
+                    </span>
                   );
                 })}
               </div>

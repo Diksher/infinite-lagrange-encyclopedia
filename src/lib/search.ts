@@ -36,6 +36,16 @@ const SYNONYMS: Record<string, string[]> = {
   шахтер: ['utility', 'x8', 'x10', 'x20', 'добыча'],
   шахтёр: ['utility', 'x8', 'x10', 'x20', 'добыча'],
   ангулум: ['angulum', 'warspite', 'lglr'],
+  флагман: ['flagship', 'strategic strike', 'focus fire', 'fsv830'],
+  flagship: ['флагман', 'strategic strike', 'focus fire', 'combat insertion'],
+  суббаза: ['sub-base', 'sub-bases', 'суб-база', 'fsv830', 'ediacaran'],
+  'суб-база': ['sub-base', 'sub-bases', 'суббаза', 'expand into outpost'],
+  апекс: ['apex', 'path to apex', 'beyond apex'],
+  apex: ['апекс', 'path to apex', 'beyond apex'],
+  осада: ['siege', 'осад', 'warspite', 'io-siege', 'spear'],
+  ремонт: ['support', 'repair', 'ediacaran', 'fsv830', 'guardian', 'noma'],
+  уклонение: ['evasion', 'emergency evasion', 'крейсер'],
+  модули: ['module', 'core parts', 'c2', 'b2'],
 };
 
 let cachedDocs: SearchDoc[] | null = null;
@@ -51,7 +61,7 @@ export function getSearchDocs(): SearchDoc[] {
       subtitle: `${s.nameEn} · ${s.cp !== null ? `${s.cp} ОК` : 'ОК ?'} · ${s.role}`,
       href: `/ships/${s.slug}/`,
       badge: s.f2pRating,
-      tokens: `${s.code} ${s.nameRu} ${s.nameEn} ${s.variantRu} ${s.variantEn} ${s.aliases.join(' ')} ${s.role} ${s.shipClass}`.toLowerCase(),
+      tokens: `${s.code} ${s.nameRu} ${s.nameEn} ${s.variantRu} ${s.variantEn} ${s.hullKey ?? ''} ${s.variantCode ? `тип ${s.variantCode} type ${s.variantCode}` : ''} ${s.factionId} ${s.aliases.join(' ')} ${s.role} ${s.shipClass}`.toLowerCase(),
     })),
     ...MODULES.map((m) => ({
       id: `mod-${m.id}`,
@@ -69,7 +79,7 @@ export function getSearchDocs(): SearchDoc[] {
       title: m.title,
       subtitle: m.summary,
       href: `/mechanics/${m.slug}/`,
-      tokens: `${m.title} ${m.summary} ${m.group}`.toLowerCase(),
+      tokens: `${m.title} ${m.summary} ${m.group} ${m.sections.map((s) => `${s.heading} ${(s.bullets ?? []).join(' ')}`).join(' ')}`.toLowerCase(),
     })),
     ...GUIDES.map((g) => ({
       id: `guide-${g.id}`,
@@ -108,7 +118,7 @@ export function getSearchDocs(): SearchDoc[] {
       subtitle: `${u.date} · ${u.summary}`,
       href: `/updates/#${u.slug}`,
       badge: u.date.slice(0, 7),
-      tokens: `${u.title} ${u.summary} ${u.date} ${u.changes.join(' ')}`.toLowerCase(),
+      tokens: `${u.title} ${u.summary} ${u.date} ${u.changes.join(' ')} ${(u.balanceChanges ?? []).join(' ')} ${(u.newMechanics ?? []).join(' ')}`.toLowerCase(),
     })),
     ...GLOSSARY.map((t) => ({
       id: `glo-${t.id}`,

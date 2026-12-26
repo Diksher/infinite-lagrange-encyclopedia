@@ -15,9 +15,11 @@ export const FLEET_BUILDS: FleetBuild[] = [
     entries: [
       { shipId: 'fg300-armored', qty: 6, roleNote: 'Танк переднего ряда' },
       { shipId: 'fg300-recon', qty: 4, roleNote: 'Уклонение и разведка' },
-      { shipId: 'ac721-missile', qty: 4, roleNote: 'Основной ранний урон' },
       { shipId: 'cas066-generic', qty: 3, roleNote: 'Бронированное ядро' },
       { shipId: 'st59-defensive', qty: 1, roleNote: 'Флагман-танк (Зона 7)', reinforced: true },
+    ],
+    pendingShips: [
+      { label: 'AC721 — Missile (вариант отсутствует в каталоге)', qty: 4, roleNote: 'Основной ранний урон; в каталоге пока есть только Logistics и Dual-Purpose Assault' },
     ],
     strengths: ['100% доступно без доната', 'Дешёвый ремонт и быстрая постройка'],
     weaknesses: ['Слабое ПВО против вражеских авианосцев', 'Низкое пробитие брони 150+ без энергоурона'],
@@ -112,7 +114,9 @@ export const FLEET_BUILDS: FleetBuild[] = [
       { shipId: 'spear-of-uranus', qty: 2, roleNote: '14 385 осады + стена' },
       { shipId: 'io-siege', qty: 6, roleNote: '11 979 осады за 18 ОК!' },
       { shipId: 'callisto-torpedo', qty: 5, roleNote: '3 983 осады + анти-шип' },
-      { shipId: 'noma-m470-siege', qty: 5, roleNote: 'Десант / захват руин Angulum' },
+    ],
+    pendingShips: [
+      { label: 'NOMA M470 — Siege (вариант отсутствует в каталоге)', qty: 5, roleNote: 'Десант / захват руин Angulum; в каталоге пока есть только Support' },
     ],
     strengths: ['Рекордная скорость сноса станций и руин Eros', 'Экономия очков действий альянса'],
     weaknesses: ['Уязвим к перехвату PvP-флотами', 'Нет сильного ПВО'],

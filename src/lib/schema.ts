@@ -160,6 +160,7 @@ export interface FleetBuild {
   tactic: string;
   requirements: string;
   entries: FleetBuildEntry[];
+  pendingShips?: { label: string; qty: number; roleNote?: string }[];
   strengths: string[];
   weaknesses: string[];
   counters: string[];
@@ -247,4 +248,87 @@ export interface ChecklistPhase {
   title: string;
   subtitle: string;
   tasks: ChecklistTask[];
+}
+
+/* ---------------------------------------------------------------------------
+ * Optional backwards-compatible extension contracts for future encyclopedia
+ * systems: weapons, technologies, mods/slots, Apex Levels (0-20), Flagship
+ * Skills, Sub-Bases, and component compatibility. No fabricated data stored.
+ * ------------------------------------------------------------------------- */
+
+export interface WeaponSystem {
+  id: string;
+  code?: string;
+  nameRu?: string;
+  nameEn: string;
+  damageType: 'projectile' | 'energy' | 'unknown';
+  mounts: number | null;
+  cooldownSec?: number | null;
+  dph?: number | null;
+  antiShipDpm?: number | null;
+  antiAirDpm?: number | null;
+  siegeDpm?: number | null;
+  aaScope?: 'self' | 'row' | 'area' | null;
+  meta: EntityMeta;
+}
+
+export interface TechUpgradeNode {
+  id: string;
+  systemName: string;
+  nameRu: string;
+  nameEn: string;
+  maxLevel: number | null;
+  tpPerLevel?: number | null;
+  effectSummary: string;
+  meta: EntityMeta;
+}
+
+export interface ShipModSlot {
+  slotCode: string; // M1, A1, B1, C1...
+  nameEn: string;
+  nameRu?: string;
+  isDefault: boolean;
+  category: ModuleCategory;
+  moduleSlug?: string;
+  weapons?: WeaponSystem[];
+  effectSummary: string;
+  meta: EntityMeta;
+}
+
+export interface ApexConfig {
+  available: boolean;
+  maxLevel: number; // 0..20
+  sourceIds: string[];
+  milestones?: { level: number; summary: string }[];
+  meta?: EntityMeta;
+}
+
+export interface FlagshipSkill {
+  id: string;
+  nameEn: string;
+  nameRu?: string;
+  scope: 'fleet' | 'self' | 'sub_base' | 'alliance';
+  summary: string;
+  conditions?: string;
+  meta: EntityMeta;
+}
+
+export interface SubBaseSpec {
+  id: string;
+  nameRu: string;
+  nameEn: string;
+  storageLimit?: number | null;
+  supportsEmergencyJump?: boolean | null;
+  prefabSupport?: boolean | null;
+  notes?: string;
+  meta: EntityMeta;
+}
+
+export interface CompatibilityRule {
+  componentId: string;
+  componentType: 'module' | 'weapon' | 'mod_slot' | 'aircraft';
+  compatibleShipSlugs: string[];
+  incompatibleShipSlugs?: string[];
+  constraintNote?: string;
+  meta: EntityMeta;
 }

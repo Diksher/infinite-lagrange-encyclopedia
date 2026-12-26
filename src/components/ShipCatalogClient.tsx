@@ -87,7 +87,7 @@ export function ShipCatalogClient({
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Поиск по названию, роли или компании (напр. Taurus, ST59, НОМА)..."
+              placeholder="Найти корабль по названию или назначению..."
               className="w-full rounded-lg border border-slate-700 bg-slate-950/80 py-2 pl-9 pr-3 text-sm text-white placeholder-slate-500 outline-none focus:border-sky-400"
             />
           </div>
@@ -125,11 +125,11 @@ export function ShipCatalogClient({
               onChange={(e) => setTierFilter(e.target.value)}
               className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 outline-none focus:border-sky-400"
             >
-              <option value="all">Любой F2P тир</option>
-              <option value="S">Тир S (лучшие)</option>
-              <option value="A">Тир A</option>
-              <option value="B">Тир B</option>
-              <option value="C">Тир C</option>
+              <option value="all">Любая оценка для игры без доната</option>
+              <option value="S">S — лучшие</option>
+              <option value="A">A — очень хорошие</option>
+              <option value="B">B — ситуативные</option>
+              <option value="C">C — слабые</option>
             </select>
             <select
               value={variantFilter}
@@ -158,8 +158,8 @@ export function ShipCatalogClient({
               className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 outline-none focus:border-sky-400"
             >
               <option value="tier">Сортировка: Тир</option>
-              <option value="cp">Сортировка: CP ↓</option>
-              <option value="hp">Сортировка: HP ↓</option>
+              <option value="cp">Сортировка: очки командования</option>
+              <option value="hp">Сортировка: прочность</option>
               <option value="name">Сортировка: А–Я</option>
             </select>
           </div>
@@ -199,7 +199,7 @@ export function ShipCatalogClient({
                     <h3 className="truncate text-base font-semibold text-white group-hover:text-sky-300">
                       {s.nameRu}
                     </h3>
-                    <div className="truncate font-mono text-[11px] text-slate-400">{s.nameEn}</div>
+                    <div className="hidden truncate font-mono text-[11px] text-slate-400 sm:block">{s.nameEn}</div>
                   </div>
                   <div className="flex shrink-0 flex-col items-end gap-1">
                     <div className="flex items-center gap-1">
@@ -231,17 +231,17 @@ export function ShipCatalogClient({
                 <p className="text-xs text-slate-300">{s.role}</p>
                 {s.hullKey && (hullCounts.get(s.hullKey) ?? 0) >= 2 && (
                   <div className="mt-1 font-mono text-[10px] text-sky-400">
-                    Есть сравнение {hullCounts.get(s.hullKey)} типов внутри карточки →
+                    Можно сравнить {hullCounts.get(s.hullKey)} модификации →
                   </div>
                 )}
 
                 <div className="mt-3 grid grid-cols-3 gap-2 rounded-lg border border-slate-800/80 bg-slate-950/60 p-2 text-center font-mono text-[11px]">
                   <div>
-                    <div className="text-[10px] text-slate-500">CP</div>
+                    <div className="text-[10px] text-slate-500">Очки командования</div>
                     <div className="font-bold text-amber-300">{s.cp ?? 'Н/Д'}</div>
                   </div>
                   <div>
-                    <div className="text-[10px] text-slate-500">HP</div>
+                    <div className="text-[10px] text-slate-500">Прочность</div>
                     <div className="font-semibold text-slate-200">{s.hp ? s.hp.toLocaleString('ru-RU') : 'Н/Д'}</div>
                   </div>
                   <div>

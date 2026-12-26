@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { BASE_PATH, SITE_NAME, SITE_URL } from '@/lib/site';
+import { SHIPS, UNRELEASED_SHIPS } from '@/data';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 import Script from 'next/script';
 import { PortalHeader } from '@/components/PortalHeader';
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    'Актуальная русскоязычная база знаний Infinite Lagrange (Star Hunter): 72 корабля со статусами достоверности, сравнение типов A/B/C, конструктор флота, модули, механики и патчи 2024–2026.',
+    `Актуальная русскоязычная база знаний Infinite Lagrange (Star Hunter): ${SHIPS.length} записей кораблей и ${UNRELEASED_SHIPS.length} нереализованных кораблей со статусами достоверности, сравнение типов A/B/C, конструктор флота, модули, механики и патчи 2024–2026.`,
   alternates: {
     canonical: '/',
   },

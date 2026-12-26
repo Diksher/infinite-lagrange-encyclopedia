@@ -32,7 +32,7 @@ export default function HomePage() {
   const featuredGuides = GUIDES.slice(0, 4);
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-12 home-page-content">
       <MobileHomeExperience />
       {/* Hero section */}
       <section className="relative overflow-hidden rounded-2xl border border-sky-400/20 bg-[#080f18]">

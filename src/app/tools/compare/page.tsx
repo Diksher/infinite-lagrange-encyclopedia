@@ -3,6 +3,9 @@ import type { Metadata } from 'next';
 import { SHIPS } from '@/data';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ShipCompareClient } from '@/components/ShipCompareClient';
+import { toCompareShip } from '@/lib/ship-projections';
+
+const compareShips = SHIPS.map(toCompareShip);
 
 export const metadata: Metadata = {
   title: 'Сравнение кораблей Infinite Lagrange (до 4 моделей рядом)',
@@ -22,7 +25,7 @@ export default function ComparePage() {
         </p>
       </div>
       <Suspense fallback={<div className="portal-card rounded-xl p-8 text-sm text-slate-400">Загрузка...</div>}>
-        <ShipCompareClient ships={SHIPS} />
+        <ShipCompareClient ships={compareShips} />
       </Suspense>
     </div>
   );

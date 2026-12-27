@@ -264,6 +264,14 @@ export function validateDataset(ds) {
     for (const sid of g.meta.sourceIds) {
       if (!ds.sources.has(sid)) err('BROKEN_SOURCE_REF', `Guide "${g.slug}" unknown sourceId "${sid}"`);
     }
+    const allowedBlockTypes = new Set(['paragraph', 'list', 'callout', 'table']);
+    for (const sec of g.sections ?? []) {
+      for (const b of sec.blocks ?? []) {
+        if (!allowedBlockTypes.has(b?.type)) {
+          err('GUIDE_BLOCK_TYPE', `Guide "${g.slug}" section "${sec.id ?? '?'}" has unsupported block type "${b?.type}"`);
+        }
+      }
+    }
   }
 
   // Glossary & Checklist
@@ -289,6 +297,16 @@ export function validateDataset(ds) {
         taskIds.add(task.id);
         if (task.linkGuideSlug && !guideSlugs.has(task.linkGuideSlug)) {
           err('BROKEN_GUIDE_REF', `Checklist task "${task.id}" unknown guide slug "${task.linkGuideSlug}"`);
+        }
+      }
+    }
+  }
+
+  for (const s of ds.ships) {
+    if (Array.isArray(s.tpPriority)) {
+      for (const step of s.tpPriority) {
+        if (typeof step === 'string' && /^\d+\.\s/.test(step)) {
+          err('TP_PREFIX', `Ship "${s.slug}" tpPriority item has leading numbering: "${step.slice(0, 40)}"`);
         }
       }
     }

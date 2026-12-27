@@ -2,6 +2,9 @@ import type { Metadata } from 'next';
 import { SHIPS } from '@/data';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CountersClient } from '@/components/CountersClient';
+import { toCounterShip } from '@/lib/ship-projections';
+
+const counterShips = SHIPS.map(toCounterShip);
 
 export const metadata: Metadata = {
   title: 'Поиск контрмер Infinite Lagrange — чем контрить авиацию и BC',
@@ -20,7 +23,7 @@ export default function CountersPage() {
           Выберите угрозу противника — портал отберёт подходящие корабли из верифицированной базы.
         </p>
       </div>
-      <CountersClient ships={SHIPS} />
+      <CountersClient ships={counterShips} />
     </div>
   );
 }

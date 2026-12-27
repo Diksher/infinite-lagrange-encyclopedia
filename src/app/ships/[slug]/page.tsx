@@ -95,7 +95,7 @@ export default async function ShipDetailPage({
     <div className="space-y-8">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
       <Breadcrumbs
         items={[
@@ -418,7 +418,7 @@ export default async function ShipDetailPage({
                       <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded border border-sky-400/30 bg-sky-500/10 font-mono text-[10px] font-bold tabular-nums text-sky-300">
                         {String(idx + 1).padStart(2, '0')}
                       </span>
-                      <span className="leading-relaxed">{step.replace(/^\d+\.\s*/, '')}</span>
+                      <span className="leading-relaxed">{step}</span>
                     </li>
                   ))}
                 </ol>

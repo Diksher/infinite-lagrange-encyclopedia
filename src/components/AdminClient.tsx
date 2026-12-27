@@ -21,20 +21,25 @@ export function AdminClient({
   const recheckPatches = updates.filter((u) => u.requiresRecheck);
 
   const exportCsv = () => {
+    const csvCell = (val: string | number | null | undefined) => {
+      const str = String(val ?? '');
+      const safe = /^[=+\-@\t\r]/.test(str) ? `'${str}` : str;
+      return `"${safe.replace(/"/g, '""')}"`;
+    };
     const header = 'slug,nameRu,nameEn,shipClass,factionId,cp,hp,armor,f2pRating,status,lastVerifiedAt';
     const rows = ships.map((s) =>
       [
-        s.slug,
-        `"${s.nameRu.replace(/"/g, '""')}"`,
-        `"${s.nameEn.replace(/"/g, '""')}"`,
-        s.shipClass,
-        s.factionId,
+        csvCell(s.slug),
+        csvCell(s.nameRu),
+        csvCell(s.nameEn),
+        csvCell(s.shipClass),
+        csvCell(s.factionId),
         s.cp ?? '',
         s.hp ?? '',
         s.armor ?? '',
-        s.f2pRating,
-        s.meta.status,
-        s.meta.lastVerifiedAt,
+        csvCell(s.f2pRating),
+        csvCell(s.meta.status),
+        csvCell(s.meta.lastVerifiedAt),
       ].join(','),
     );
     const blob = new Blob([header + '\n' + rows.join('\n')], { type: 'text/csv;charset=utf-8;' });

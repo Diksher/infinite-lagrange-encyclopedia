@@ -125,3 +125,14 @@ test('CJK character in ships.json triggers blocking ERROR', () => {
   assert.equal(res.ok, false);
   assert.ok(res.findings.some((f) => f.level === 'ERROR' && f.code === 'CJK_FORBIDDEN'));
 });
+
+test('unsupported guide block type and numbered tpPriority trigger ERROR', () => {
+  const ds = makeBaseDataset();
+  ds.guides[0].sections = [{ id: 's1', heading: 'H', blocks: [{ type: 'bullets', items: ['x'] }] }];
+  ds.ships[0].tpPriority = ['1. Primary weapon'];
+  const res = validateDataset(ds);
+  assert.equal(res.ok, false);
+  const codes = new Set(res.findings.filter((f) => f.level === 'ERROR').map((f) => f.code));
+  assert.ok(codes.has('GUIDE_BLOCK_TYPE'));
+  assert.ok(codes.has('TP_PREFIX'));
+});

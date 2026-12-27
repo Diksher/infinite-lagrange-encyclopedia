@@ -5,12 +5,16 @@ import { useState } from 'react';
 export function TpCalcClient() {
   const [alpha, setAlpha] = useState(120);
   const [armor, setArmor] = useState(65);
+  const [energyResist, setEnergyResist] = useState(10);
   const [isEnergy, setIsEnergy] = useState(false);
   const [bcTp, setBcTp] = useState(120);
 
   const effectivePhys = Math.max(alpha - armor, alpha * 0.1);
-  const effective = isEnergy ? alpha : effectivePhys;
-  const mitigationPct = isEnergy ? 0 : Math.round((1 - effective / Math.max(alpha, 1)) * 100);
+  const effectiveEnergy = alpha * (1 - energyResist / 100);
+  const effective = isEnergy ? effectiveEnergy : effectivePhys;
+  const mitigationPct = isEnergy
+    ? energyResist
+    : Math.round((1 - effective / Math.max(alpha, 1)) * 100);
 
   return (
     <div className="grid gap-6 lg:grid-cols-2">
@@ -65,18 +69,38 @@ export function TpCalcClient() {
             />
             <span className="text-slate-200">Энергетическое оружие (ионное / плазменное / импульсное)</span>
           </label>
+
+          {isEnergy && (
+            <div>
+              <div className="mb-1 flex justify-between text-slate-300">
+                <span>Сопротивление энергии цели (%)</span>
+                <span className="font-mono font-bold tabular-nums text-cyan-300">{energyResist}%</span>
+              </div>
+              <input
+                type="range"
+                min={0}
+                max={85}
+                step={5}
+                value={energyResist}
+                onChange={(e) => setEnergyResist(Number(e.target.value))}
+                className="w-full accent-cyan-400"
+              />
+            </div>
+          )}
         </div>
 
         <div className="grid grid-cols-2 gap-3 rounded-xl border border-slate-800 bg-slate-950/80 p-4 text-center">
           <div>
             <div className="text-[11px] text-slate-400">Итоговый урон</div>
-            <div className="mt-1 font-mono text-2xl font-bold text-emerald-400">
+            <div className="mt-1 font-mono text-2xl font-bold tabular-nums text-emerald-400">
               {effective.toFixed(1)}
             </div>
           </div>
           <div>
-            <div className="text-[11px] text-slate-400">Срезано бронёй</div>
-            <div className="mt-1 font-mono text-2xl font-bold text-rose-400">
+            <div className="text-[11px] text-slate-400">
+              {isEnergy ? 'Срезано EM-защитой' : 'Срезано бронёй'}
+            </div>
+            <div className="mt-1 font-mono text-2xl font-bold tabular-nums text-rose-400">
               {mitigationPct}%
             </div>
           </div>

@@ -5,6 +5,7 @@ import { FLEET_BUILDS, SHIPS } from '@/data';
 import { FLEET_CATEGORY_LABELS } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { StatusBadge } from '@/components/StatusBadge';
+import { ShipThumb } from '@/components/ShipThumb';
 
 export const metadata: Metadata = {
   title: 'Готовые сборки флота и тактика Infinite Lagrange',
@@ -101,15 +102,12 @@ export default function FleetPage() {
                       href={`/ships/${ship.slug}/`}
                       className="flex min-w-0 items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
                     >
-                      {ship.imageUrl && (
-                        <img
-                          src={ship.imageUrl}
-                          alt=""
-                          loading="lazy"
-                          referrerPolicy="no-referrer"
-                          className="h-10 w-16 shrink-0 rounded border border-slate-800 bg-[#060a10] object-contain"
-                        />
-                      )}
+                      <ShipThumb
+                        imageUrl={ship.imageUrl}
+                        shipClass={ship.shipClass}
+                        factionId={ship.factionId}
+                        className="h-10 w-16"
+                      />
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center justify-between gap-2">
                           <span className="truncate text-xs font-semibold text-white">

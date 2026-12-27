@@ -6,6 +6,9 @@ import { SHIPS, UNRELEASED_META, UNRELEASED_SHIPS } from '@/data';
 import { CLASS_META, FACTION_LABELS, getFactionTheme } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ShipCatalogClient } from '@/components/ShipCatalogClient';
+import { toCatalogShip } from '@/lib/ship-projections';
+
+const catalogShips = SHIPS.map(toCatalogShip);
 
 const activeCount = SHIPS.filter((s) => s.catalogStatus === 'active').length;
 const teCount = SHIPS.filter((s) => s.catalogStatus === 'temporary_te').length;
@@ -85,7 +88,7 @@ export default function ShipsPage() {
       </section>
 
       <Suspense fallback={<div className="portal-card rounded-xl p-8 text-sm text-slate-400">Загрузка каталога...</div>}>
-        <ShipCatalogClient ships={SHIPS} />
+        <ShipCatalogClient ships={catalogShips} />
       </Suspense>
 
       <details className="portal-card group overflow-hidden rounded-xl">

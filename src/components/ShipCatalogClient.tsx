@@ -4,7 +4,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { Check, Filter, GitCompare, Search, Sparkles, X } from 'lucide-react';
-import type { CatalogStatus, ShipClass, ShipPool, ShipRecord, VerificationStatus } from '@/lib/schema';
+import type { CatalogStatus, ShipClass, ShipPool, VerificationStatus } from '@/lib/schema';
+import type { CatalogShip } from '@/lib/ship-projections';
 import {
   CATALOG_STATUS_LABELS,
   CLASS_META,
@@ -34,7 +35,7 @@ export function ShipCatalogClient({
   ships,
   initialClass,
 }: {
-  ships: ShipRecord[];
+  ships: CatalogShip[];
   initialClass?: ShipClass;
 }) {
   const searchParams = useSearchParams();

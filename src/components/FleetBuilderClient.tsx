@@ -13,9 +13,11 @@ import {
   Trash2,
   Wrench,
 } from 'lucide-react';
-import type { FleetBuild, ShipRecord } from '@/lib/schema';
+import type { FleetBuild } from '@/lib/schema';
+import type { BuilderShip } from '@/lib/ship-projections';
 import { CLASS_META, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
+import { ShipThumb } from './ShipThumb';
 
 interface Entry {
   slug: string;
@@ -26,7 +28,7 @@ export function FleetBuilderClient({
   ships,
   presets,
 }: {
-  ships: ShipRecord[];
+  ships: BuilderShip[];
   presets: FleetBuild[];
 }) {
   const searchParams = useSearchParams();
@@ -96,7 +98,8 @@ export function FleetBuilderClient({
     let totalSiege = 0;
     let totalShips = 0;
     let minCruise = Infinity;
-    let minWarp = Infinity;
+    let warpSum = 0;
+    let warpShipCount = 0;
     let frontHp = 0;
     let repairCount = 0;
     const unknownCpShips: string[] = [];
@@ -126,8 +129,12 @@ export function FleetBuilderClient({
       if (s.antiAir != null) totalAntiAir += s.antiAir * e.count;
       if (s.siege != null) totalSiege += s.siege * e.count;
       if (s.cruise != null) minCruise = Math.min(minCruise, s.cruise);
-      if (s.warp != null) minWarp = Math.min(minWarp, s.warp);
-      else unknownWarpShips.push(s.nameRu);
+      if (s.warp != null) {
+        warpSum += s.warp * e.count;
+        warpShipCount += e.count;
+      } else {
+        unknownWarpShips.push(s.nameRu);
+      }
 
       if (/поддерж|ремонт|support|repair|aux/i.test(`${s.role} ${s.nameRu} ${s.nameEn}`)) {
         repairCount += e.count;
@@ -233,7 +240,7 @@ export function FleetBuilderClient({
       totalShips,
       unknownDpmCount: unknownDpmShips.length,
       minCruise: Number.isFinite(minCruise) ? minCruise : null,
-      minWarp: Number.isFinite(minWarp) ? minWarp : null,
+      avgWarp: warpShipCount > 0 ? Math.round(warpSum / warpShipCount) : null,
       rowCounts,
       insights,
     };
@@ -257,10 +264,15 @@ export function FleetBuilderClient({
       }),
       `HP: ${analysis.totalHp.toLocaleString('ru-RU')} · АШ: ${analysis.totalAntiShip.toLocaleString('ru-RU')} · ПВО: ${analysis.totalAntiAir.toLocaleString('ru-RU')} · Осада: ${analysis.totalSiege.toLocaleString('ru-RU')}${analysis.unknownDpmCount > 0 ? ' (неполные данные)' : ''}`,
     ].filter(Boolean);
-    navigator.clipboard?.writeText(lines.join('\n')).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1800);
-    });
+    navigator.clipboard?.writeText(lines.join('\n')).then(
+      () => {
+        setCopied(true);
+        setTimeout(() => setCopied(false), 1800);
+      },
+      () => {
+        // ignore clipboard permission errors (e.g. non-HTTPS / sandboxed iframe)
+      },
+    );
   };
 
   return (
@@ -317,15 +329,12 @@ export function FleetBuilderClient({
                 className="flex items-center justify-between gap-2 rounded-lg border border-slate-800/80 bg-slate-950/60 px-3 py-2"
               >
                 <div className="flex min-w-0 items-center gap-2.5">
-                  {s.imageUrl && (
-                    <img
-                      src={s.imageUrl}
-                      alt=""
-                      loading="lazy"
-                      referrerPolicy="no-referrer"
-                      className="h-9 w-14 shrink-0 rounded border border-slate-800 bg-[#060a10] object-contain"
-                    />
-                  )}
+                  <ShipThumb
+                    imageUrl={s.imageUrl}
+                    shipClass={s.shipClass}
+                    factionId={s.factionId}
+                    className="h-9 w-14"
+                  />
                   <div className="min-w-0">
                     <Link href={`/ships/${s.slug}/`} className="block truncate text-xs font-semibold text-white hover:text-sky-300">
                       {s.nameRu}
@@ -421,9 +430,9 @@ export function FleetBuilderClient({
                 </div>
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 text-center">
-                <div className="text-[10px] text-slate-400">Мин. варп</div>
+                <div className="text-[10px] text-slate-400">Средний варп</div>
                 <div className="font-mono text-sm font-bold tabular-nums text-emerald-300">
-                  {analysis.minWarp != null ? analysis.minWarp.toLocaleString('ru-RU') : 'Н/Д'}
+                  {analysis.avgWarp != null ? analysis.avgWarp.toLocaleString('ru-RU') : 'Н/Д'}
                 </div>
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 text-center">

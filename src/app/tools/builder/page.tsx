@@ -3,6 +3,9 @@ import type { Metadata } from 'next';
 import { FLEET_BUILDS, SHIPS } from '@/data';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FleetBuilderClient } from '@/components/FleetBuilderClient';
+import { toBuilderShip } from '@/lib/ship-projections';
+
+const builderShips = SHIPS.map(toBuilderShip);
 
 export const metadata: Metadata = {
   title: 'Конструктор флота Infinite Lagrange (ОК, ряды, анализ эффективности)',
@@ -28,7 +31,7 @@ export default function FleetBuilderPage() {
         </p>
       </div>
       <Suspense fallback={<div className="portal-card rounded-xl p-8 text-sm text-slate-400">Загрузка конструктора...</div>}>
-        <FleetBuilderClient ships={SHIPS} presets={FLEET_BUILDS} />
+        <FleetBuilderClient ships={builderShips} presets={FLEET_BUILDS} />
       </Suspense>
     </div>
   );

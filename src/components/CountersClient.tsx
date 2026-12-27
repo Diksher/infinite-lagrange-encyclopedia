@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import type { ShipRecord } from '@/lib/schema';
+import type { CounterShip } from '@/lib/ship-projections';
 import { ShipVisual } from './ShipVisual';
 
 const THREATS = [
@@ -10,7 +10,7 @@ const THREATS = [
     id: 'air',
     label: 'Авиация и торпедные корветы',
     desc: 'Флоты на Solar Whale / Marshal Crux / CV3000 с Vitas-B010, Mistral, Cellular Defender.',
-    filter: (s: ShipRecord) =>
+    filter: (s: CounterShip) =>
       (s.antiAir ?? 0) >= 2000 || /пво|anti-air|перехват|interceptor/i.test(`${s.role} ${s.nameRu} ${s.nameEn}`),
     advice: 'Ставьте минимум 4–6 специализированных кораблей ПВО и истребителей перехвата. После патча 25.06.2024 ПВО поддерживает союзников в одном ряду.',
   },
@@ -18,7 +18,7 @@ const THREATS = [
     id: 'tank',
     label: 'Тяжёлые танки (БК / тяж. крейсеры)',
     desc: 'ST59, Spear of Uranus, Chimera Heavy с высокой физической бронёй.',
-    filter: (s: ShipRecord) =>
+    filter: (s: CounterShip) =>
       /ион|плазм|импульс|ion|plasma|pulse|энерг/i.test(`${s.nameRu} ${s.nameEn} ${s.variantRu} ${s.role}`),
     advice: 'Используйте энергетический урон (ионный, плазменный, импульсный), который игнорирует физическую броню.',
   },
@@ -26,20 +26,20 @@ const THREATS = [
     id: 'siege',
     label: 'Города, станции и аванпосты',
     desc: 'Высокий запас прочности оборонительных сооружений и гарнизонов.',
-    filter: (s: ShipRecord) => (s.siege ?? 0) >= 5000 || /осад|siege/i.test(`${s.role} ${s.verdict}`),
+    filter: (s: CounterShip) => (s.siege ?? 0) >= 5000 || /осад|siege/i.test(`${s.role} ${s.verdict}`),
     advice: 'Для быстрого захвата выделяйте отдельный осадный эшелон, а основной боевой флот держите на перехвате вражеского подкрепления.',
   },
   {
     id: 'sustain',
     label: 'Затяжные PvP / фарм пиратов',
     desc: 'Длинные серии боёв без возврата на базу.',
-    filter: (s: ShipRecord) =>
+    filter: (s: CounterShip) =>
       /ремонт|поддерж|support|repair|танк|tank/i.test(`${s.role} ${s.nameEn}`) || (s.armor ?? 0) >= 120,
     advice: 'Комбинация прочного переднего ряда (высокая броня/HP) и ремонтных кораблей резко снижает затраты ресурсов и время простоя.',
   },
 ];
 
-export function CountersClient({ ships }: { ships: ShipRecord[] }) {
+export function CountersClient({ ships }: { ships: CounterShip[] }) {
   const [active, setActive] = useState(THREATS[0].id);
   const threat = THREATS.find((t) => t.id === active) ?? THREATS[0];
   const picks = ships.filter(threat.filter).slice(0, 12);

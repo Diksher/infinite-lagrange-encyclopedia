@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { X } from 'lucide-react';
-import type { ShipRecord } from '@/lib/schema';
+import type { CompareShip } from '@/lib/ship-projections';
 import { CLASS_META, FACTION_LABELS, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
 import { ShipVisual } from './ShipVisual';
@@ -22,7 +22,7 @@ const QUICK_PRESETS: Array<{ label: string; slugs: string[] }> = [
   { label: 'FG300 A / B / C', slugs: ['fg300-multirole', 'fg300-armored', 'fg300-recon'] },
 ];
 
-export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
+export function ShipCompareClient({ ships }: { ships: CompareShip[] }) {
   const searchParams = useSearchParams();
   const [selected, setSelected] = useState<string[]>(['taurus-pulse', 'ruby-ion', 'fg300-armored']);
 
@@ -40,7 +40,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
     }
   }, [searchParams, map]);
 
-  const items = selected.map((s) => map.get(s)).filter(Boolean) as ShipRecord[];
+  const items = selected.map((s) => map.get(s)).filter(Boolean) as CompareShip[];
 
   const missingSiblings = useMemo(() => {
     const keys = new Set(items.map((s) => s.hullKey).filter((k): k is string => Boolean(k)));
@@ -55,7 +55,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
 
   const rows: Array<{
     label: string;
-    getVal: (s: ShipRecord) => string | number | null;
+    getVal: (s: CompareShip) => string | number | null;
     higherBetter?: boolean;
   }> = [
     { label: 'Класс', getVal: (s) => CLASS_META[s.shipClass]?.labelRu ?? s.shipClass },

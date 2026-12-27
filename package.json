@@ -6,8 +6,6 @@
   "scripts": {
     "dev": "next dev -H 0.0.0.0 -p 3000",
     "build": "next build",
-    "prebuild": "node scripts/build-search-index.mjs",
-    "build:index": "node scripts/build-search-index.mjs",
     "start": "next start -H 0.0.0.0 -p 3000",
     "validate": "node scripts/validate-data.mjs",
     "test:validate": "node --test scripts/validate-data.test.mjs",
@@ -16,7 +14,7 @@
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
-    "next": "^15.1.7",
+    "next": "^15.5.31",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "zod": "^4.6.7"
@@ -31,6 +29,8 @@
     "typescript": "^5.7.2"
   },
   "overrides": {
-    "postcss": "^8.5.35"
+    "next": {
+      "postcss": "8.5.35"
+    }
   }
 }

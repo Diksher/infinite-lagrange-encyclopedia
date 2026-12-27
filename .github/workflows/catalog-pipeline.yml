@@ -1,0 +1,32 @@
+name: Catalog Pipeline Check
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data-pipeline/**'
+      - 'scripts/build-ship-catalog.mjs'
+      - 'src/data/ships.json'
+      - 'src/data/unreleased-ships.json'
+      - '.github/workflows/catalog-pipeline.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Rebuild catalog from seed and staging
+        run: npm run build:catalog
+      - name: Ensure generated catalog is committed
+        run: git diff --exit-code -- src/data/ships.json src/data/unreleased-ships.json

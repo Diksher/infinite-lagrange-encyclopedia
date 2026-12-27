@@ -74,7 +74,7 @@ export default function BlueprintsPage() {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {apexSpotlight.map((s) => (
             <Link key={s.slug} href={`/ships/${s.slug}/`} className="portal-card group min-w-0 rounded-xl p-4">
-              <ShipVisual imageUrl={s.imageUrl} alt={s.nameRu} shipClass={s.shipClass} size="card" />
+              <ShipVisual imageUrl={s.imageUrl} alt={s.nameRu} shipClass={s.shipClass} factionId={s.factionId} size="card" />
               <div className="mt-2.5 flex items-start justify-between gap-2">
                 <div className="min-w-0">
                   <div className="truncate text-sm font-semibold text-white group-hover:text-sky-300">{s.nameRu}</div>

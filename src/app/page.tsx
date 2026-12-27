@@ -215,7 +215,7 @@ export default function HomePage() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {featuredShips.map((s) => (
             <Link key={s.slug} href={`/ships/${s.slug}/`} className="portal-card group min-w-0 rounded-xl p-3.5">
-              <ShipVisual imageUrl={s.imageUrl} alt={s.nameRu} shipClass={s.shipClass} size="card" />
+              <ShipVisual imageUrl={s.imageUrl} alt={s.nameRu} shipClass={s.shipClass} factionId={s.factionId} size="card" />
               <div className="mt-3 flex items-start justify-between gap-2">
                 <div className="min-w-0">
                   <div className="truncate text-sm font-semibold text-white group-hover:text-sky-300">

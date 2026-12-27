@@ -152,7 +152,8 @@ export default async function ShipDetailPage({
               imageSourceUrl={ship.imageSourceUrl}
               alt={`${ship.nameRu} (${ship.nameEn})`}
               shipClass={ship.shipClass}
-              size="detail"
+              factionId={ship.factionId}
+          size="detail"
             />
           </div>
         </div>

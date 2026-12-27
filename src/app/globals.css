@@ -4,32 +4,73 @@
 
 @layer base {
   html {
-    background-color: #070b11;
+    background-color: #060a10;
     color: #e2e8f0;
     scroll-behavior: smooth;
   }
 
   body {
-    background-color: #070b11;
+    background-color: #060a10;
     background-image:
-      radial-gradient(circle at 18% 0%, rgba(56, 189, 248, 0.09), transparent 42%),
-      radial-gradient(circle at 86% 6%, rgba(245, 158, 11, 0.06), transparent 36%),
-      linear-gradient(rgba(148, 163, 184, 0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(148, 163, 184, 0.03) 1px, transparent 1px);
-    background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+      radial-gradient(ellipse 75% 45% at 14% 0%, rgba(56, 189, 248, 0.11), transparent 55%),
+      radial-gradient(ellipse 55% 40% at 88% 8%, rgba(245, 158, 11, 0.07), transparent 50%),
+      linear-gradient(rgba(148, 163, 184, 0.028) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.028) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
     min-height: 100vh;
     overflow-x: hidden;
   }
 }
 
 .portal-card {
-  background: linear-gradient(180deg, rgba(14, 21, 32, 0.92), rgba(9, 14, 22, 0.96));
+  background: linear-gradient(180deg, rgba(14, 22, 35, 0.88), rgba(8, 13, 21, 0.96));
   border: 1px solid rgba(148, 163, 184, 0.14);
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(8px);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .portal-card:hover {
-  border-color: rgba(56, 189, 248, 0.32);
+  border-color: rgba(56, 189, 248, 0.38);
+  box-shadow:
+    inset 0 1px 0 rgba(125, 211, 252, 0.12),
+    0 12px 30px -18px rgba(14, 165, 233, 0.45);
+  transform: translateY(-2px);
+}
+
+.hud-frame {
+  position: relative;
+}
+
+.hud-frame::before,
+.hud-frame::after {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+  z-index: 20;
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.hud-frame::before {
+  top: 12px;
+  left: 12px;
+  border-top: 2px solid;
+  border-left: 2px solid;
+  border-top-left-radius: 4px;
+}
+
+.hud-frame::after {
+  top: 12px;
+  right: 12px;
+  border-top: 2px solid;
+  border-right: 2px solid;
+  border-top-right-radius: 4px;
 }
 
 .tabular-nums {

@@ -204,22 +204,28 @@ export const MECHANICS: MechanicArticle[] = [
     slug: 'seasons-and-agreements',
     group: 'Сезоны и режимы',
     title: 'Соглашения идентичности, сезоны и новые режимы 2025–2026',
-    summary: 'Explorer, Interlocutor, Prospector (2025-01-02), а также Purification Protocol, Treasure Hunt и Eternal Battleground S1.',
+    summary: 'Explorer, Interlocutor, Prospector (2025-01-02), Purification Protocol, Treasure Hunt, Eternal Battleground S1, Trade Agreement (дек. 2026) и ключевые QoL 2026.',
     sections: [
       {
-        heading: 'Актуальная экосистема режимов',
+        heading: 'Актуальная экосистема режимов и соглашений',
         bullets: [
           'Explorer (бывш. Individual Rating): модуль «Shuttle», переезд базы.',
           'Interlocutor (бывш. Neutrals): до 400 Dawn Points, Negotiate Control, передача построек (2025-04-16), модуль «Friendship».',
           'Prospector: до 400 Dawn Points, Blast Mining, модуль «Voyage».',
-          'Новые режимы 2025–2026: Purification Protocol (окт. 2025), стартовый Treasure Hunt (дек. 2025), межсерверный PvP-ладдер Eternal Battleground S1 (фев. 2026).',
+          'Новые режимы 2025–2026: Purification Protocol (окт. 2025), стартовый Treasure Hunt (дек. 2025), межсерверный PvP-ладдер Eternal Battleground S1 (фев. 2026), Trade Agreement (анонс дек. 2026) и Crux Red vs. Blue Drill в стандартных системах и хабе.',
+          'QoL 2026: Smart Lineup Recommendation, сброс опыта чертежа в общие чипы (Ship Combat Microchip Reset), Rally Outposts с прыжком до 2 ч без лимита дистанции варпа.',
+          'Ребрендинг: название Star Hunter одобрено регулятором 2026-01-23 и опубликовано 2026-06-30; есть отдельный ПК-клиент и Steam.',
         ],
         paragraphs: ['Выбор личного соглашения делается в первые 48 часов стандартной системы.'],
       },
     ],
     relatedShips: ['st59-defensive'],
     relatedGuides: ['seasons-agreements', 'interlocutor-diplomacy'],
-    meta: { status: 'official', lastVerifiedAt: '2026-12-26', sourceIds: ['official-patch-2024-12-31', 'appstore-releases'] },
+    meta: {
+      status: 'official',
+      lastVerifiedAt: '2026-12-27',
+      sourceIds: ['official-patch-2024-12-31', 'appstore-releases', 'google-play-releases', 'ntgame-star-hunter-2026'],
+    },
   },
   {
     id: 'space-stations',
@@ -342,6 +348,7 @@ export const MECHANICS: MechanicArticle[] = [
           'Здания Sub-Fleet Command Center I/2 и талант организации Sub-Fleet Command Tech переведены на бонус «Max Sub-Bases +1».',
           'Команды Supply и Docking Support вспомогательных кораблей объединены в Moor; при стыковке к руде вспомогательный корабль может выполнить Expand into Outpost, превратившись в суб-базу с передачей своего лимита командных очков.',
           'При разрушении суб-базы с пристыкованным союзным вспомогательным кораблём срабатывает Emergency Evasion: корабль объединяется с уцелевшими судами и прыгает в случайную точку региона (с индивидуальным кулдауном).',
+          'Обновление 2026-12-23: флоты на суб-базах теперь поддерживают сохранённые составы (saved compositions) и восстановление в один клик (Quick Supply).',
         ],
       },
     ],
@@ -349,8 +356,8 @@ export const MECHANICS: MechanicArticle[] = [
     relatedGuides: ['mining-platforms-outposts', 'base-zones'],
     meta: {
       status: 'official',
-      lastVerifiedAt: '2026-12-26',
-      sourceIds: ['official-patch-2024-09-10'],
+      lastVerifiedAt: '2026-12-27',
+      sourceIds: ['official-patch-2024-09-10', 'google-play-releases'],
     },
   },
 ];

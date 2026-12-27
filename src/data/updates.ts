@@ -2,6 +2,47 @@ import type { PatchUpdate } from '@/lib/schema';
 
 export const PATCH_UPDATES: PatchUpdate[] = [
   {
+    id: 'patch-2026-12-23',
+    slug: '2026-12-23-trade-agreement-sub-bases-qol',
+    date: '2026-12-23',
+    title: 'Trade Agreement, Crux Red vs. Blue Drill и сохранённые составы на суб-базах',
+    tier: 1,
+    summary:
+      'Свежее официальное обновление из Google Play: анонс нового соглашения Trade Agreement, открытие Crux Red vs. Blue Drill для стандартных систем и хаба, а также поддержка сохранённых составов и Quick Supply на суб-базах.',
+    changes: [
+      'Анонсировано новое соглашение звёздной системы Trade Agreement (регистрация первой группы серверов с 21.12.2026).',
+      'Режим Crux Red vs. Blue Drill открыт для стандартных систем и хаба (новичковые системы пока не включены).',
+      'Флоты на суб-базах теперь поддерживают сохранённые составы (saved compositions) и Quick Supply.',
+      'Событие Winter Solstice Galaxy Market; убран маркер «re» с экрана производства чертежей.',
+    ],
+    newMechanics: ['Trade Agreement', 'Quick Supply и сохранённые составы на суб-базах'],
+    affectedShipSlugs: ['fsv830', 'ediacaran'],
+    affectedMechanicSlugs: ['seasons-and-agreements', 'sub-bases'],
+    requiresRecheck: false,
+    officialUrl: 'https://play.google.com/store/apps/details?id=com.netease.lagrange&hl=en_US',
+    sourceId: 'google-play-releases',
+  },
+  {
+    id: 'patch-2026-12-13',
+    slug: '2026-12-13-production-queues-supercap-plans',
+    date: '2026-12-13',
+    title: 'Обновление 1.2.1359862: очереди производства и модули в планах сверхтяжёлых кораблей',
+    tier: 2,
+    summary:
+      'Operation Coordination Center теперь открывает дополнительные очереди производства, а планы усилений сверхтяжёлых кораблей запоминают установленные модули для каждого Production Plan.',
+    changes: [
+      'Operation Coordination Center получил новый эффект постройки: открывает дополнительные очереди производства (extra Production Queues).',
+      'Enhancement Plans для сверхтяжёлых кораблей теперь записывают модули, установленные в каждом Production Plan.',
+      'Обновлены правила активации эффектов контроля; улучшен экран расширения базы и упрощено принятие приглашений в отряд (Squad).',
+    ],
+    newMechanics: ['Дополнительные очереди производства', 'Привязка модулей к Production Plan'],
+    affectedShipSlugs: ['st59-defensive', 'constantine-the-great', 'spear-of-uranus', 'cv3000-carrier', 'solar-whale'],
+    affectedMechanicSlugs: ['base-zones'],
+    requiresRecheck: true,
+    officialUrl: 'https://apkcombo.com/star-hunter-infinite-lagrange/com.netease.lagrange/',
+    sourceId: 'android-changelog-2026-12-13',
+  },
+  {
     id: 'patch-2026-11',
     slug: '2026-11-apex-proficiency',
     date: '2026-11-04',

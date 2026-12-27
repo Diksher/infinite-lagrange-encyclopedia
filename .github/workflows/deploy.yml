@@ -33,12 +33,18 @@ jobs:
         run: npm run validate
       - name: Run validator unit tests
         run: npm run test:validate
+      - name: Check catalog determinism
+        run: |
+          npm run build:catalog
+          git diff --exit-code -- src/data/ships.json src/data/unreleased-ships.json
       - name: Check search index freshness
         run: |
           npm run build:search
           git diff --exit-code -- public/search-index.json
       - name: Typecheck
         run: npm run typecheck
+      - name: Lint
+        run: npm run lint
       - name: Build static export for GitHub Pages
         env:
           STATIC_EXPORT: 'true'

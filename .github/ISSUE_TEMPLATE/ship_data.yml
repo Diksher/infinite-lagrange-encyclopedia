@@ -1,0 +1,36 @@
+name: Ошибка в данных корабля
+description: Сообщить о неверной или неполной характеристике корабля
+title: "[Данные корабля] "
+labels: ["data"]
+body:
+  - type: input
+    id: ship
+    attributes:
+      label: Название корабля
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Поле или характеристика
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Текущее значение и проблема
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: Предлагаемое значение
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: Источник и подтверждение
+      description: Ссылка на Wiki, игру, патчноут или другой проверяемый источник.
+    validations:
+      required: true

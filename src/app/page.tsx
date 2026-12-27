@@ -15,7 +15,7 @@ import {
   Wrench,
 } from 'lucide-react';
 import { FACTIONS, GUIDES, MECHANICS, PATCH_UPDATES, SHIPS, SOURCES, getPortalStats } from '@/data';
-import { BASE_PATH, CLASS_META } from '@/lib/site';
+import { BASE_PATH, CLASS_META, pluralRu } from '@/lib/site';
 import { StatusBadge } from '@/components/StatusBadge';
 import { ShipSilhouette } from '@/components/ShipSilhouette';
 import { ShipVisual } from '@/components/ShipVisual';
@@ -355,7 +355,7 @@ export default function HomePage() {
                     {meta.pluralRu}
                   </div>
                   <div className="mt-0.5 font-mono text-[11px] tabular-nums text-slate-400">
-                    {count} {count === 1 ? 'запись' : 'записей'}
+                    {count} {pluralRu(count, 'запись', 'записи', 'записей')}
                   </div>
                 </div>
               </Link>

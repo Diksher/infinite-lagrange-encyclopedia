@@ -23,7 +23,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
       - name: Install dependencies
         run: npm ci
@@ -33,6 +33,10 @@ jobs:
         run: npm run validate
       - name: Run validator unit tests
         run: npm run test:validate
+      - name: Check search index freshness
+        run: |
+          npm run build:search
+          git diff --exit-code -- public/search-index.json
       - name: Typecheck
         run: npm run typecheck
       - name: Build static export for GitHub Pages

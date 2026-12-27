@@ -6,12 +6,17 @@ on:
     paths:
       - 'data-pipeline/**'
       - 'scripts/build-ship-catalog.mjs'
-      - 'src/data/ships.json'
-      - 'src/data/unreleased-ships.json'
+      - 'scripts/build-search-index.mjs'
+      - 'src/data/**'
+      - 'public/search-index.json'
       - '.github/workflows/catalog-pipeline.yml'
 
 permissions:
   contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   catalog:
@@ -22,7 +27,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
       - name: Install dependencies
         run: npm ci
@@ -30,3 +35,7 @@ jobs:
         run: npm run build:catalog
       - name: Ensure generated catalog is committed
         run: git diff --exit-code -- src/data/ships.json src/data/unreleased-ships.json
+      - name: Rebuild search index
+        run: npm run build:search
+      - name: Ensure generated search index is committed
+        run: git diff --exit-code -- public/search-index.json

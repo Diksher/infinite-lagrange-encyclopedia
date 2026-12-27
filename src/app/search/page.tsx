@@ -4,6 +4,7 @@ import { SearchPageClient } from '@/components/SearchPageClient';
 
 export const metadata: Metadata = {
   title: 'Поиск по энциклопедии Infinite Lagrange',
+  alternates: { canonical: '/search/' },
   robots: { index: false, follow: true },
 };
 

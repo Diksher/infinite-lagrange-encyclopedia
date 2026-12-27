@@ -80,21 +80,24 @@ export function ChecklistClient({ phases }: { phases: ChecklistPhase[] }) {
               {phase.tasks.map((task) => {
                 const checked = Boolean(done[task.id]);
                 return (
-                  <li key={task.id} className="flex flex-col gap-1">
+                  <li
+                    key={task.id}
+                    className={`rounded-lg border transition ${
+                      checked
+                        ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-100'
+                        : 'border-slate-800 bg-slate-950/60 text-slate-200 hover:border-sky-400/40'
+                    }`}
+                  >
                     <button
                       onClick={() => toggle(task.id)}
-                      className={`flex w-full items-start gap-3 rounded-lg border px-3.5 py-2.5 text-left text-xs transition ${
-                        checked
-                          ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-100'
-                          : 'border-slate-800 bg-slate-950/60 text-slate-200 hover:border-sky-400/40'
-                      }`}
+                      className="flex w-full items-start gap-3 px-3.5 py-2.5 text-left text-xs"
                     >
                       {checked ? (
                         <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
                       ) : (
                         <Square className="mt-0.5 h-4 w-4 shrink-0 text-slate-500" />
                       )}
-                      <div className="flex-1">
+                      <div className="min-w-0 flex-1">
                         <div className={`font-semibold ${checked ? 'line-through opacity-80' : ''}`}>
                           {task.title}
                         </div>
@@ -113,12 +116,14 @@ export function ChecklistClient({ phases }: { phases: ChecklistPhase[] }) {
                       </span>
                     </button>
                     {task.linkGuideSlug && (
-                      <Link
-                        href={`/guides/${task.linkGuideSlug}/`}
-                        className="ml-8 text-[11px] text-sky-400 hover:underline"
-                      >
-                        Открыть связанный гайд →
-                      </Link>
+                      <div className="border-t border-slate-800/60 px-3.5 py-1.5 pl-10">
+                        <Link
+                          href={`/guides/${task.linkGuideSlug}/`}
+                          className="text-[11px] text-sky-400 hover:underline"
+                        >
+                          Открыть связанный гайд →
+                        </Link>
+                      </div>
                     )}
                   </li>
                 );

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { FACTIONS, getShipBySlug } from '@/data';
+import { getFactionTheme } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { StatusBadge } from '@/components/StatusBadge';
 
@@ -23,44 +24,61 @@ export default function FactionsPage() {
       </div>
 
       <div className="grid gap-5 md:grid-cols-2">
-        {FACTIONS.map((f) => (
-          <article key={f.id} id={f.slug} className="portal-card flex flex-col justify-between rounded-xl p-6">
-            <div className="space-y-3">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="font-mono text-xs text-sky-400">{f.nameEn}</span>
-                <StatusBadge status={f.meta.status} compact />
+        {FACTIONS.map((f) => {
+          const theme = getFactionTheme(f.id);
+          return (
+            <article
+              key={f.id}
+              id={f.slug}
+              className="portal-card relative flex flex-col justify-between overflow-hidden rounded-xl p-6"
+              style={{
+                backgroundImage: `radial-gradient(ellipse 60% 55% at 92% 10%, ${theme.glow}, transparent 70%)`,
+              }}
+            >
+              <span
+                aria-hidden="true"
+                className={`pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r ${theme.bar} to-transparent`}
+              />
+              <div className="space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1.5 font-mono text-xs text-slate-300">
+                    <span className={`h-2 w-2 shrink-0 rounded-full ${theme.dot}`} />
+                    <span>{f.nameEn}</span>
+                  </span>
+                  <StatusBadge status={f.meta.status} compact />
+                </div>
+                <h2 className="text-xl font-bold text-white">{f.nameRu}</h2>
+                <p className="text-xs leading-relaxed text-slate-300">{f.description}</p>
+                <div className="rounded-lg border border-slate-800 bg-slate-950/65 p-3 text-xs text-slate-300">
+                  <strong className="text-sky-300">Специализация:</strong> {f.focus}
+                </div>
               </div>
-              <h2 className="text-xl font-bold text-white">{f.nameRu}</h2>
-              <p className="text-xs leading-relaxed text-slate-300">{f.description}</p>
-              <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs text-slate-300">
-                <strong className="text-sky-300">Специализация:</strong> {f.focus}
-              </div>
-            </div>
-            {f.notableShips.length > 0 && (
-              <div className="mt-4 flex flex-wrap gap-1.5 border-t border-slate-800/70 pt-3">
-                {f.notableShips.map((slug) => {
-                  const ship = getShipBySlug(slug);
-                  return ship ? (
-                    <Link
-                      key={slug}
-                      href={`/ships/${slug}/`}
-                      className="rounded border border-slate-700 bg-slate-950 px-2 py-0.5 text-[11px] text-sky-300 hover:border-sky-400/50"
-                    >
-                      {ship.nameRu}
-                    </Link>
-                  ) : (
-                    <span
-                      key={slug}
-                      className="rounded border border-slate-800 bg-slate-950/50 px-2 py-0.5 text-[11px] text-slate-500"
-                    >
-                      {slug}
-                    </span>
-                  );
-                })}
-              </div>
-            )}
-          </article>
-        ))}
+              {f.notableShips.length > 0 && (
+                <div className="mt-4 flex flex-wrap gap-1.5 border-t border-slate-800/70 pt-3">
+                  {f.notableShips.map((slug) => {
+                    const ship = getShipBySlug(slug);
+                    return ship ? (
+                      <Link
+                        key={slug}
+                        href={`/ships/${slug}/`}
+                        className="rounded border border-slate-700 bg-slate-950 px-2 py-0.5 text-[11px] text-sky-300 transition hover:border-sky-400/50 hover:text-sky-200"
+                      >
+                        {ship.nameRu}
+                      </Link>
+                    ) : (
+                      <span
+                        key={slug}
+                        className="rounded border border-slate-800 bg-slate-950/50 px-2 py-0.5 text-[11px] text-slate-500"
+                      >
+                        {slug}
+                      </span>
+                    );
+                  })}
+                </div>
+              )}
+            </article>
+          );
+        })}
       </div>
     </div>
   );

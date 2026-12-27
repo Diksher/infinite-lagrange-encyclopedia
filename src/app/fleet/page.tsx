@@ -50,7 +50,11 @@ export default function FleetPage() {
             });
 
           return (
-            <article key={b.id} id={b.id} className="portal-card rounded-2xl p-6">
+            <article key={b.id} id={b.id} className="portal-card relative overflow-hidden rounded-2xl p-6">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-sky-400/80 via-cyan-300/40 to-transparent"
+              />
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
@@ -129,7 +133,7 @@ export default function FleetPage() {
                       <span className="text-xs font-semibold text-amber-200">
                         {ps.qty}× {ps.label}
                       </span>
-                      <span className="shrink-0 font-mono text-[10px] text-amber-300">ОК Н/Д</span>
+                      <span className="shrink-0 font-mono text-[10px] tabular-nums text-amber-300">Н/Д</span>
                     </div>
                     {ps.roleNote && <div className="mt-0.5 text-[11px] text-slate-400">{ps.roleNote}</div>}
                   </div>

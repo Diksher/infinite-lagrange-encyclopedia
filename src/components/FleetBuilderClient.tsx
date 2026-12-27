@@ -416,15 +416,19 @@ export function FleetBuilderClient({
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 text-center">
                 <div className="text-[10px] text-slate-400">Мин. скорость круиза</div>
-                <div className="font-mono text-sm font-bold text-sky-300">{analysis.minCruise ?? 'Н/Д'}</div>
+                <div className="font-mono text-sm font-bold tabular-nums text-sky-300">
+                  {analysis.minCruise != null ? analysis.minCruise.toLocaleString('ru-RU') : 'Н/Д'}
+                </div>
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 text-center">
                 <div className="text-[10px] text-slate-400">Мин. варп</div>
-                <div className="font-mono text-sm font-bold text-emerald-300">{analysis.minWarp ?? 'Н/Д'}</div>
+                <div className="font-mono text-sm font-bold tabular-nums text-emerald-300">
+                  {analysis.minWarp != null ? analysis.minWarp.toLocaleString('ru-RU') : 'Н/Д'}
+                </div>
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 text-center">
                 <div className="text-[10px] text-slate-400">Ряды (П / С / З / Т)</div>
-                <div className="font-mono text-sm font-bold text-slate-200">
+                <div className="font-mono text-sm font-bold tabular-nums text-slate-200">
                   {analysis.rowCounts.front}/{analysis.rowCounts.mid}/{analysis.rowCounts.back}/{analysis.rowCounts.utility}
                 </div>
               </div>

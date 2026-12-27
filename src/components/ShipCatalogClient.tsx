@@ -511,7 +511,7 @@ export function ShipCatalogClient({
               onClick={() => setShowAll(true)}
               className="rounded-lg border border-sky-400/50 bg-sky-500/15 px-5 py-2.5 text-sm font-semibold text-sky-200 transition hover:bg-sky-500/25"
             >
-              Показать все {filtered.length} кораблей (ещё {filtered.length - 48})
+              Показать все записи ({filtered.length}) · ещё {filtered.length - 48}
             </button>
           </div>
         )}

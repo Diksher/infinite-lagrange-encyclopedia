@@ -11,6 +11,7 @@ import {
   POOL_LABELS,
   SITE_URL,
   VARIANT_BADGE_STYLES,
+  getFactionTheme,
 } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EntityMetaPanel, StatusBadge } from '@/components/StatusBadge';
@@ -55,12 +56,22 @@ export default async function ShipDetailPage({
   const classInfo = CLASS_META[ship.shipClass];
   const faction = getFactionById(ship.factionId);
   const factionLabel = faction?.nameRu ?? FACTION_LABELS[ship.factionId] ?? ship.factionId;
+  const theme = getFactionTheme(ship.factionId);
   const relatedBuilds = FLEET_BUILDS.filter((b) =>
     b.entries.some((e) => e.shipId === ship.id || e.shipId === ship.slug),
   );
   const relatedModules = MODULES.filter((m) => m.compatibleShips.includes(ship.slug));
   const relatedUpdates = PATCH_UPDATES.filter((u) => u.affectedShipSlugs.includes(ship.slug));
   const relatedMechanics = MECHANICS.filter((m) => m.relatedShips.includes(ship.slug));
+  const relatedSectionCount = [relatedModules, relatedBuilds, relatedUpdates, relatedMechanics].filter(
+    (arr) => arr.length > 0,
+  ).length;
+  const relatedGridCols =
+    relatedSectionCount === 1
+      ? 'grid-cols-1'
+      : relatedSectionCount === 2
+        ? 'md:grid-cols-2'
+        : 'md:grid-cols-2 lg:grid-cols-3';
   const peerShips = SHIPS.filter((s) => s.shipClass === ship.shipClass && s.slug !== ship.slug && (!ship.hullKey || s.hullKey !== ship.hullKey)).slice(0, 4);
   const variantOrder: Record<string, number> = { A: 0, B: 1, C: 2 };
   const siblingVariants = ship.hullKey
@@ -96,15 +107,25 @@ export default async function ShipDetailPage({
       />
 
       {/* Header Card */}
-      <section className="portal-card rounded-2xl p-6">
+      <section
+        className="portal-card relative overflow-hidden rounded-2xl p-5 sm:p-6"
+        style={{
+          backgroundImage: `radial-gradient(ellipse 55% 65% at 88% 35%, ${theme.glow}, transparent 70%)`,
+        }}
+      >
+        <span
+          aria-hidden="true"
+          className={`pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r ${theme.bar} to-transparent`}
+        />
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-start">
-          <div className="max-w-2xl space-y-3">
+          <div className="min-w-0 max-w-2xl space-y-3">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] uppercase text-sky-300">
+              <span className="rounded bg-slate-800/90 px-2 py-0.5 font-mono text-[11px] uppercase text-sky-300">
                 {classInfo.labelRu}
               </span>
-              <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-slate-300">
-                {factionLabel}
+              <span className="inline-flex items-center gap-1.5 rounded bg-slate-800/90 px-2 py-0.5 font-mono text-[11px] text-slate-200">
+                <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${theme.dot}`} />
+                <span>{factionLabel}</span>
               </span>
               <span className="rounded border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
                 F2P {ship.f2pRating}
@@ -123,22 +144,22 @@ export default async function ShipDetailPage({
               )}
               <StatusBadge status={ship.meta.status} />
             </div>
-            <h1 className="text-2xl font-bold text-white sm:text-4xl">{ship.nameRu}</h1>
-            <div className="font-mono text-sm text-slate-400">
+            <h1 className="text-2xl font-bold tracking-tight text-white sm:text-4xl">{ship.nameRu}</h1>
+            <div className="font-mono text-xs text-slate-400 sm:text-sm">
               EN: {ship.nameEn} · Вариант: {ship.variantRu} ({ship.variantEn})
             </div>
             <p className="text-sm leading-relaxed text-slate-300">{ship.verdict}</p>
             <div className="flex flex-wrap gap-3 pt-1">
               <Link
                 href={`/tools/builder/?add=${ship.slug}`}
-                className="inline-flex items-center gap-2 rounded-lg bg-sky-500 px-4 py-2 text-xs font-semibold text-slate-950 hover:bg-sky-400"
+                className="inline-flex items-center gap-2 rounded-lg bg-sky-500 px-4 py-2 text-xs font-semibold text-slate-950 transition hover:bg-sky-400"
               >
                 <Wrench className="h-3.5 w-3.5" />
                 Добавить во флот
               </Link>
               <Link
                 href={`/tools/compare/?ships=${ship.slug}`}
-                className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900 px-4 py-2 text-xs font-semibold text-slate-200 hover:border-sky-400/50"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/90 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-sky-400/50 hover:text-white"
               >
                 <GitCompare className="h-3.5 w-3.5 text-sky-400" />
                 Сравнить
@@ -146,14 +167,14 @@ export default async function ShipDetailPage({
             </div>
           </div>
 
-          <div className="w-full max-w-sm shrink-0 rounded-xl border border-slate-800 bg-slate-950/70 p-3">
+          <div className="w-full max-w-sm shrink-0 rounded-xl border border-slate-800/90 bg-slate-950/75 p-3">
             <ShipVisual
               imageUrl={ship.imageUrl}
               imageSourceUrl={ship.imageSourceUrl}
               alt={`${ship.nameRu} (${ship.nameEn})`}
               shipClass={ship.shipClass}
               factionId={ship.factionId}
-          size="detail"
+              size="detail"
             />
           </div>
         </div>
@@ -196,11 +217,17 @@ export default async function ShipDetailPage({
                 >
                   <div className="flex items-center justify-between gap-2">
                     <span
-                      className={`rounded border px-2 py-0.5 font-mono text-[11px] font-bold ${VARIANT_BADGE_STYLES[v.variantCode ?? 'A'] ?? ''}`}
+                      className={`rounded border px-2 py-0.5 font-mono text-[11px] font-bold ${
+                        v.variantCode
+                          ? (VARIANT_BADGE_STYLES[v.variantCode] ?? 'border-slate-700 bg-slate-800 text-slate-300')
+                          : 'border-slate-700 bg-slate-800/80 text-slate-300'
+                      }`}
                     >
-                      Тип {v.variantCode ?? '—'}
+                      {v.variantCode
+                        ? `Тип ${v.variantCode}`
+                        : (CATALOG_STATUS_LABELS[v.catalogStatus] ?? 'Вариант')}
                     </span>
-                    <span className="font-mono text-[11px] text-amber-300">
+                    <span className="font-mono text-[11px] tabular-nums text-amber-300">
                       {v.cp ?? 'Н/Д'} ОК
                     </span>
                   </div>
@@ -223,11 +250,13 @@ export default async function ShipDetailPage({
           <div className="overflow-x-auto rounded-xl border border-slate-800/90">
             <table className="w-full min-w-[520px] border-collapse text-left text-xs">
               <thead>
-                <tr className="border-b border-slate-800 bg-slate-950/80">
-                  <th className="p-3 font-mono text-[11px] uppercase text-slate-400">Параметр</th>
+                <tr className="border-b border-slate-800 bg-slate-950/90">
+                  <th className="sticky left-0 z-10 bg-slate-950/95 p-3 font-mono text-[11px] uppercase text-slate-400">
+                    Параметр
+                  </th>
                   {siblingVariants.map((v) => (
                     <th key={v.slug} className={`p-3 ${v.slug === ship.slug ? 'text-sky-300' : 'text-white'}`}>
-                      Тип {v.variantCode} · {v.variantRu}
+                      {v.variantCode ? `Тип ${v.variantCode} · ` : ''}{v.variantRu}
                     </th>
                   ))}
                 </tr>
@@ -257,7 +286,9 @@ export default async function ShipDetailPage({
                       : null;
                   return (
                     <tr key={row.label} className="border-b border-slate-800/60 hover:bg-slate-900/40">
-                      <td className="p-3 font-medium text-slate-300">{row.label}</td>
+                      <td className="sticky left-0 z-10 bg-[#070d17]/95 p-3 font-medium text-slate-300">
+                        {row.label}
+                      </td>
                       {siblingVariants.map((v) => {
                         const val = row.fn(v);
                         const isBest = best !== null && typeof val === 'number' && val === best;
@@ -293,25 +324,27 @@ export default async function ShipDetailPage({
           <h2 className="mb-4 text-lg font-bold text-white">Базовые характеристики</h2>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             {[
-              { label: 'Очки командования (ОК)', value: ship.cp !== null ? String(ship.cp) : 'Н/Д' },
-              { label: 'Прочность корпуса (HP)', value: ship.hp !== null ? ship.hp.toLocaleString('ru-RU') : 'Н/Д' },
-              { label: 'Физическая броня', value: ship.armor !== null ? String(ship.armor) : 'Н/Д' },
-              { label: 'Сопрот. энергии (%)', value: ship.energyResistancePct !== null ? `${ship.energyResistancePct}%` : 'Н/Д' },
-              { label: 'Скорость круиза', value: ship.cruise != null ? String(ship.cruise) : 'Н/Д' },
-              { label: 'Скорость варпа', value: ship.warp != null ? String(ship.warp) : 'Н/Д' },
-              { label: 'Ряд построения', value: ROW_LABEL[ship.row] ?? ship.row },
-              { label: 'Хранилище / трюм', value: ship.storage ? ship.storage.toLocaleString('ru-RU') : '—' },
-              { label: 'Пул чертежей', value: ship.blueprintPool },
-              { label: 'Анти-корабль (огневая мощь)', value: ship.antiShip != null ? ship.antiShip.toLocaleString('ru-RU') : 'Н/Д' },
-              { label: 'ПВО (Anti-Air)', value: ship.antiAir != null ? ship.antiAir.toLocaleString('ru-RU') : 'Н/Д' },
-              { label: 'Осада (Siege)', value: ship.siege != null ? ship.siege.toLocaleString('ru-RU') : 'Н/Д' },
+              { label: 'Очки командования (ОК)', value: ship.cp !== null ? ship.cp.toLocaleString('ru-RU') : 'Н/Д', tone: 'text-amber-300' },
+              { label: 'Прочность корпуса (HP)', value: ship.hp !== null ? ship.hp.toLocaleString('ru-RU') : 'Н/Д', tone: 'text-white' },
+              { label: 'Физическая броня', value: ship.armor !== null ? ship.armor.toLocaleString('ru-RU') : 'Н/Д', tone: 'text-slate-100' },
+              { label: 'Сопрот. энергии (%)', value: ship.energyResistancePct !== null ? `${ship.energyResistancePct}%` : 'Н/Д', tone: 'text-cyan-300' },
+              { label: 'Скорость круиза', value: ship.cruise != null ? ship.cruise.toLocaleString('ru-RU') : 'Н/Д', tone: 'text-slate-100' },
+              { label: 'Скорость варпа', value: ship.warp != null ? ship.warp.toLocaleString('ru-RU') : 'Н/Д', tone: 'text-slate-100' },
+              { label: 'Ряд построения', value: ROW_LABEL[ship.row] ?? ship.row, tone: 'text-sky-300' },
+              { label: 'Хранилище / трюм', value: ship.storage ? ship.storage.toLocaleString('ru-RU') : '—', tone: 'text-slate-200' },
+              { label: 'Пул чертежей', value: POOL_LABELS[ship.pool] ?? ship.blueprintPool, tone: 'text-slate-200' },
+              { label: 'Анти-корабль (огн. мощь)', value: ship.antiShip != null ? ship.antiShip.toLocaleString('ru-RU') : 'Н/Д', tone: 'text-emerald-300' },
+              { label: 'ПВО (Anti-Air)', value: ship.antiAir != null ? ship.antiAir.toLocaleString('ru-RU') : 'Н/Д', tone: 'text-sky-300' },
+              { label: 'Осада (Siege)', value: ship.siege != null ? ship.siege.toLocaleString('ru-RU') : 'Н/Д', tone: 'text-amber-200' },
             ].map((st) => (
               <div
                 key={st.label}
-                className="rounded-lg border border-slate-800/80 bg-slate-950/60 p-3"
+                className="rounded-lg border border-slate-800/80 bg-slate-950/65 p-3"
               >
                 <div className="text-[11px] text-slate-400">{st.label}</div>
-                <div className="mt-1 font-mono text-sm font-semibold text-white">{st.value}</div>
+                <div className={`mt-1 font-mono text-sm font-semibold tabular-nums ${st.value === 'Н/Д' || st.value === '—' ? 'text-slate-500' : st.tone}`}>
+                  {st.value}
+                </div>
               </div>
             ))}
           </div>
@@ -379,9 +412,14 @@ export default async function ShipDetailPage({
             {ship.tpPriority.length > 0 ? (
               <>
                 <h2 className="mb-3 text-base font-bold text-white">Приоритет прокачки TP</h2>
-                <ol className="list-decimal space-y-1.5 pl-4 text-xs text-slate-300">
+                <ol className="space-y-2 text-xs text-slate-300">
                   {ship.tpPriority.map((step, idx) => (
-                    <li key={idx}>{step}</li>
+                    <li key={idx} className="flex items-start gap-2.5">
+                      <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded border border-sky-400/30 bg-sky-500/10 font-mono text-[10px] font-bold tabular-nums text-sky-300">
+                        {String(idx + 1).padStart(2, '0')}
+                      </span>
+                      <span className="leading-relaxed">{step.replace(/^\d+\.\s*/, '')}</span>
+                    </li>
                   ))}
                 </ol>
               </>
@@ -458,8 +496,8 @@ export default async function ShipDetailPage({
       <EntityMetaPanel meta={ship.meta} />
 
       {/* Linked Modules / Builds / Updates / Mechanics */}
-      {(relatedModules.length > 0 || relatedBuilds.length > 0 || relatedUpdates.length > 0 || relatedMechanics.length > 0) && (
-        <section className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {relatedSectionCount > 0 && (
+        <section className={`grid gap-6 ${relatedGridCols}`}>
           {relatedModules.length > 0 && (
             <div className="portal-card rounded-xl p-5">
               <div className="mb-3 flex items-center justify-between gap-2">
@@ -553,15 +591,41 @@ export default async function ShipDetailPage({
         <section className="space-y-3">
           <h2 className="text-lg font-bold text-white">Другие {classInfo.pluralRu.toLowerCase()}</h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {peerShips.map((p) => (
-              <Link key={p.slug} href={`/ships/${p.slug}/`} className="portal-card group rounded-xl p-3">
-                <ShipVisual imageUrl={p.imageUrl} alt={p.nameRu} shipClass={p.shipClass} size="card" />
-                <div className="mt-2 text-sm font-semibold text-white group-hover:text-sky-300">{p.nameRu}</div>
-                <div className="mt-0.5 font-mono text-[11px] text-slate-400">
-                  ОК: {p.cp ?? 'Н/Д'} · F2P {p.f2pRating}
-                </div>
-              </Link>
-            ))}
+            {peerShips.map((p) => {
+              const pTheme = getFactionTheme(p.factionId);
+              return (
+                <Link
+                  key={p.slug}
+                  href={`/ships/${p.slug}/`}
+                  className="portal-card group relative flex min-w-0 flex-col justify-between overflow-hidden rounded-xl p-3"
+                >
+                  <span
+                    aria-hidden="true"
+                    className={`pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r ${pTheme.bar} to-transparent`}
+                  />
+                  <div>
+                    <ShipVisual
+                      imageUrl={p.imageUrl}
+                      alt={p.nameRu}
+                      shipClass={p.shipClass}
+                      factionId={p.factionId}
+                      size="card"
+                    />
+                    <div className="mt-2.5 flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                      <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${pTheme.dot}`} />
+                      <span className="truncate">{FACTION_LABELS[p.factionId] ?? p.factionId}</span>
+                    </div>
+                    <div className="mt-1 line-clamp-2 min-h-[2.4rem] text-sm font-semibold leading-snug text-white group-hover:text-sky-300">
+                      {p.nameRu}
+                    </div>
+                  </div>
+                  <div className="mt-2 flex items-center justify-between border-t border-slate-800/70 pt-2 font-mono text-[11px] tabular-nums text-slate-400">
+                    <span>ОК: <strong className="text-amber-300">{p.cp ?? 'Н/Д'}</strong></span>
+                    <span className="text-slate-300">F2P {p.f2pRating}</span>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
         </section>
       )}

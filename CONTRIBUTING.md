@@ -21,6 +21,7 @@ npm audit --audit-level=moderate
 npm run validate
 npm run test:validate
 npm run typecheck
+npm run lint
 npm run build:catalog
 git diff --exit-code -- src/data/ships.json src/data/unreleased-ships.json
 npm run build:search

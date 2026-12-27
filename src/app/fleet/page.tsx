@@ -24,7 +24,7 @@ export default function FleetPage() {
         <div>
           <h1 className="text-2xl font-bold text-white sm:text-3xl">Готовые сборки флота</h1>
           <p className="mt-2 max-w-3xl text-sm text-slate-400">
-            Проверенные шаблоны флотов с объяснением роли каждого корабля и актуальными лимитами CP. Любую сборку можно сразу открыть в конструкторе и адаптировать под свой ангар.
+            Проверенные шаблоны флотов с объяснением роли каждого корабля и актуальными лимитами ОК. Любую сборку можно сразу открыть в конструкторе и адаптировать под свой ангар.
           </p>
         </div>
         <Link
@@ -59,7 +59,7 @@ export default function FleetPage() {
                     </span>
                     <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-amber-300">
                       {totalCp}
-                      {hasUnknownCp ? '+' : ''} / {b.cpCap} CP
+                      {hasUnknownCp ? '+' : ''} / {b.cpCap} ОК
                     </span>
                     <StatusBadge status={b.meta.status} compact />
                   </div>
@@ -112,7 +112,7 @@ export default function FleetPage() {
                             {sl.qty}× {ship.nameRu}
                           </span>
                           <span className="shrink-0 font-mono text-[11px] text-amber-300">
-                            {ship.cp !== null ? `${ship.cp * sl.qty} CP` : 'Н/Д'}
+                            {ship.cp !== null ? `${ship.cp * sl.qty} ОК` : 'Н/Д'}
                           </span>
                         </div>
                         {sl.roleNote && <div className="mt-0.5 truncate text-[11px] text-slate-400">{sl.roleNote}</div>}
@@ -129,7 +129,7 @@ export default function FleetPage() {
                       <span className="text-xs font-semibold text-amber-200">
                         {ps.qty}× {ps.label}
                       </span>
-                      <span className="shrink-0 font-mono text-[10px] text-amber-300">CP Н/Д</span>
+                      <span className="shrink-0 font-mono text-[10px] text-amber-300">ОК Н/Д</span>
                     </div>
                     {ps.roleNote && <div className="mt-0.5 text-[11px] text-slate-400">{ps.roleNote}</div>}
                   </div>

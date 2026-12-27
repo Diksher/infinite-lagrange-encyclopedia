@@ -19,6 +19,20 @@ export function StatusBadge({ status, compact = false }: { status: VerificationS
   );
 }
 
+const FIELD_LABELS: Record<string, string> = {
+  cp: 'ОК',
+  hp: 'HP',
+  armor: 'Броня',
+  warp: 'Варп',
+  cruise: 'Круиз',
+  antiShip: 'П/кор.',
+  antiAir: 'ПВО',
+  siege: 'Осада',
+  energyResistancePct: 'Сопрот. энергии',
+};
+
+const formatField = (field: string) => FIELD_LABELS[field] ?? field.toUpperCase();
+
 export function EntityMetaPanel({ meta }: { meta: EntityMeta }) {
   const sources = getSources(meta.sourceIds);
   return (
@@ -45,7 +59,7 @@ export function EntityMetaPanel({ meta }: { meta: EntityMeta }) {
             >
               <div className="mb-1 flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider">
                 <AlertTriangle className="h-3.5 w-3.5" />
-                {c.resolved ? `Расхождение источников (исправлено · поле: ${c.field})` : `Требует проверки (конфликт · поле: ${c.field})`}
+                {c.resolved ? `Расхождение источников (исправлено · поле: ${formatField(c.field)})` : `Требует проверки (конфликт · поле: ${formatField(c.field)})`}
               </div>
               <p>{c.summary}</p>
             </div>
@@ -66,7 +80,7 @@ export function EntityMetaPanel({ meta }: { meta: EntityMeta }) {
               >
                 <span className="font-mono text-slate-400">{r.effectiveDate}</span>
                 <span className="font-mono font-semibold text-amber-300">
-                  {r.field.toUpperCase()}: {String(r.oldValue ?? '—')} → {String(r.newValue ?? '—')}
+                  {formatField(r.field)}: {String(r.oldValue ?? '—')} → {String(r.newValue ?? '—')}
                 </span>
                 <span className="text-slate-300">{r.reason}</span>
               </div>

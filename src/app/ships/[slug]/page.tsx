@@ -6,6 +6,7 @@ import { FLEET_BUILDS, MECHANICS, MODULES, PATCH_UPDATES, SHIPS, getFactionById,
 import {
   CATALOG_STATUS_LABELS,
   CLASS_META,
+  CONFIDENCE_LABELS,
   FACTION_LABELS,
   POOL_LABELS,
   SITE_URL,
@@ -36,7 +37,7 @@ export async function generateMetadata({
   if (!ship) return {};
   return {
     title: `${ship.nameRu} (${ship.nameEn}) — характеристики, роль, сборки`,
-    description: `${ship.nameRu} (${ship.nameEn}) в Infinite Lagrange: класс ${CLASS_META[ship.shipClass]?.labelRu}, CP ${ship.cp ?? 'Н/Д'}, роль «${ship.role}», плюсы/минусы и статус достоверности.`,
+    description: `${ship.nameRu} (${ship.nameEn}) в Infinite Lagrange: класс ${CLASS_META[ship.shipClass]?.labelRu}, ОК ${ship.cp ?? 'Н/Д'}, роль «${ship.role}», плюсы/минусы и статус достоверности.`,
     alternates: { canonical: `/ships/${ship.slug}/` },
     ...(ship.imageUrl ? { openGraph: { images: [{ url: ship.imageUrl, alt: ship.nameRu }] } } : {}),
   };
@@ -199,7 +200,7 @@ export default async function ShipDetailPage({
                       Тип {v.variantCode ?? '—'}
                     </span>
                     <span className="font-mono text-[11px] text-amber-300">
-                      {v.cp ?? 'Н/Д'} CP
+                      {v.cp ?? 'Н/Д'} ОК
                     </span>
                   </div>
                   <div className="mt-2 text-sm font-semibold text-white">
@@ -232,10 +233,10 @@ export default async function ShipDetailPage({
               </thead>
               <tbody>
                 {[
-                  { label: 'Очки командования (CP)', fn: (v: typeof ship) => v.cp, higherBetter: false },
+                  { label: 'Очки командования (ОК)', fn: (v: typeof ship) => v.cp, higherBetter: false },
                   { label: 'Прочность (HP)', fn: (v: typeof ship) => v.hp, higherBetter: true },
                   { label: 'Физическая броня', fn: (v: typeof ship) => v.armor, higherBetter: true },
-                  { label: 'HP на 1 CP', fn: (v: typeof ship) => (v.hp && v.cp ? Math.round(v.hp / v.cp) : null), higherBetter: true },
+                  { label: 'HP на 1 ОК', fn: (v: typeof ship) => (v.hp && v.cp ? Math.round(v.hp / v.cp) : null), higherBetter: true },
                   { label: 'Скорость круиза', fn: (v: typeof ship) => v.cruise ?? null, higherBetter: true },
                   { label: 'Скорость варпа', fn: (v: typeof ship) => v.warp ?? null, higherBetter: true },
                   { label: 'Анти-корабль (огн. мощь)', fn: (v: typeof ship) => v.antiShip ?? null, higherBetter: true },
@@ -291,7 +292,7 @@ export default async function ShipDetailPage({
           <h2 className="mb-4 text-lg font-bold text-white">Базовые характеристики</h2>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             {[
-              { label: 'Очки командования (CP)', value: ship.cp !== null ? String(ship.cp) : 'Н/Д' },
+              { label: 'Очки командования (ОК)', value: ship.cp !== null ? String(ship.cp) : 'Н/Д' },
               { label: 'Прочность корпуса (HP)', value: ship.hp !== null ? ship.hp.toLocaleString('ru-RU') : 'Н/Д' },
               { label: 'Физическая броня', value: ship.armor !== null ? String(ship.armor) : 'Н/Д' },
               { label: 'Сопрот. энергии (%)', value: ship.energyResistancePct !== null ? `${ship.energyResistancePct}%` : 'Н/Д' },
@@ -397,7 +398,9 @@ export default async function ShipDetailPage({
                   </div>
                   <div className="flex items-center justify-between gap-2">
                     <dt className="text-slate-400">Уверенность</dt>
-                    <dd className="font-mono text-emerald-300">{ship.provenance.confidence}</dd>
+                    <dd className="font-mono text-emerald-300">
+                      {CONFIDENCE_LABELS[ship.provenance.confidence] ?? ship.provenance.confidence}
+                    </dd>
                   </div>
                   <div className="flex items-center justify-between gap-2">
                     <dt className="text-slate-400">RU-локализация</dt>
@@ -554,7 +557,7 @@ export default async function ShipDetailPage({
                 <ShipVisual imageUrl={p.imageUrl} alt={p.nameRu} shipClass={p.shipClass} size="card" />
                 <div className="mt-2 text-sm font-semibold text-white group-hover:text-sky-300">{p.nameRu}</div>
                 <div className="mt-0.5 font-mono text-[11px] text-slate-400">
-                  CP: {p.cp ?? 'Н/Д'} · F2P {p.f2pRating}
+                  ОК: {p.cp ?? 'Н/Д'} · F2P {p.f2pRating}
                 </div>
               </Link>
             ))}

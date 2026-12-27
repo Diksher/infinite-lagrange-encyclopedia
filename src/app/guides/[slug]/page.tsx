@@ -77,7 +77,7 @@ export default async function GuideDetailPage({
         <h1 className="text-2xl font-bold text-white sm:text-3xl">{guide.title}</h1>
         <p className="mt-3 text-sm leading-relaxed text-slate-300">{guide.summary}</p>
         <p className="mt-2 text-[11px] text-slate-500">
-          Подсказка: подчёркнутые термины (например, CP, TP, F2P, БК) кликабельны — нажмите, чтобы увидеть короткое пояснение.
+          Подсказка: подчёркнутые термины (например, ОК, TP, F2P, БК) кликабельны — нажмите, чтобы увидеть короткое пояснение.
         </p>
 
         <div className="mt-6 space-y-6">

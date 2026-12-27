@@ -305,9 +305,9 @@ export function ShipCatalogClient({
               className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 outline-none focus:border-sky-400"
             >
               <option value="tier">Сортировка: Тир</option>
-              <option value="cp">Сортировка: CP ↓</option>
+              <option value="cp">Сортировка: ОК ↓</option>
               <option value="hp">Сортировка: HP ↓</option>
-              <option value="hpPerCp">Сортировка: HP / CP ↓</option>
+              <option value="hpPerCp">Сортировка: HP / ОК ↓</option>
               <option value="warp">Сортировка: Варп ↓</option>
               <option value="antiShip">Сортировка: Анти-корабль ↓</option>
               <option value="name">Сортировка: А–Я</option>
@@ -445,7 +445,7 @@ export function ShipCatalogClient({
 
                 <div className="mt-3 grid grid-cols-3 gap-2 rounded-lg border border-slate-800/80 bg-slate-950/60 p-2 text-center font-mono text-[11px]">
                   <div>
-                    <div className="text-[10px] text-slate-500">CP</div>
+                    <div className="text-[10px] text-slate-500">ОК</div>
                     <div className="font-bold text-amber-300">{s.cp ?? 'Н/Д'}</div>
                   </div>
                   <div>

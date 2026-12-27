@@ -62,7 +62,7 @@ export default function ShipsPage() {
           <table className="w-full min-w-[640px] border-collapse text-left text-xs">
             <thead>
               <tr className="border-b border-slate-800 text-[11px] uppercase tracking-wider text-slate-400">
-                <th className="py-2 pr-3">Название (EN, RU требует проверки)</th>
+                <th className="py-2 pr-3">Название (RU предварительно / EN)</th>
                 <th className="py-2 pr-3">Класс</th>
                 <th className="py-2 pr-3">Фракция</th>
                 <th className="py-2">Источник / примечание</th>
@@ -71,7 +71,10 @@ export default function ShipsPage() {
             <tbody className="divide-y divide-slate-800/60">
               {UNRELEASED_SHIPS.map((u) => (
                 <tr key={u.slug}>
-                  <td className="py-2 pr-3 font-medium text-slate-200">{u.nameEn}</td>
+                  <td className="py-2 pr-3">
+                    <div className="font-medium text-slate-200">{u.nameRu ?? u.nameEn}</div>
+                    {u.nameRu && <div className="font-mono text-[10px] text-slate-500">{u.nameEn}</div>}
+                  </td>
                   <td className="py-2 pr-3 text-slate-400">{CLASS_META[u.shipClass]?.labelRu ?? u.shipClass}</td>
                   <td className="py-2 pr-3 text-slate-400">{FACTION_LABELS[u.factionId] ?? u.factionId}</td>
                   <td className="py-2 text-slate-400">{u.sourceNote}</td>

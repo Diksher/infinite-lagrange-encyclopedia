@@ -704,7 +704,7 @@
     "id": "kccpv2-integrated",
     "slug": "kccpv2-integrated",
     "code": "KCCPV2.0",
-    "nameRu": "KCCPV2.0 — Лёгкий крейсер",
+    "nameRu": "KCCPV2.0 — Универсальный лёгкий крейсер",
     "nameEn": "KCCPV2.0 — Light Attack Cruiser",
     "variantRu": "Интегрированный (A)",
     "variantEn": "Integrated Type (A)",
@@ -1101,7 +1101,7 @@
       "conflicts": [
         {
           "field": "cp",
-          "summary": "Обновлён CP с 35 до 32 (актуальный BWIKI; инфобокс Fandom пуст).",
+          "summary": "Обновлён ОК с 35 до 32 (актуальный BWIKI; инфобокс Fandom пуст).",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
@@ -1116,7 +1116,7 @@
           "newValue": 32,
           "effectiveDate": "2026-12-26",
           "sourceId": "bwiki-ships",
-          "reason": "CP: обновлено по актуальным данным BWIKI (сверка 2026-12-26)."
+          "reason": "ОК: обновлено по актуальным данным BWIKI (сверка 2026-12-26)."
         },
         {
           "field": "energyResistancePct",
@@ -2043,7 +2043,7 @@
     "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Ruby",
     "hullKey": "ruby",
     "variantCode": "A",
-    "variantAdvice": "Физический рельсотрон — дешевле по CP и хорош по целям со слабой бронёй.",
+    "variantAdvice": "Физический рельсотрон — дешевле по ОК и хорош по целям со слабой бронёй.",
     "catalogStatus": "active",
     "pool": "re",
     "releaseDate": "2021-04-14",
@@ -3237,7 +3237,7 @@
       "conflicts": [
         {
           "field": "cp",
-          "summary": "Исправлен CP: кластерный вариант (B) стоит 18 CP (BWIKI), тогда как 20 CP относится к Heavy Torpedo (A).",
+          "summary": "Исправлен ОК: кластерный вариант (B) стоит 18 ОК (BWIKI), тогда как 20 ОК относится к Heavy Torpedo (A).",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
@@ -3252,7 +3252,7 @@
           "newValue": 18,
           "effectiveDate": "2026-12-26",
           "sourceId": "bwiki-ships",
-          "reason": "CP: обновлено по актуальным данным BWIKI (сверка 2026-12-26)."
+          "reason": "ОК: обновлено по актуальным данным BWIKI (сверка 2026-12-26)."
         },
         {
           "field": "hp",
@@ -3403,7 +3403,7 @@
       "conflicts": [
         {
           "field": "cp",
-          "summary": "Исправлен CP: базовый Heavy Cruiser стоит 18 CP (BWIKI и Fandom), а 20 CP относится к Cannon/Defensive.",
+          "summary": "Исправлен ОК: базовый Heavy Cruiser стоит 18 ОК (BWIKI и Fandom), а 20 ОК относится к Cannon/Defensive.",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
@@ -3418,7 +3418,7 @@
           "newValue": 18,
           "effectiveDate": "2026-12-26",
           "sourceId": "bwiki-ships",
-          "reason": "CP: обновлено по актуальным данным BWIKI (сверка 2026-12-26)."
+          "reason": "ОК: обновлено по актуальным данным BWIKI (сверка 2026-12-26)."
         },
         {
           "field": "antiShip",
@@ -7035,7 +7035,7 @@
       "conflicts": [
         {
           "field": "hp",
-          "summary": "Разрешено: ошибка копипасты в инфобоксе Fandom (185 720 HP принадлежит Shield of Plutus). BWIKI (TE и NPC), NamuWiki (2026-07-06) и сводная таблица /wiki/Battlecruiser на самом Fandom единогласно подтверждают 136 510 HP / 30 CP / 90 armor (TE) / 15% eRes.",
+          "summary": "Разрешено: ошибка копипасты в инфобоксе Fandom (185 720 HP принадлежит Shield of Plutus). BWIKI (TE и NPC), NamuWiki (2026-07-06) и сводная таблица /wiki/Battlecruiser на самом Fandom единогласно подтверждают 136 510 HP / 30 ОК / 90 armor (TE) / 15% eRes.",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
@@ -7429,7 +7429,7 @@
     "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus_-_Pulse_Cannon_Destroyer",
     "hullKey": "taurus",
     "variantCode": "A",
-    "variantAdvice": "Энергетическая импульсная пушка (11 CP с 25.06.2024) — игнорирует броню, отлично бьёт эсминцы и крейсеры.",
+    "variantAdvice": "Энергетическая импульсная пушка (11 ОК с 25.06.2024) — игнорирует броню, отлично бьёт эсминцы и крейсеры.",
     "catalogStatus": "active",
     "pool": "permanent",
     "releaseDate": "2021-08-18",
@@ -7607,7 +7607,7 @@
     "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/Taurus",
     "hullKey": "taurus",
     "variantCode": "B",
-    "variantAdvice": "Штурмовая конфигурация (11 CP с 25.06.2024) — иная специализация залпа и целей; сравните HP/урон ниже.",
+    "variantAdvice": "Штурмовая конфигурация (11 ОК с 25.06.2024) — иная специализация залпа и целей; сравните HP/урон ниже.",
     "catalogStatus": "active",
     "pool": "permanent",
     "releaseDate": "2021-08-18",
@@ -7852,7 +7852,7 @@
     "imageSourceUrl": "https://infinite-lagrange.fandom.com/wiki/File:GuardianVarBHolographic.png",
     "hullKey": "guardian",
     "variantCode": "B",
-    "variantAdvice": "Несёт 2 корвета — даёт больше атакующей мощи вместо ремонтных БПЛА (14 CP с 25.06.2024).",
+    "variantAdvice": "Несёт 2 корвета — даёт больше атакующей мощи вместо ремонтных БПЛА (14 ОК с 25.06.2024).",
     "catalogStatus": "active",
     "pool": "permanent",
     "releaseDate": "2021-04-14",
@@ -7963,7 +7963,7 @@
         },
         {
           "field": "cp",
-          "summary": "Разрешено: в исходном seed были смешаны имя/роль Variant A (Heavy Aircraft, 20 CP) со статами Variant B (Heavy Cannon, 18 CP / 11 700 AS / 535 AA / 1 803 siege). BWIKI и Fandom единогласно подтверждают Variant A = 20 CP / 76 190 HP / 50 arm / 10% eRes / 3 000 AS / 1 500 AA; Variant B выделен отдельной записью jaeger-heavy-cannon-cruiser.",
+          "summary": "Разрешено: в исходном seed были смешаны имя/роль Variant A (Heavy Aircraft, 20 ОК) со статами Variant B (Heavy Cannon, 18 ОК / 11 700 AS / 535 AA / 1 803 siege). BWIKI и Fandom единогласно подтверждают Variant A = 20 ОК / 76 190 HP / 50 arm / 10% eRes / 3 000 AS / 1 500 AA; Variant B выделен отдельной записью jaeger-heavy-cannon-cruiser.",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
@@ -7978,7 +7978,7 @@
           "newValue": 20,
           "effectiveDate": "2026-12-26",
           "sourceId": "bwiki-ships",
-          "reason": "CP: обновлено по актуальным данным BWIKI (сверка 2026-12-26)."
+          "reason": "ОК: обновлено по актуальным данным BWIKI (сверка 2026-12-26)."
         },
         {
           "field": "energyResistancePct",
@@ -8204,9 +8204,9 @@
     "id": "kccpv2-railgun",
     "slug": "kccpv2-railgun",
     "code": "KCCP",
-    "nameRu": "KCCPV2.0 — Лёгкий крейсер",
+    "nameRu": "KCCPV2.0 — Рельсотронный лёгкий крейсер",
     "nameEn": "KCCPV2.0 — Railgun Light Cruiser",
-    "variantRu": "KCCPV2.0 — Рельсотронный (B)",
+    "variantRu": "Рельсотронный (B)",
     "variantEn": "KCCPV2.0 — Railgun (B)",
     "aliases": [
       "kccp",
@@ -8397,7 +8397,7 @@
         },
         {
           "field": "cp",
-          "summary": "Разрешено: Fandom объединяет все 3 варианта XT-20 с устаревшими 51 120 HP. Отдельная страница BWIKI XT-20 Support (TE) подтверждает Variant C: 14 CP, 57 510 HP, 50 arm, 10% eRes, 4 608 AA (варианты Escort/Aircraft стоят 18 CP по патчу 2024-06-25).",
+          "summary": "Разрешено: Fandom объединяет все 3 варианта XT-20 с устаревшими 51 120 HP. Отдельная страница BWIKI XT-20 Support (TE) подтверждает Variant C: 14 ОК, 57 510 HP, 50 arm, 10% eRes, 4 608 AA (варианты Escort/Aircraft стоят 18 ОК по патчу 2024-06-25).",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"
@@ -8489,7 +8489,7 @@
     "f2pRating": "A",
     "starterGuaranteed": false,
     "role": "Мобильная база ремонта и производства (макс. 90% скорости базы)",
-    "verdict": "Обязательный вспомогательный корабль в кластере Angulum (выдаётся на старте NOMA) и ценный саппорт в стандартных системах. Максимум 1 вспомогательный корабль на флот. Точные числовые ТТХ CP/HP/Броня на Wiki отсутствуют и помечены к проверке в клиенте.",
+    "verdict": "Обязательный вспомогательный корабль в кластере Angulum (выдаётся на старте NOMA) и ценный саппорт в стандартных системах. Максимум 1 вспомогательный корабль на флот. Точные числовые ТТХ ОК/HP/Броня на Wiki отсутствуют и помечены к проверке в клиенте.",
     "tpPriority": [
       "1. Скорость ремонта (до 90% базы)",
       "2. Производственные линии и вместимость self-held"
@@ -8502,7 +8502,7 @@
     "cons": [
       "Лимит строго 1 вспомогательный корабль на флот",
       "Недоступен в стартовом сервере Dawn (Phase I)",
-      "Числовые ТТХ CP/HP/Armor требуют проверки в клиенте игры"
+      "Числовые ТТХ ОК/HP/Броня требуют проверки в клиенте игры"
     ],
     "meta": {
       "status": "community_tested",
@@ -8600,7 +8600,7 @@
     "f2pRating": "S",
     "starterGuaranteed": false,
     "role": "Тяжёлый мобильный завод и ремонтная база (макс. 110% скорости базы!)",
-    "verdict": "Более мощная боевая версия вспомогательного корабля: скорость ремонта на макс. прокачке достигает 110% скорости базы, а модуль C2 добавляет док на 3 корвета. Числовые CP/HP/Броня требуют проверки в клиенте.",
+    "verdict": "Более мощная боевая версия вспомогательного корабля: скорость ремонта на макс. прокачке достигает 110% скорости базы, а модуль C2 добавляет док на 3 корвета. Числовые ОК/HP/Броня требуют проверки в клиенте.",
     "tpPriority": [
       "1. Скорость ремонта (до 110% базы)",
       "2. Производство эсминцев и модуль C2 (корветы)"
@@ -8612,7 +8612,7 @@
     ],
     "cons": [
       "Редкий чертёж Phase II+, лимит 1 вспомогательный на флот",
-      "Числовые ТТХ CP/HP/Armor требуют проверки в клиенте игры"
+      "Числовые ТТХ ОК/HP/Броня требуют проверки в клиенте игры"
     ],
     "meta": {
       "status": "community_tested",
@@ -8735,7 +8735,7 @@
       "conflicts": [
         {
           "field": "hp",
-          "summary": "Разрешено: на Fandom перепутаны HP модифицированной и базовой версий. По BWIKI базовая Warspite = 284 970 HP / 45 CP / 270 armor / 5% eRes / 220 cruise, а Warspite Modified Version = 277 200 HP / 50 CP / 200 armor / 10% eRes / 400 cruise (хранятся отдельными записями beta_archived).",
+          "summary": "Разрешено: на Fandom перепутаны HP модифицированной и базовой версий. По BWIKI базовая Warspite = 284 970 HP / 45 ОК / 270 armor / 5% eRes / 220 cruise, а Warspite Modified Version = 277 200 HP / 50 ОК / 200 armor / 10% eRes / 400 cruise (хранятся отдельными записями beta_archived).",
           "sourceIds": [
             "bwiki-ships",
             "fandom-wiki"

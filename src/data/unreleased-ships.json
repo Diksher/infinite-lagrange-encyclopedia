@@ -14,7 +14,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Second Homeland Vol.1 Ch.1; predecessor to FG300",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "FG100 — Фрегат"
     },
     {
       "slug": "fg300-hero",
@@ -25,7 +26,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook/lore setting",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "FG300 — Флагманский фрегат (Second Homeland)"
     },
     {
       "slug": "fg399-railgun-frigate",
@@ -36,7 +38,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook; Thunderbolt Technology",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "FG399 — Рельсотронный фрегат"
     },
     {
       "slug": "fg399-heavy-cannon-frigate",
@@ -47,7 +50,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook; Thunderbolt Technology",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "FG399 — Тяжёлый артиллерийский фрегат"
     },
     {
       "slug": "mare-tranquillitatis-hero",
@@ -58,7 +62,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook; class listed as frigate/cruiser (possible official typo)",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Mare Tranquillitatis — Именной фрегат (Riemann)"
     },
     {
       "slug": "void-elfin-frigate",
@@ -69,7 +74,8 @@
       "status": "unreleased",
       "sourceNote": "Planet lore; Pangu/Taiyi Space Technology",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Void Elfin — Фрегат"
     },
     {
       "slug": "type-001-missile-destroyer",
@@ -80,7 +86,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook; Thunderbolt Technology",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Type 001 — Ракетный эсминец"
     },
     {
       "slug": "ac720-heavy-transport-destroyer",
@@ -91,7 +98,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.13; predecessor to AC721",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "AC720 — Тяжёлый транспортный эсминец"
     },
     {
       "slug": "cv-t800-hero",
@@ -102,7 +110,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "CV-T800 — Именной корвет"
     },
     {
       "slug": "deep-space-watcher-frigate",
@@ -113,7 +122,8 @@
       "status": "unreleased",
       "sourceNote": "Medal lore; non-combat lane-mapping ship",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Deep Space Watcher — Фрегат дальнего наблюдения"
     },
     {
       "slug": "equinox-pier-cruiser",
@@ -124,7 +134,8 @@
       "status": "unreleased",
       "sourceNote": "Medal lore; Emarda campaign; Pangu Extension",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Equinox Pier — Крейсер"
     },
     {
       "slug": "cas066-arsenal-cruiser",
@@ -135,7 +146,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook; Thunderbolt Technology",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "CAS066 — Крейсер-арсенал"
     },
     {
       "slug": "kccpv2-assault-cruiser",
@@ -146,7 +158,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook; Thunderbolt Technology",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "KCCPV2.0 — Штурмовой крейсер"
     },
     {
       "slug": "ganymede-tactical-support-ship",
@@ -157,7 +170,8 @@
       "status": "unreleased",
       "sourceNote": "Official asset library (data confirmed; Jupiter Industries)",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Ganymede — Корабль тактической поддержки"
     },
     {
       "slug": "lifeguard-frigate",
@@ -168,7 +182,8 @@
       "status": "unreleased",
       "sourceNote": "Early game intro CG; Andrew Security Patrol",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Lifeguard — Фрегат-спасатель"
     },
     {
       "slug": "trader-transport-frigate",
@@ -179,7 +194,8 @@
       "status": "unreleased",
       "sourceNote": "Official asset library (data confirmed)",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Trader — Транспортный фрегат"
     },
     {
       "slug": "trader-support-frigate",
@@ -190,7 +206,8 @@
       "status": "unreleased",
       "sourceNote": "Sub-variant of Trader Transport (4 CP)",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Trader — Фрегат поддержки"
     },
     {
       "slug": "reliat-hero",
@@ -201,7 +218,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Reliat — Именной фрегат (Axis)"
     },
     {
       "slug": "winged-hussar-hero",
@@ -212,7 +230,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Winged Hussar — Именной эсминец"
     },
     {
       "slug": "swordfish-transport-destroyer",
@@ -223,7 +242,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Dawn of Lagrange Ch.2; civilian transport inside Antontas",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Swordfish — Транспортный эсминец"
     },
     {
       "slug": "carilion-vanguard-cruiser",
@@ -234,7 +254,8 @@
       "status": "unreleased",
       "sourceNote": "Ranger ship lore; predecessor to Ranger cruiser",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Carilion — Авангардный крейсер"
     },
     {
       "slug": "centennial-enterprise-battleship",
@@ -245,7 +266,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Second Homeland Vol.4 Ch.9; Andrew Security 1st Fleet flagship",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Centennial Enterprise — Линкор"
     },
     {
       "slug": "chaser-small-data-transport",
@@ -256,7 +278,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Echo Chasing Ch.4; warp-echo disaster research",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Chaser — Малый фрегат перевозки данных"
     },
     {
       "slug": "strix-hero",
@@ -267,7 +290,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.11",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Strix — Именной истребитель"
     },
     {
       "slug": "silent-assassin-hero",
@@ -278,7 +302,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Silent Assassin — Именной корвет (Ares)"
     },
     {
       "slug": "atalanta-cruiser",
@@ -289,7 +314,8 @@
       "status": "unreleased",
       "sourceNote": "Planet lore; Morus Legion capital ship",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Atalanta — Крейсер"
     },
     {
       "slug": "glory-flagship-bc",
@@ -300,7 +326,8 @@
       "status": "unreleased",
       "sourceNote": "Weapon tech lore; Star Liberators 1st Fleet flagship",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Glory — Флагманский линейный крейсер"
     },
     {
       "slug": "nilso-fast-frigate",
@@ -311,7 +338,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.8; 2nd Angulum campaign",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Nilso — Скоростной фрегат"
     },
     {
       "slug": "larissa-aa-destroyer",
@@ -322,7 +350,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.8; Hayreddin 1st Expedition",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Larissa — Эсминец зонального ПВО"
     },
     {
       "slug": "hayreddin-loyal-pulse-fighter",
@@ -333,7 +362,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.8",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Hayreddin's Loyal — Высокоэнергетический импульсный истребитель"
     },
     {
       "slug": "russell-1-heavy-bomber",
@@ -344,7 +374,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.8-9",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Russell-1 — Тяжёлый бомбардировщик"
     },
     {
       "slug": "karas-silver-fighter",
@@ -355,7 +386,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Karas Silver — Истребитель"
     },
     {
       "slug": "hayreddin-s16-bomber",
@@ -366,7 +398,8 @@
       "status": "unreleased",
       "sourceNote": "Official artbook",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Hayreddin S16 — Бомбардировщик"
     },
     {
       "slug": "tretan-battlecruiser",
@@ -377,7 +410,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.9; Hayreddin 1st Expedition flagship",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Tretan — Линейный крейсер"
     },
     {
       "slug": "rational-a101-pulse-attacker",
@@ -388,7 +422,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.8-9; Imperial Defense Army",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "A101 the Rational — Импульсный штурмовик"
     },
     {
       "slug": "wildfire-missile-corvette",
@@ -399,7 +434,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.8; Imperial Defense Army",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Wildfire — Ракетный корвет"
     },
     {
       "slug": "wildfire-heavy-corvette",
@@ -410,7 +446,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.9; Imperial Defense Army",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Wildfire — Тяжёлый корвет"
     },
     {
       "slug": "thunder-battlecruiser",
@@ -421,7 +458,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Dawn of Lagrange / Shadow of Lagrange Vol.2 Ch.7",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Thunder — Линейный крейсер"
     },
     {
       "slug": "invincible-battleship",
@@ -432,7 +470,8 @@
       "status": "unreleased",
       "sourceNote": "Lagrange Chronicles p.36; flagship of Invincible Fleet (possible duplicate of Trafalgar)",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Invincible — Линкор"
     },
     {
       "slug": "trafalgar-flagship",
@@ -443,7 +482,8 @@
       "status": "unreleased",
       "sourceNote": "Lagrange Chronicles p.35; NO official stats published — fan stat sheets are fabricated",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Trafalgar — Флагманский линкор"
     },
     {
       "slug": "monolith-imperial-fortress",
@@ -454,7 +494,8 @@
       "status": "unreleased",
       "sourceNote": "Lore: Shadow of Lagrange Vol.2 Ch.10-11; defensive fortress ship",
       "sourceUrl": "https://wiki.biligame.com/wjdlglr/%E6%9C%AA%E5%AE%9E%E8%A3%85%E8%88%B0%E8%88%B9%E4%B8%80%E8%A7%88",
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "nameRu": "Monolith — Имперский корабль-крепость"
     }
   ]
 }

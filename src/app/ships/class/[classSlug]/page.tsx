@@ -23,7 +23,7 @@ export async function generateMetadata({
   const meta = CLASS_META[shipClass];
   return {
     title: `${meta.pluralRu} Infinite Lagrange — характеристики и сравнение`,
-    description: `${meta.pluralRu} (${meta.labelEn}) в Infinite Lagrange: базовое уклонение ${meta.evasionDefault}, CP, HP, роли и статусы проверки.`,
+    description: `${meta.pluralRu} (${meta.labelEn}) в Infinite Lagrange: базовое уклонение ${meta.evasionDefault}, ОК, HP, роли и статусы проверки.`,
     alternates: { canonical: `/ships/class/${meta.slug}/` },
   };
 }

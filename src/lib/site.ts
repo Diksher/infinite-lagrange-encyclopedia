@@ -148,3 +148,9 @@ export const VARIANT_BADGE_STYLES: Record<string, string> = {
   C: 'border-emerald-400/45 bg-emerald-500/15 text-emerald-300',
 };
 
+export const CONFIDENCE_LABELS: Record<string, string> = {
+  high: 'Высокая (несколько источников)',
+  medium_prefer_newer: 'Средняя (свежие данные)',
+  single_source: 'Один источник',
+};
+

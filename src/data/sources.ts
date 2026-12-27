@@ -152,7 +152,7 @@ export const SOURCES: Record<string, SourceRef> = {
     title: 'BWIKI — Ship Codex & Catalog (248 pages)',
     url: 'https://wiki.biligame.com/wjdlglr/%E8%88%B0%E8%88%B9%E5%9B%BE%E9%89%B4',
     accessedAt: '2026-12-26',
-    note: 'Основной источник актуальных базовых характеристик, CP, пулов (1-6★) и дат релиза до 2026-12-23.',
+    note: 'Основной источник актуальных базовых характеристик, ОК, пулов (1-6★) и дат релиза до 2026-12-23.',
   },
   'bwiki-unreleased': {
     id: 'bwiki-unreleased',
@@ -205,7 +205,7 @@ export const SOURCES: Record<string, SourceRef> = {
     title: 'Infinite Lagrange Fandom Wiki',
     url: 'https://infinite-lagrange.fandom.com/wiki/Ship',
     accessedAt: '2026-12-26',
-    note: 'Внимание: часть таблиц отстаёт от ребаланса 2024-06-25 (пример: Taurus CP).',
+    note: 'Внимание: часть таблиц отстаёт от ребаланса 2024-06-25 (пример: ОК у Taurus).',
   },
   'fandom-warspite': {
     id: 'fandom-warspite',

@@ -7,7 +7,7 @@ import { ShipCompareClient } from '@/components/ShipCompareClient';
 export const metadata: Metadata = {
   title: 'Сравнение кораблей Infinite Lagrange (до 4 моделей рядом)',
   description:
-    'Сравните до 4 кораблей Infinite Lagrange по CP, HP, броне, скорости, HP/CP и игровым ролям. Честные значения Н/Д и статусы достоверности.',
+    'Сравните до 4 кораблей Infinite Lagrange по ОК, HP, броне, скорости, HP/ОК и игровым ролям. Честные значения Н/Д и статусы достоверности.',
   alternates: { canonical: '/tools/compare/' },
 };
 
@@ -18,7 +18,7 @@ export default function ComparePage() {
       <div>
         <h1 className="text-2xl font-bold text-white sm:text-3xl">Сравнение кораблей</h1>
         <p className="mt-2 max-w-3xl text-sm text-slate-400">
-          Сравнивайте до 4 моделей рядом — включая расчёт HP/CP и подсветку лучшего показателя в строке.
+          Сравнивайте до 4 моделей рядом — включая расчёт HP/ОК и подсветку лучшего показателя в строке.
         </p>
       </div>
       <Suspense fallback={<div className="portal-card rounded-xl p-8 text-sm text-slate-400">Загрузка...</div>}>

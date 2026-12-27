@@ -65,11 +65,11 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
     { label: 'Компания / фракция', getVal: (s) => FACTION_LABELS[s.factionId] ?? s.factionId },
     { label: 'F2P рейтинг', getVal: (s) => s.f2pRating },
     { label: 'Стартовый корабль', getVal: (s) => (s.starterGuaranteed ? 'Да' : 'Нет') },
-    { label: 'CP (актуальный)', getVal: (s) => s.cp, higherBetter: false },
+    { label: 'ОК (актуальный)', getVal: (s) => s.cp, higherBetter: false },
     { label: 'Прочность (HP)', getVal: (s) => s.hp, higherBetter: true },
     { label: 'Броня (физ.)', getVal: (s) => s.armor, higherBetter: true },
     { label: 'Сопрот. энергии (%)', getVal: (s) => s.energyResistancePct, higherBetter: true },
-    { label: 'HP на 1 CP', getVal: (s) => (s.hp && s.cp ? Math.round(s.hp / s.cp) : null), higherBetter: true },
+    { label: 'HP на 1 ОК', getVal: (s) => (s.hp && s.cp ? Math.round(s.hp / s.cp) : null), higherBetter: true },
     { label: 'Скорость круиза', getVal: (s) => s.cruise ?? null, higherBetter: true },
     { label: 'Скорость варпа', getVal: (s) => s.warp ?? null, higherBetter: true },
     { label: 'Анти-корабль (огн. мощь)', getVal: (s) => s.antiShip ?? null, higherBetter: true },
@@ -100,7 +100,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
               .map((s) => (
                 <option key={s.slug} value={s.slug}>
                   {s.nameRu}
-                  {s.variantCode ? ` [Тип ${s.variantCode}]` : ''} ({s.cp ?? 'Н/Д'} CP)
+                  {s.variantCode ? ` [Тип ${s.variantCode}]` : ''} ({s.cp ?? 'Н/Д'} ОК)
                 </option>
               ))}
           </select>

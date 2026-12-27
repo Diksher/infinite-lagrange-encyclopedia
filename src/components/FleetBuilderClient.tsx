@@ -143,19 +143,19 @@ export function FleetBuilderClient({
       if (totalCp > cpLimit) {
         insights.push({
           level: 'bad',
-          text: `Превышен лимит командования: ${totalCp} / ${cpLimit} CP (+${totalCp - cpLimit}). Лишние корабли придётся отправлять в подкрепление.`,
+          text: `Превышен лимит командования: ${totalCp} / ${cpLimit} ОК (+${totalCp - cpLimit}). Лишние корабли придётся отправлять в подкрепление.`,
         });
       } else {
         insights.push({
           level: 'ok',
-          text: `Лимит CP соблюдён: ${totalCp} / ${cpLimit} CP (свободно ${cpLimit - totalCp} CP).`,
+          text: `Лимит ОК соблюдён: ${totalCp} / ${cpLimit} ОК (свободно ${cpLimit - totalCp} ОК).`,
         });
       }
 
       if (unknownCpShips.length > 0) {
         insights.push({
           level: 'warn',
-          text: `Не учтён CP (нет официального значения): ${unknownCpShips.join(', ')}. Проверьте в клиенте игры.`,
+          text: `Не учтён ОК (нет официального значения): ${unknownCpShips.join(', ')}. Проверьте в клиенте игры.`,
         });
       }
       if (unknownDpmShips.length > 0) {
@@ -173,7 +173,7 @@ export function FleetBuilderClient({
       if (conflictShips.length > 0) {
         insights.push({
           level: 'warn',
-          text: `В составе корабли с открытым конфликтом CP между источниками: ${conflictShips.join(', ')}.`,
+          text: `В составе корабли с открытым конфликтом ОК между источниками: ${conflictShips.join(', ')}.`,
         });
       }
 
@@ -250,10 +250,10 @@ export function FleetBuilderClient({
 
   const exportText = () => {
     const lines = [
-      `Флот Infinite Lagrange (${analysis.totalCp}/${cpLimit} CP · ${analysis.totalShips} ед.)`,
+      `Флот Infinite Lagrange (${analysis.totalCp}/${cpLimit} ОК · ${analysis.totalShips} ед.)`,
       ...entries.map((e) => {
         const s = shipMap.get(e.slug);
-        return s ? `- ${e.count}× ${s.nameRu} (${s.nameEn}) [${s.cp !== null ? s.cp * e.count : 'Н/Д'} CP]` : '';
+        return s ? `- ${e.count}× ${s.nameRu} (${s.nameEn}) [${s.cp !== null ? s.cp * e.count : 'Н/Д'} ОК]` : '';
       }),
       `HP: ${analysis.totalHp.toLocaleString('ru-RU')} · АШ: ${analysis.totalAntiShip.toLocaleString('ru-RU')} · ПВО: ${analysis.totalAntiAir.toLocaleString('ru-RU')} · Осада: ${analysis.totalSiege.toLocaleString('ru-RU')}${analysis.unknownDpmCount > 0 ? ' (неполные данные)' : ''}`,
     ].filter(Boolean);
@@ -338,7 +338,7 @@ export function FleetBuilderClient({
                       )}
                       <span>{CLASS_META[s.shipClass]?.labelRu}</span>
                       <span>·</span>
-                      <span className="text-amber-300">{s.cp ?? 'Н/Д'} CP</span>
+                      <span className="text-amber-300">{s.cp ?? 'Н/Д'} ОК</span>
                       <span>·</span>
                       <span>F2P {s.f2pRating}</span>
                     </div>
@@ -370,10 +370,10 @@ export function FleetBuilderClient({
                   onChange={(e) => setCpLimit(Number(e.target.value))}
                   className="rounded border border-slate-700 bg-slate-950 px-2 py-1 font-mono text-xs text-slate-200"
                 >
-                  <option value={200}>Лимит 200 CP</option>
-                  <option value={300}>Лимит 300 CP</option>
-                  <option value={400}>Лимит 400 CP</option>
-                  <option value={500}>Лимит 500 CP</option>
+                  <option value={200}>Лимит 200 ОК</option>
+                  <option value={300}>Лимит 300 ОК</option>
+                  <option value={400}>Лимит 400 ОК</option>
+                  <option value={500}>Лимит 500 ОК</option>
                 </select>
                 <button
                   onClick={exportText}
@@ -395,7 +395,7 @@ export function FleetBuilderClient({
             <div className="mt-4">
               <div className="mb-1 flex justify-between font-mono text-xs">
                 <span className="text-slate-300">
-                  Использовано: <strong className={analysis.totalCp > cpLimit ? 'text-rose-400' : 'text-amber-300'}>{analysis.totalCp}</strong> / {cpLimit} CP
+                  Использовано: <strong className={analysis.totalCp > cpLimit ? 'text-rose-400' : 'text-amber-300'}>{analysis.totalCp}</strong> / {cpLimit} ОК
                 </span>
                 <span className="text-slate-400">Кораблей: {analysis.totalShips}</span>
               </div>
@@ -452,7 +452,7 @@ export function FleetBuilderClient({
                           <StatusBadge status={s.meta.status} compact />
                         </div>
                         <div className="font-mono text-[11px] text-slate-400">
-                          {s.role} · {s.cp !== null ? `${s.cp * e.count} CP (${s.cp}/шт.)` : 'CP: Н/Д'}
+                          {s.role} · {s.cp !== null ? `${s.cp * e.count} ОК (${s.cp}/шт.)` : 'ОК: Н/Д'}
                           {s.antiShip == null ? ' · урон: Н/Д' : ''}
                         </div>
                       </div>

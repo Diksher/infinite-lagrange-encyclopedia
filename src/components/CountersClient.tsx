@@ -80,7 +80,7 @@ export function CountersClient({ ships }: { ships: ShipRecord[] }) {
                 <div className="truncate font-mono text-[11px] text-slate-400">{s.nameEn}</div>
               </div>
               <span className="shrink-0 rounded border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
-                {s.cp ?? 'Н/Д'} CP
+                {s.cp ?? 'Н/Д'} ОК
               </span>
             </div>
             <p className="mt-1.5 text-xs text-slate-300">{s.role}</p>

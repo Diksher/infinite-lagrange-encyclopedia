@@ -126,7 +126,7 @@ export default async function MechanicDetailPage({
                       <div className="min-w-0">
                         <div className="truncate text-xs font-semibold text-white">{ship.nameRu}</div>
                         <div className="truncate font-mono text-[10px] text-slate-400">
-                          {ship.cp !== null ? `${ship.cp} CP` : 'CP: Н/Д'} · {ship.role}
+                          {ship.cp !== null ? `${ship.cp} ОК` : 'ОК: Н/Д'} · {ship.role}
                         </div>
                       </div>
                     </Link>

@@ -166,7 +166,7 @@ export default function HomePage() {
                     {s.nameRu}
                   </div>
                   <div className="truncate font-mono text-[11px] text-slate-400">
-                    {CLASS_META[s.shipClass]?.labelRu} · CP: {s.cp ?? 'Н/Д'}
+                    {CLASS_META[s.shipClass]?.labelRu} · ОК: {s.cp ?? 'Н/Д'}
                   </div>
                 </div>
                 <span className="shrink-0 rounded border border-amber-400/40 bg-amber-500/15 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
@@ -183,7 +183,7 @@ export default function HomePage() {
         <div>
           <h2 className="text-xl font-bold text-white sm:text-2xl">Интерактивные инструменты</h2>
           <p className="mt-1 text-xs text-slate-400 sm:text-sm">
-            Считают актуальный лимит очков командования (CP) и объясняют, чем усилить флот.
+            Считают актуальный лимит очков командования (ОК) и объясняют, чем усилить флот.
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -191,14 +191,14 @@ export default function HomePage() {
             {
               href: '/tools/builder/',
               title: 'Конструктор флота',
-              desc: 'Лимит 200–500 CP, ряды, оценка ПВО/живучести, список слабых мест и копирование состава.',
+              desc: 'Лимит 200–500 ОК, ряды, оценка ПВО/живучести, список слабых мест и копирование состава.',
               icon: Wrench,
               badge: 'Флагман',
             },
             {
               href: '/tools/compare/',
               title: 'Сравнение кораблей',
-              desc: 'До 4 моделей рядом: CP, HP, броня, скорость, HP/CP и честная пометка Н/Д.',
+              desc: 'До 4 моделей рядом: ОК, HP, броня, скорость, HP/ОК и честная пометка Н/Д.',
               icon: GitCompare,
               badge: 'До 4 шт.',
             },
@@ -370,7 +370,7 @@ export default function HomePage() {
                   <div>
                     <div className="text-sm font-medium text-white">{ship.nameRu}</div>
                     <div className="font-mono text-[11px] text-slate-400">
-                      {ship.nameEn} · CP: {ship.cp ?? 'Н/Д'}
+                      {ship.nameEn} · ОК: {ship.cp ?? 'Н/Д'}
                     </div>
                   </div>
                   <StatusBadge status={ship.meta.status} compact />

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    `Актуальная русскоязычная база знаний Infinite Lagrange (Star Hunter): ${SHIPS.length} записей кораблей и ${UNRELEASED_SHIPS.length} нереализованных кораблей со статусами достоверности, сравнение типов A/B/C, конструктор флота, модули, механики и патчи 2024–2026.`,
+    `Актуальная русскоязычная база знаний Infinite Lagrange (Star Hunter): ${SHIPS.length} записей кораблей (+ ${UNRELEASED_SHIPS.length} вне игрового каталога) со статусами достоверности, сравнение типов A/B/C, конструктор флота, модули, механики и патчи 2024–2026.`,
   alternates: {
     canonical: '/',
   },
@@ -52,8 +52,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="ru" className={`${inter.variable} ${jetbrains.variable}`}>
       <body className="flex min-h-screen flex-col font-sans text-slate-200 antialiased">
+        <a
+          href="#main-content"
+          className="sr-only z-50 rounded-md bg-sky-500 px-3 py-2 text-xs font-semibold text-slate-950 focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        >
+          Перейти к содержимому
+        </a>
         <PortalHeader />
-        <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 lg:px-8">
+        <main id="main-content" className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 lg:px-8">
           {children}
         </main>
         <PortalFooter />

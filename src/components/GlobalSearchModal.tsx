@@ -3,19 +3,21 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Search, X } from 'lucide-react';
-import { searchPortal } from '@/lib/search';
+import { filterSearchDocs, loadSearchDocs, type SearchDoc } from '@/lib/search-query';
 
 const QUICK_CHIPS = ['Taurus', 'ST59', 'Callisto', 'Варп', 'ПВО', 'Angulum', 'Warspite', 'Конструктор'];
 
 export function GlobalSearchModal({ onClose }: { onClose: () => void }) {
   const [query, setQuery] = useState('');
+  const [docs, setDocs] = useState<SearchDoc[]>([]);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     inputRef.current?.focus();
+    void loadSearchDocs().then(setDocs);
   }, []);
 
-  const results = useMemo(() => searchPortal(query, 24), [query]);
+  const results = useMemo(() => filterSearchDocs(docs, query, 24), [docs, query]);
 
   return (
     <div

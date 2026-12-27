@@ -6,7 +6,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 export const metadata: Metadata = {
   title: 'Глоссарий терминов Infinite Lagrange (RU / EN)',
   description:
-    'Словарь основных терминов, сокращений и механик Infinite Lagrange: CP, TP, AP, DPM, Apex, UAV, Sub-Base и другие.',
+    'Словарь основных терминов, сокращений и механик Infinite Lagrange: ОК (CP), TP, AP, DPM, Apex, UAV, суб-базы и другие.',
   alternates: { canonical: '/glossary/' },
 };
 

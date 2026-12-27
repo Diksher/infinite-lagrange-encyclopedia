@@ -54,7 +54,7 @@ export default async function GuideDetailPage({
     <article className="space-y-6">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
       <Breadcrumbs
         items={[
@@ -77,7 +77,7 @@ export default async function GuideDetailPage({
         <h1 className="text-2xl font-bold text-white sm:text-3xl">{guide.title}</h1>
         <p className="mt-3 text-sm leading-relaxed text-slate-300">{guide.summary}</p>
         <p className="mt-2 text-[11px] text-slate-500">
-          Подсказка: подчёркнутые термины (например, CP, TP, F2P, БК) кликабельны — нажмите, чтобы увидеть короткое пояснение.
+          Подсказка: подчёркнутые термины (например, ОК, TP, F2P, БК) кликабельны — нажмите, чтобы увидеть короткое пояснение.
         </p>
 
         <div className="mt-6 space-y-6">
@@ -169,7 +169,7 @@ export default async function GuideDetailPage({
               <Link
                 key={m.slug}
                 href={`/mechanics/${m.slug}/`}
-                className="flex items-center justify-between gap-2 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
+                className="flex min-w-0 items-center justify-between gap-2 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
               >
                 <span className="truncate font-medium">{m.title}</span>
                 <ArrowRight className="h-3.5 w-3.5 shrink-0 text-sky-400" />
@@ -185,21 +185,21 @@ export default async function GuideDetailPage({
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Link
             href="/checklist/"
-            className="flex items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs font-medium text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
+            className="flex min-w-0 items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs font-medium text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
           >
             <CheckSquare className="h-4 w-4 shrink-0 text-emerald-400" />
             Открыть чек-лист новичка
           </Link>
           <Link
             href="/ships/?starter=1"
-            className="flex items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs font-medium text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
+            className="flex min-w-0 items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs font-medium text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
           >
             <Database className="h-4 w-4 shrink-0 text-cyan-400" />
-            Стартовые корабли (11)
+            Стартовые корабли
           </Link>
           <Link
             href="/tools/builder/"
-            className="flex items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs font-medium text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
+            className="flex min-w-0 items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-3 text-xs font-medium text-slate-200 hover:border-sky-400/40 hover:text-sky-300"
           >
             <Wrench className="h-4 w-4 shrink-0 text-sky-400" />
             Собрать флот
@@ -207,7 +207,7 @@ export default async function GuideDetailPage({
           {nextGuide && nextGuide.slug !== guide.slug && (
             <Link
               href={`/guides/${nextGuide.slug}/`}
-              className="flex items-center justify-between gap-2 rounded-lg border border-sky-400/30 bg-sky-500/10 p-3 text-xs font-semibold text-sky-200 hover:bg-sky-500/20"
+              className="flex min-w-0 items-center justify-between gap-2 rounded-lg border border-sky-400/30 bg-sky-500/10 p-3 text-xs font-semibold text-sky-200 hover:bg-sky-500/20"
             >
               <span className="truncate">Дальше: {nextGuide.title}</span>
               <ArrowRight className="h-4 w-4 shrink-0" />

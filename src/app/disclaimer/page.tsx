@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import { SOURCES } from '@/data/sources';
 import { SHIPS } from '@/data';
+import { SOURCES } from '@/data/sources';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function DisclaimerPage() {
   const sourceList = Object.values(SOURCES);
-  const shipsWithImages = SHIPS.filter((ship) => ship.imageUrl).length;
+  const shipsWithImages = SHIPS.filter((s) => Boolean(s.imageUrl)).length;
 
   return (
     <div className="space-y-6">

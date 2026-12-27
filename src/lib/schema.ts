@@ -84,6 +84,7 @@ export interface ShipProvenance {
 export interface UnreleasedShipRecord {
   slug: string;
   nameEn: string;
+  nameRu?: string;
   nameRuStatus: NameRuStatus;
   shipClass: ShipClass;
   factionId: string;

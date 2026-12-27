@@ -454,13 +454,13 @@ const seedBwikiOverridesNote = {
     resolved: true,
     field: 'hp',
     confidenceOverride: 'high',
-    summary: 'Разрешено: на Fandom перепутаны HP модифицированной и базовой версий. По BWIKI базовая Warspite = 284 970 HP / 45 CP / 270 armor / 5% eRes / 220 cruise, а Warspite Modified Version = 277 200 HP / 50 CP / 200 armor / 10% eRes / 400 cruise (хранятся отдельными записями beta_archived).',
+    summary: 'Разрешено: на Fandom перепутаны HP модифицированной и базовой версий. По BWIKI базовая Warspite = 284 970 HP / 45 ОК / 270 armor / 5% eRes / 220 cruise, а Warspite Modified Version = 277 200 HP / 50 ОК / 200 armor / 10% eRes / 400 cruise (хранятся отдельными записями beta_archived).',
   },
   'indefatigable': {
     resolved: true,
     field: 'hp',
     confidenceOverride: 'high',
-    summary: 'Разрешено: ошибка копипасты в инфобоксе Fandom (185 720 HP принадлежит Shield of Plutus). BWIKI (TE и NPC), NamuWiki (2026-07-06) и сводная таблица /wiki/Battlecruiser на самом Fandom единогласно подтверждают 136 510 HP / 30 CP / 90 armor (TE) / 15% eRes.',
+    summary: 'Разрешено: ошибка копипасты в инфобоксе Fandom (185 720 HP принадлежит Shield of Plutus). BWIKI (TE и NPC), NamuWiki (2026-07-06) и сводная таблица /wiki/Battlecruiser на самом Fandom единогласно подтверждают 136 510 HP / 30 ОК / 90 armor (TE) / 15% eRes.',
   },
   'fg300-recon': {
     resolved: true,
@@ -475,13 +475,13 @@ const seedBwikiOverridesNote = {
     patch: {
       role: 'Носитель 4 корветов (Variant A); баз. огонь 3 000 AS / 1 500 AA',
     },
-    summary: 'Разрешено: в исходном seed были смешаны имя/роль Variant A (Heavy Aircraft, 20 CP) со статами Variant B (Heavy Cannon, 18 CP / 11 700 AS / 535 AA / 1 803 siege). BWIKI и Fandom единогласно подтверждают Variant A = 20 CP / 76 190 HP / 50 arm / 10% eRes / 3 000 AS / 1 500 AA; Variant B выделен отдельной записью jaeger-heavy-cannon-cruiser.',
+    summary: 'Разрешено: в исходном seed были смешаны имя/роль Variant A (Heavy Aircraft, 20 ОК) со статами Variant B (Heavy Cannon, 18 ОК / 11 700 AS / 535 AA / 1 803 siege). BWIKI и Fandom единогласно подтверждают Variant A = 20 ОК / 76 190 HP / 50 arm / 10% eRes / 3 000 AS / 1 500 AA; Variant B выделен отдельной записью jaeger-heavy-cannon-cruiser.',
   },
   'xt20-support': {
     resolved: true,
     field: 'cp',
     confidenceOverride: 'medium_prefer_newer',
-    summary: 'Разрешено: Fandom объединяет все 3 варианта XT-20 с устаревшими 51 120 HP. Отдельная страница BWIKI XT-20 Support (TE) подтверждает Variant C: 14 CP, 57 510 HP, 50 arm, 10% eRes, 4 608 AA (варианты Escort/Aircraft стоят 18 CP по патчу 2024-06-25).',
+    summary: 'Разрешено: Fandom объединяет все 3 варианта XT-20 с устаревшими 51 120 HP. Отдельная страница BWIKI XT-20 Support (TE) подтверждает Variant C: 14 ОК, 57 510 HP, 50 arm, 10% eRes, 4 608 AA (варианты Escort/Aircraft стоят 18 ОК по патчу 2024-06-25).',
   },
   'silent-assassin': {
     resolved: true,
@@ -501,17 +501,17 @@ const seedBwikiOverridesNote = {
   'callisto-antiship': {
     resolved: true,
     field: 'cp',
-    summary: 'Исправлен CP: кластерный вариант (B) стоит 18 CP (BWIKI), тогда как 20 CP относится к Heavy Torpedo (A).',
+    summary: 'Исправлен ОК: кластерный вариант (B) стоит 18 ОК (BWIKI), тогда как 20 ОК относится к Heavy Torpedo (A).',
   },
   'chimera-heavy': {
     resolved: true,
     field: 'cp',
-    summary: 'Исправлен CP: базовый Heavy Cruiser стоит 18 CP (BWIKI и Fandom), а 20 CP относится к Cannon/Defensive.',
+    summary: 'Исправлен ОК: базовый Heavy Cruiser стоит 18 ОК (BWIKI и Fandom), а 20 ОК относится к Cannon/Defensive.',
   },
   'thunderbolt-star': {
     resolved: true,
     field: 'cp',
-    summary: 'Обновлён CP с 35 до 32 (актуальный BWIKI; инфобокс Fandom пуст).',
+    summary: 'Обновлён ОК с 35 до 32 (актуальный BWIKI; инфобокс Fandom пуст).',
   },
 };
 
@@ -786,7 +786,7 @@ for (const seed of seed72) {
   };
 
   // Pick verified stats — never invent nulls!
-  const cp = compareAndTake('cp', seed.cp, bw?.cp ?? null, fa?.cp ?? null, 'CP');
+  const cp = compareAndTake('cp', seed.cp, bw?.cp ?? null, fa?.cp ?? null, 'ОК');
   const hp = compareAndTake('hp', seed.hp, bw?.hp ?? null, fa?.hp ?? null, 'HP');
   const armor = compareAndTake('armor', seed.armor, bw?.armor ?? null, fa?.armor ?? null, 'Armor');
   const energyResistancePct = compareAndTake(

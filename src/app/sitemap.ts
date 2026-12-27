@@ -6,7 +6,12 @@ import { GUIDES, MECHANICS, SHIPS } from '@/data';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date('2026-12-26');
+  const allDates = [
+    ...SHIPS.map((s) => s.meta.lastVerifiedAt),
+    ...GUIDES.map((g) => g.meta.lastVerifiedAt),
+    ...MECHANICS.map((m) => m.meta.lastVerifiedAt),
+  ].filter(Boolean).sort();
+  const now = new Date(allDates[allDates.length - 1] ?? '2026-12-26');
   const staticPaths = [
     '',
     '/ships/',

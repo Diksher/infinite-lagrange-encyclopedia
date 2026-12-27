@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { X } from 'lucide-react';
-import type { ShipRecord } from '@/lib/schema';
+import type { CompareShip } from '@/lib/ship-projections';
 import { CLASS_META, FACTION_LABELS, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
 import { ShipVisual } from './ShipVisual';
@@ -22,7 +22,7 @@ const QUICK_PRESETS: Array<{ label: string; slugs: string[] }> = [
   { label: 'FG300 A / B / C', slugs: ['fg300-multirole', 'fg300-armored', 'fg300-recon'] },
 ];
 
-export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
+export function ShipCompareClient({ ships }: { ships: CompareShip[] }) {
   const searchParams = useSearchParams();
   const [selected, setSelected] = useState<string[]>(['taurus-pulse', 'ruby-ion', 'fg300-armored']);
 
@@ -40,7 +40,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
     }
   }, [searchParams, map]);
 
-  const items = selected.map((s) => map.get(s)).filter(Boolean) as ShipRecord[];
+  const items = selected.map((s) => map.get(s)).filter(Boolean) as CompareShip[];
 
   const missingSiblings = useMemo(() => {
     const keys = new Set(items.map((s) => s.hullKey).filter((k): k is string => Boolean(k)));
@@ -55,7 +55,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
 
   const rows: Array<{
     label: string;
-    getVal: (s: ShipRecord) => string | number | null;
+    getVal: (s: CompareShip) => string | number | null;
     higherBetter?: boolean;
   }> = [
     { label: 'Класс', getVal: (s) => CLASS_META[s.shipClass]?.labelRu ?? s.shipClass },
@@ -65,11 +65,11 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
     { label: 'Компания / фракция', getVal: (s) => FACTION_LABELS[s.factionId] ?? s.factionId },
     { label: 'F2P рейтинг', getVal: (s) => s.f2pRating },
     { label: 'Стартовый корабль', getVal: (s) => (s.starterGuaranteed ? 'Да' : 'Нет') },
-    { label: 'CP (актуальный)', getVal: (s) => s.cp, higherBetter: false },
+    { label: 'ОК (актуальный)', getVal: (s) => s.cp, higherBetter: false },
     { label: 'Прочность (HP)', getVal: (s) => s.hp, higherBetter: true },
     { label: 'Броня (физ.)', getVal: (s) => s.armor, higherBetter: true },
     { label: 'Сопрот. энергии (%)', getVal: (s) => s.energyResistancePct, higherBetter: true },
-    { label: 'HP на 1 CP', getVal: (s) => (s.hp && s.cp ? Math.round(s.hp / s.cp) : null), higherBetter: true },
+    { label: 'HP на 1 ОК', getVal: (s) => (s.hp && s.cp ? Math.round(s.hp / s.cp) : null), higherBetter: true },
     { label: 'Скорость круиза', getVal: (s) => s.cruise ?? null, higherBetter: true },
     { label: 'Скорость варпа', getVal: (s) => s.warp ?? null, higherBetter: true },
     { label: 'Анти-корабль (огн. мощь)', getVal: (s) => s.antiShip ?? null, higherBetter: true },
@@ -90,7 +90,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
               addSlot(e.target.value);
               e.target.value = '';
             }}
-            className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 disabled:opacity-50"
+            className="w-full max-w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-200 disabled:opacity-50 sm:w-auto sm:max-w-sm"
           >
             <option value="" disabled>
               Выберите корабль...
@@ -100,7 +100,7 @@ export function ShipCompareClient({ ships }: { ships: ShipRecord[] }) {
               .map((s) => (
                 <option key={s.slug} value={s.slug}>
                   {s.nameRu}
-                  {s.variantCode ? ` [Тип ${s.variantCode}]` : ''} ({s.cp ?? 'Н/Д'} CP)
+                  {s.variantCode ? ` [Тип ${s.variantCode}]` : ''} ({s.cp ?? 'Н/Д'} ОК)
                 </option>
               ))}
           </select>

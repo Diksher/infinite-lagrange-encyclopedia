@@ -32,11 +32,15 @@ export default function ModulesPage() {
           return (
             <section key={cat} className="space-y-3">
               <h2 className="border-b border-slate-800 pb-2 text-lg font-bold text-sky-300">
-                {MODULE_CATEGORY_LABELS[cat]} ({items.length})
+                {MODULE_CATEGORY_LABELS[cat]} <span className="font-mono text-sm font-normal tabular-nums text-slate-500">({items.length})</span>
               </h2>
-              <div className="grid gap-4 md:grid-cols-2">
+              <div className={`grid gap-4 ${items.length === 1 ? 'grid-cols-1' : 'md:grid-cols-2'}`}>
                 {items.map((m) => (
-                  <article key={m.slug} id={m.slug} className="portal-card flex flex-col justify-between rounded-xl p-5">
+                  <article key={m.slug} id={m.slug} className="portal-card relative flex flex-col justify-between overflow-hidden rounded-xl p-5">
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-sky-400/70 via-cyan-300/35 to-transparent"
+                    />
                     <div className="space-y-2">
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <span className="font-mono text-[11px] text-slate-400">{m.roleHint}</span>

@@ -25,7 +25,17 @@ export default function UpdatesPage() {
 
       <div className="space-y-4">
         {PATCH_UPDATES.map((u) => (
-          <article key={u.id} id={u.slug} className="portal-card rounded-xl p-6">
+          <article key={u.id} id={u.slug} className="portal-card relative overflow-hidden rounded-xl p-6">
+            <span
+              aria-hidden="true"
+              className={`pointer-events-none absolute inset-y-0 left-0 w-[3px] ${
+                u.tier === 1
+                  ? 'bg-emerald-400/75'
+                  : u.tier === 2
+                    ? 'bg-sky-400/70'
+                    : 'bg-slate-600/70'
+              }`}
+            />
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded bg-sky-500/15 px-2.5 py-0.5 font-mono text-xs font-bold text-sky-300">

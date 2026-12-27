@@ -5,6 +5,7 @@ import { FLEET_BUILDS, SHIPS } from '@/data';
 import { FLEET_CATEGORY_LABELS } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { StatusBadge } from '@/components/StatusBadge';
+import { ShipThumb } from '@/components/ShipThumb';
 
 export const metadata: Metadata = {
   title: 'Готовые сборки флота и тактика Infinite Lagrange',
@@ -24,7 +25,7 @@ export default function FleetPage() {
         <div>
           <h1 className="text-2xl font-bold text-white sm:text-3xl">Готовые сборки флота</h1>
           <p className="mt-2 max-w-3xl text-sm text-slate-400">
-            Проверенные шаблоны флотов с объяснением роли каждого корабля и актуальными лимитами CP. Любую сборку можно сразу открыть в конструкторе и адаптировать под свой ангар.
+            Проверенные шаблоны флотов с объяснением роли каждого корабля и актуальными лимитами ОК. Любую сборку можно сразу открыть в конструкторе и адаптировать под свой ангар.
           </p>
         </div>
         <Link
@@ -50,7 +51,11 @@ export default function FleetPage() {
             });
 
           return (
-            <article key={b.id} id={b.id} className="portal-card rounded-2xl p-6">
+            <article key={b.id} id={b.id} className="portal-card relative overflow-hidden rounded-2xl p-6">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-sky-400/80 via-cyan-300/40 to-transparent"
+              />
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
@@ -59,7 +64,7 @@ export default function FleetPage() {
                     </span>
                     <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-amber-300">
                       {totalCp}
-                      {hasUnknownCp ? '+' : ''} / {b.cpCap} CP
+                      {hasUnknownCp ? '+' : ''} / {b.cpCap} ОК
                     </span>
                     <StatusBadge status={b.meta.status} compact />
                   </div>
@@ -95,24 +100,21 @@ export default function FleetPage() {
                     <Link
                       key={sl.shipId}
                       href={`/ships/${ship.slug}/`}
-                      className="flex items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
+                      className="flex min-w-0 items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 hover:border-sky-400/40"
                     >
-                      {ship.imageUrl && (
-                        <img
-                          src={ship.imageUrl}
-                          alt=""
-                          loading="lazy"
-                          referrerPolicy="no-referrer"
-                          className="h-10 w-16 shrink-0 rounded border border-slate-800 bg-[#060a10] object-contain"
-                        />
-                      )}
+                      <ShipThumb
+                        imageUrl={ship.imageUrl}
+                        shipClass={ship.shipClass}
+                        factionId={ship.factionId}
+                        className="h-10 w-16"
+                      />
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center justify-between gap-2">
                           <span className="truncate text-xs font-semibold text-white">
                             {sl.qty}× {ship.nameRu}
                           </span>
                           <span className="shrink-0 font-mono text-[11px] text-amber-300">
-                            {ship.cp !== null ? `${ship.cp * sl.qty} CP` : 'Н/Д'}
+                            {ship.cp !== null ? `${ship.cp * sl.qty} ОК` : 'Н/Д'}
                           </span>
                         </div>
                         {sl.roleNote && <div className="mt-0.5 truncate text-[11px] text-slate-400">{sl.roleNote}</div>}
@@ -129,7 +131,7 @@ export default function FleetPage() {
                       <span className="text-xs font-semibold text-amber-200">
                         {ps.qty}× {ps.label}
                       </span>
-                      <span className="shrink-0 font-mono text-[10px] text-amber-300">CP Н/Д</span>
+                      <span className="shrink-0 font-mono text-[10px] tabular-nums text-amber-300">Н/Д</span>
                     </div>
                     {ps.roleNote && <div className="mt-0.5 text-[11px] text-slate-400">{ps.roleNote}</div>}
                   </div>

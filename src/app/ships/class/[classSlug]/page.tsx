@@ -7,6 +7,7 @@ import { CLASS_BY_SLUG, CLASS_META } from '@/lib/site';
 import type { ShipClass } from '@/lib/schema';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ShipCatalogClient } from '@/components/ShipCatalogClient';
+import { toCatalogShip } from '@/lib/ship-projections';
 
 export function generateStaticParams() {
   return Object.values(CLASS_META).map((c) => ({ classSlug: c.slug }));
@@ -23,7 +24,7 @@ export async function generateMetadata({
   const meta = CLASS_META[shipClass];
   return {
     title: `${meta.pluralRu} Infinite Lagrange — характеристики и сравнение`,
-    description: `${meta.pluralRu} (${meta.labelEn}) в Infinite Lagrange: базовое уклонение ${meta.evasionDefault}, CP, HP, роли и статусы проверки.`,
+    description: `${meta.pluralRu} (${meta.labelEn}) в Infinite Lagrange: базовое уклонение ${meta.evasionDefault}, ОК, HP, роли и статусы проверки.`,
     alternates: { canonical: `/ships/class/${meta.slug}/` },
   };
 }
@@ -37,7 +38,7 @@ export default async function ShipClassPage({
   const shipClass = CLASS_BY_SLUG[classSlug] as ShipClass | undefined;
   if (!shipClass) notFound();
   const meta = CLASS_META[shipClass];
-  const classShips = SHIPS.filter((s) => s.shipClass === shipClass);
+  const classShips = SHIPS.filter((s) => s.shipClass === shipClass).map(toCatalogShip);
 
   return (
     <div className="space-y-6">

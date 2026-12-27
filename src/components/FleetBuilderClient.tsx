@@ -13,9 +13,11 @@ import {
   Trash2,
   Wrench,
 } from 'lucide-react';
-import type { FleetBuild, ShipRecord } from '@/lib/schema';
+import type { FleetBuild } from '@/lib/schema';
+import type { BuilderShip } from '@/lib/ship-projections';
 import { CLASS_META, VARIANT_BADGE_STYLES } from '@/lib/site';
 import { StatusBadge } from './StatusBadge';
+import { ShipThumb } from './ShipThumb';
 
 interface Entry {
   slug: string;
@@ -26,7 +28,7 @@ export function FleetBuilderClient({
   ships,
   presets,
 }: {
-  ships: ShipRecord[];
+  ships: BuilderShip[];
   presets: FleetBuild[];
 }) {
   const searchParams = useSearchParams();
@@ -96,7 +98,8 @@ export function FleetBuilderClient({
     let totalSiege = 0;
     let totalShips = 0;
     let minCruise = Infinity;
-    let minWarp = Infinity;
+    let warpSum = 0;
+    let warpShipCount = 0;
     let frontHp = 0;
     let repairCount = 0;
     const unknownCpShips: string[] = [];
@@ -126,8 +129,12 @@ export function FleetBuilderClient({
       if (s.antiAir != null) totalAntiAir += s.antiAir * e.count;
       if (s.siege != null) totalSiege += s.siege * e.count;
       if (s.cruise != null) minCruise = Math.min(minCruise, s.cruise);
-      if (s.warp != null) minWarp = Math.min(minWarp, s.warp);
-      else unknownWarpShips.push(s.nameRu);
+      if (s.warp != null) {
+        warpSum += s.warp * e.count;
+        warpShipCount += e.count;
+      } else {
+        unknownWarpShips.push(s.nameRu);
+      }
 
       if (/поддерж|ремонт|support|repair|aux/i.test(`${s.role} ${s.nameRu} ${s.nameEn}`)) {
         repairCount += e.count;
@@ -143,19 +150,19 @@ export function FleetBuilderClient({
       if (totalCp > cpLimit) {
         insights.push({
           level: 'bad',
-          text: `Превышен лимит командования: ${totalCp} / ${cpLimit} CP (+${totalCp - cpLimit}). Лишние корабли придётся отправлять в подкрепление.`,
+          text: `Превышен лимит командования: ${totalCp} / ${cpLimit} ОК (+${totalCp - cpLimit}). Лишние корабли придётся отправлять в подкрепление.`,
         });
       } else {
         insights.push({
           level: 'ok',
-          text: `Лимит CP соблюдён: ${totalCp} / ${cpLimit} CP (свободно ${cpLimit - totalCp} CP).`,
+          text: `Лимит ОК соблюдён: ${totalCp} / ${cpLimit} ОК (свободно ${cpLimit - totalCp} ОК).`,
         });
       }
 
       if (unknownCpShips.length > 0) {
         insights.push({
           level: 'warn',
-          text: `Не учтён CP (нет официального значения): ${unknownCpShips.join(', ')}. Проверьте в клиенте игры.`,
+          text: `Не учтён ОК (нет официального значения): ${unknownCpShips.join(', ')}. Проверьте в клиенте игры.`,
         });
       }
       if (unknownDpmShips.length > 0) {
@@ -173,7 +180,7 @@ export function FleetBuilderClient({
       if (conflictShips.length > 0) {
         insights.push({
           level: 'warn',
-          text: `В составе корабли с открытым конфликтом CP между источниками: ${conflictShips.join(', ')}.`,
+          text: `В составе корабли с открытым конфликтом ОК между источниками: ${conflictShips.join(', ')}.`,
         });
       }
 
@@ -233,7 +240,7 @@ export function FleetBuilderClient({
       totalShips,
       unknownDpmCount: unknownDpmShips.length,
       minCruise: Number.isFinite(minCruise) ? minCruise : null,
-      minWarp: Number.isFinite(minWarp) ? minWarp : null,
+      avgWarp: warpShipCount > 0 ? Math.round(warpSum / warpShipCount) : null,
       rowCounts,
       insights,
     };
@@ -250,17 +257,22 @@ export function FleetBuilderClient({
 
   const exportText = () => {
     const lines = [
-      `Флот Infinite Lagrange (${analysis.totalCp}/${cpLimit} CP · ${analysis.totalShips} ед.)`,
+      `Флот Infinite Lagrange (${analysis.totalCp}/${cpLimit} ОК · ${analysis.totalShips} ед.)`,
       ...entries.map((e) => {
         const s = shipMap.get(e.slug);
-        return s ? `- ${e.count}× ${s.nameRu} (${s.nameEn}) [${s.cp !== null ? s.cp * e.count : 'Н/Д'} CP]` : '';
+        return s ? `- ${e.count}× ${s.nameRu} (${s.nameEn}) [${s.cp !== null ? s.cp * e.count : 'Н/Д'} ОК]` : '';
       }),
       `HP: ${analysis.totalHp.toLocaleString('ru-RU')} · АШ: ${analysis.totalAntiShip.toLocaleString('ru-RU')} · ПВО: ${analysis.totalAntiAir.toLocaleString('ru-RU')} · Осада: ${analysis.totalSiege.toLocaleString('ru-RU')}${analysis.unknownDpmCount > 0 ? ' (неполные данные)' : ''}`,
     ].filter(Boolean);
-    navigator.clipboard?.writeText(lines.join('\n')).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1800);
-    });
+    navigator.clipboard?.writeText(lines.join('\n')).then(
+      () => {
+        setCopied(true);
+        setTimeout(() => setCopied(false), 1800);
+      },
+      () => {
+        // ignore clipboard permission errors (e.g. non-HTTPS / sandboxed iframe)
+      },
+    );
   };
 
   return (
@@ -288,7 +300,7 @@ export function FleetBuilderClient({
 
       <div className="grid gap-6 lg:grid-cols-12">
         {/* Left: Ship Picker */}
-        <div className="portal-card flex flex-col rounded-xl p-4 lg:col-span-5">
+        <div className="portal-card flex min-w-0 flex-col rounded-xl p-4 lg:col-span-5">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-sm font-bold text-white">Добавить корабли</h2>
             <button
@@ -317,15 +329,12 @@ export function FleetBuilderClient({
                 className="flex items-center justify-between gap-2 rounded-lg border border-slate-800/80 bg-slate-950/60 px-3 py-2"
               >
                 <div className="flex min-w-0 items-center gap-2.5">
-                  {s.imageUrl && (
-                    <img
-                      src={s.imageUrl}
-                      alt=""
-                      loading="lazy"
-                      referrerPolicy="no-referrer"
-                      className="h-9 w-14 shrink-0 rounded border border-slate-800 bg-[#060a10] object-contain"
-                    />
-                  )}
+                  <ShipThumb
+                    imageUrl={s.imageUrl}
+                    shipClass={s.shipClass}
+                    factionId={s.factionId}
+                    className="h-9 w-14"
+                  />
                   <div className="min-w-0">
                     <Link href={`/ships/${s.slug}/`} className="block truncate text-xs font-semibold text-white hover:text-sky-300">
                       {s.nameRu}
@@ -338,7 +347,7 @@ export function FleetBuilderClient({
                       )}
                       <span>{CLASS_META[s.shipClass]?.labelRu}</span>
                       <span>·</span>
-                      <span className="text-amber-300">{s.cp ?? 'Н/Д'} CP</span>
+                      <span className="text-amber-300">{s.cp ?? 'Н/Д'} ОК</span>
                       <span>·</span>
                       <span>F2P {s.f2pRating}</span>
                     </div>
@@ -370,10 +379,10 @@ export function FleetBuilderClient({
                   onChange={(e) => setCpLimit(Number(e.target.value))}
                   className="rounded border border-slate-700 bg-slate-950 px-2 py-1 font-mono text-xs text-slate-200"
                 >
-                  <option value={200}>Лимит 200 CP</option>
-                  <option value={300}>Лимит 300 CP</option>
-                  <option value={400}>Лимит 400 CP</option>
-                  <option value={500}>Лимит 500 CP</option>
+                  <option value={200}>Лимит 200 ОК</option>
+                  <option value={300}>Лимит 300 ОК</option>
+                  <option value={400}>Лимит 400 ОК</option>
+                  <option value={500}>Лимит 500 ОК</option>
                 </select>
                 <button
                   onClick={exportText}
@@ -395,7 +404,7 @@ export function FleetBuilderClient({
             <div className="mt-4">
               <div className="mb-1 flex justify-between font-mono text-xs">
                 <span className="text-slate-300">
-                  Использовано: <strong className={analysis.totalCp > cpLimit ? 'text-rose-400' : 'text-amber-300'}>{analysis.totalCp}</strong> / {cpLimit} CP
+                  Использовано: <strong className={analysis.totalCp > cpLimit ? 'text-rose-400' : 'text-amber-300'}>{analysis.totalCp}</strong> / {cpLimit} ОК
                 </span>
                 <span className="text-slate-400">Кораблей: {analysis.totalShips}</span>
               </div>
@@ -416,15 +425,19 @@ export function FleetBuilderClient({
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 text-center">
                 <div className="text-[10px] text-slate-400">Мин. скорость круиза</div>
-                <div className="font-mono text-sm font-bold text-sky-300">{analysis.minCruise ?? 'Н/Д'}</div>
+                <div className="font-mono text-sm font-bold tabular-nums text-sky-300">
+                  {analysis.minCruise != null ? analysis.minCruise.toLocaleString('ru-RU') : 'Н/Д'}
+                </div>
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 text-center">
-                <div className="text-[10px] text-slate-400">Мин. варп</div>
-                <div className="font-mono text-sm font-bold text-emerald-300">{analysis.minWarp ?? 'Н/Д'}</div>
+                <div className="text-[10px] text-slate-400">Средний варп</div>
+                <div className="font-mono text-sm font-bold tabular-nums text-emerald-300">
+                  {analysis.avgWarp != null ? analysis.avgWarp.toLocaleString('ru-RU') : 'Н/Д'}
+                </div>
               </div>
               <div className="rounded-lg border border-slate-800 bg-slate-950/60 p-2.5 text-center">
                 <div className="text-[10px] text-slate-400">Ряды (П / С / З / Т)</div>
-                <div className="font-mono text-sm font-bold text-slate-200">
+                <div className="font-mono text-sm font-bold tabular-nums text-slate-200">
                   {analysis.rowCounts.front}/{analysis.rowCounts.mid}/{analysis.rowCounts.back}/{analysis.rowCounts.utility}
                 </div>
               </div>
@@ -452,7 +465,7 @@ export function FleetBuilderClient({
                           <StatusBadge status={s.meta.status} compact />
                         </div>
                         <div className="font-mono text-[11px] text-slate-400">
-                          {s.role} · {s.cp !== null ? `${s.cp * e.count} CP (${s.cp}/шт.)` : 'CP: Н/Д'}
+                          {s.role} · {s.cp !== null ? `${s.cp * e.count} ОК (${s.cp}/шт.)` : 'ОК: Н/Д'}
                           {s.antiShip == null ? ' · урон: Н/Д' : ''}
                         </div>
                       </div>

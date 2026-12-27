@@ -27,8 +27,16 @@ export default function MechanicsPage() {
           <Link
             key={m.slug}
             href={`/mechanics/${m.slug}/`}
-            className="portal-card flex flex-col justify-between rounded-xl p-5"
+            className="portal-card relative flex flex-col justify-between overflow-hidden rounded-xl p-5"
           >
+            <span
+              aria-hidden="true"
+              className={`pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r ${
+                m.meta.status === 'official'
+                  ? 'from-emerald-400/80 via-emerald-300/35'
+                  : 'from-sky-400/75 via-cyan-300/30'
+              } to-transparent`}
+            />
             <div>
               <div className="mb-2 flex items-center justify-between gap-2">
                 <span className="rounded bg-slate-800 px-2 py-0.5 font-mono text-[10px] uppercase text-sky-300">

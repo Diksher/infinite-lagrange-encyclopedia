@@ -35,8 +35,18 @@ export default function GuidesPage() {
           <Link
             key={g.slug}
             href={`/guides/${g.slug}/`}
-            className="portal-card flex flex-col justify-between rounded-xl p-5"
+            className="portal-card relative flex flex-col justify-between overflow-hidden rounded-xl p-5"
           >
+            <span
+              aria-hidden="true"
+              className={`pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r ${
+                g.level === 'beginner'
+                  ? 'from-emerald-400/85 via-emerald-300/35'
+                  : g.level === 'intermediate'
+                    ? 'from-amber-400/85 via-amber-300/35'
+                    : 'from-sky-400/85 via-cyan-300/35'
+              } to-transparent`}
+            />
             <div>
               <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-1.5">
@@ -60,7 +70,7 @@ export default function GuidesPage() {
               <h2 className="text-base font-bold text-white">{g.title}</h2>
               <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-slate-400">{g.summary}</p>
             </div>
-            <div className="mt-4 flex items-center justify-between font-mono text-[11px] text-slate-500">
+            <div className="mt-4 flex items-center justify-between font-mono text-[11px] tabular-nums text-slate-500">
               <span>~{g.readMinutes} мин</span>
               <span>{g.meta.lastVerifiedAt}</span>
             </div>

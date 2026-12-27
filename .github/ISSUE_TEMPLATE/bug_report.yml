@@ -1,0 +1,25 @@
+name: Сообщить об ошибке
+description: Ошибка интерфейса, поиска или работы сайта
+title: "[Баг] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Что произошло?
+      description: Кратко и по шагам опишите проблему.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидалось?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Устройство и браузер
+      placeholder: Например, Android, Chrome
+    validations:
+      required: false

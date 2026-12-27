@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { BASE_PATH, SITE_NAME, SITE_URL } from '@/lib/site';
+import { SITE_NAME, SITE_URL, pluralRu } from '@/lib/site';
 import { SHIPS, UNRELEASED_SHIPS } from '@/data';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 import Script from 'next/script';
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    `Актуальная русскоязычная база знаний Infinite Lagrange (Star Hunter): ${SHIPS.length} записей кораблей (+ ${UNRELEASED_SHIPS.length} вне игрового каталога) со статусами достоверности, сравнение типов A/B/C, конструктор флота, модули, механики и патчи 2024–2026.`,
+    `Актуальная русскоязычная база знаний Infinite Lagrange (Star Hunter): ${SHIPS.length} ${pluralRu(SHIPS.length, 'запись', 'записи', 'записей')} кораблей (+ ${UNRELEASED_SHIPS.length} вне игрового каталога) со статусами достоверности, сравнение типов A/B/C, конструктор флота, модули, механики и патчи 2024–2026.`,
   alternates: {
     canonical: '/',
   },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} — Энциклопедия и конструктор флота Infinite Lagrange`,
     description:
       'Проверяемая база кораблей, модулей, механик и готовых сборок Infinite Lagrange на русском языке.',
-    images: [{ url: `${BASE_PATH}/hero-lagrange.jpg`, width: 1280, height: 720, alt: 'Infinite Lagrange Portal' }],
+    images: [{ url: '/hero-lagrange.jpg', width: 1280, height: 720, alt: 'Infinite Lagrange Portal' }],
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
@@ -46,8 +46,10 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const gaId = process.env.NEXT_PUBLIC_GA_ID;
-  const ymId = process.env.NEXT_PUBLIC_YANDEX_METRIKA_ID;
+  const rawGaId = process.env.NEXT_PUBLIC_GA_ID?.trim() || '';
+  const rawYmId = process.env.NEXT_PUBLIC_YANDEX_METRIKA_ID?.trim() || '';
+  const gaId = /^(G|GT|AW)-[A-Z0-9]+$/i.test(rawGaId) ? rawGaId : '';
+  const ymId = /^\d+$/.test(rawYmId) ? rawYmId : '';
 
   return (
     <html lang="ru" className={`${inter.variable} ${jetbrains.variable}`}>

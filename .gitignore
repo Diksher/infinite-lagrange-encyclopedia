@@ -3,7 +3,11 @@ dist
 dist-ssr
 out
 .next
+coverage
 tsconfig.tsbuildinfo
+.env
+.env.*
+!.env.example
 *.local
 .DS_Store
 .vscode/*

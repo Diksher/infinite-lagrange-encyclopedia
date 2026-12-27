@@ -6,7 +6,6 @@ const nextConfig = {
   ...(basePath ? { basePath, assetPrefix: basePath } : {}),
   images: {
     unoptimized: true,
-    formats: ['image/avif', 'image/webp'],
   },
   trailingSlash: true,
   poweredByHeader: false,

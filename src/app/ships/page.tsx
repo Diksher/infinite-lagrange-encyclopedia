@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
 import { SHIPS, UNRELEASED_META, UNRELEASED_SHIPS } from '@/data';
-import { CLASS_META, FACTION_LABELS, getFactionTheme } from '@/lib/site';
+import { CLASS_META, FACTION_LABELS, getFactionTheme, pluralRu } from '@/lib/site';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ShipCatalogClient } from '@/components/ShipCatalogClient';
 import { toCatalogShip } from '@/lib/ship-projections';
@@ -20,7 +20,7 @@ const classCounts = SHIPS.reduce<Record<string, number>>((acc, s) => {
 }, {});
 
 export const metadata: Metadata = {
-  title: `Каталог кораблей Infinite Lagrange (${SHIPS.length} записей + ${UNRELEASED_SHIPS.length} нереализованных)`,
+  title: `Каталог кораблей Infinite Lagrange (${SHIPS.length} ${pluralRu(SHIPS.length, 'запись', 'записи', 'записей')} + ${UNRELEASED_SHIPS.length} ${pluralRu(UNRELEASED_SHIPS.length, 'нереализованный', 'нереализованных', 'нереализованных')})`,
   description:
     'Полный русскоязычный каталог кораблей Infinite Lagrange (Star Hunter), собранный по BWIKI, Fandom, Moegirlpedia и патчноутам NetEase: активные чертежи, временные (TE), бета/архив, NPC-крепости и отдельный список нереализованных кораблей.',
   alternates: { canonical: '/ships/' },
@@ -145,7 +145,7 @@ export default function ShipsPage() {
           </div>
           <div className="mt-3 text-[11px] text-slate-500">
             Источник:{' '}
-            <a href={UNRELEASED_META.sourceUrl} target="_blank" rel="noreferrer" className="text-sky-400 hover:underline">
+            <a href={UNRELEASED_META.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:underline">
               BWIKI — Unreleased Ships List
             </a>
           </div>

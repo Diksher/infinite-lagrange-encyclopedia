@@ -5,6 +5,7 @@ import { AdminClient } from '@/components/AdminClient';
 
 export const metadata: Metadata = {
   title: 'Панель аудита данных и CSV/JSON экспорт',
+  alternates: { canonical: '/admin/' },
   robots: { index: false, follow: false },
 };
 
